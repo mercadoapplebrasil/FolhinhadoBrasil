@@ -45,3 +45,10 @@ Os blocos "Números de agora" e "Quem vai estar no governo" são texto no HTML.
 ## O que só aparece no domínio
 
 O botão "Compartilhar no WhatsApp" fica escondido fora de `folhinhadobrasil.com.br`.
+
+## Atualização automática
+
+A tarefa agendada "Atualizar Folhinha do Brasil" (dias úteis, por volta das 6h, 13h e 19h)
+atualiza a página no artefato do Claude e depois copia o `index.html` para cá com
+`python3 -I tools/espelhar.py <arquivo baixado do artefato>`. O script tira as cascas de
+visualização, confere a página e só grava se estiver inteira.
