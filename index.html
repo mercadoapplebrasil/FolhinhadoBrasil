@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folhinha do Brasil</title>
+<meta name="claude:search" content="Folhinha do Brasil: contagem de dias até as próximas datas do governo federal, do Congresso e da economia, com as últimas novidades, o placar das promessas de campanha, o andamento das propostas no Congresso, os ministros do novo governo e gráficos do dólar, da bolsa, dos juros e da inflação desde a eleição de 2026. Abre com um nascer do sol sobre morros verdes e uma folhinha de parede com a próxima data. Visual brasileiro e acolhedor, em verde, amarelo e azul.">
+<meta name="description" content="As próximas datas do Brasil, contadas dia a dia: governo, Congresso e economia, com o placar das promessas de campanha e o dólar, a bolsa e os juros desde a eleição de 2026.">
+<meta name="theme-color" content="#00843d">
+<link rel="canonical" href="https://folhinhadobrasil.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Folhinha do Brasil">
+<meta property="og:title" content="Folhinha do Brasil">
+<meta property="og:description" content="As próximas datas do Brasil, contadas dia a dia: governo, Congresso e economia, com o placar das promessas de campanha e o dólar, a bolsa e os juros desde a eleição de 2026.">
+<meta property="og:url" content="https://folhinhadobrasil.com.br/">
+<meta property="og:image" content="https://folhinhadobrasil.com.br/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-mobile-web-app-title" content="Folhinha">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='8' width='52' height='50' rx='11' fill='%23fff' stroke='%2300602c' stroke-width='4'/%3E%3Cpath d='M6 26V19a11 11 0 0 1 11-11h30a11 11 0 0 1 11 11v7Z' fill='%2300843d'/%3E%3Ccircle cx='32' cy='42' r='9' fill='%23ffd23f' stroke='%2300602c' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="icone.png">
+<script>try{var t=localStorage.getItem("folhinha-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600..800&family=Nunito:wght@400..800&display=swap">
+<style>
+/* VOICE everyday and warm, like the folhinha a padaria hands out at year end
+   IDEA a Brazilian wall calendar block counting the days, under a sunrise
+   PICTURE sunrise over green hills with a palm: the flag colours as landscape, and hope
+   COLOUR green leads (a cor da esperança), sun yellow supports, sky blue marks what is close
+   TYPE Baloo 2 for numerals and titles, Nunito for text
+   LAYOUT sky band with greeting; folhinha beside the next date; route band; filters; list by month; green footer */
+:root{color-scheme:light;--bg:#fff;--ink:#12261a;--mute:#4f6657;--line:#d8e8dc;--green:#00843d;--field:#00843d;--deep:#00602c;--yellow:#ffd23f;--blue:#1d4ed8;--glow:#fff6cf;--tint:#e9f6ed;--sky1:#7cc8ff;--sky2:#c4e8ff;--sky3:#fff1b8;--skyink:#0b2416;--m1:#8fd694;--m2:#2fb35f;--m3:#00843d;--palm:#0b4d26;--sun:#ffcf24;--bird:#12261a;--cloud:#fff;--cop:.9;--star:0}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0c1a12;--ink:#e9f5ec;--mute:#a7c1ae;--line:#23402c;--green:#4fd37f;--field:#0f6b35;--deep:#0a4d26;--blue:#8ab4ff;--glow:#18263f;--tint:#14301e;--sky1:#081a40;--sky2:#173a78;--sky3:#f0a441;--skyink:#fff;--m1:#1f6e41;--m2:#13552f;--m3:#0a3d21;--palm:#04210f;--sun:#ffc83d;--bird:#d7e6ff;--cloud:#c9d8ff;--cop:.15;--star:.9}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+.disp{font-family:"Baloo 2",Nunito,Arial,sans-serif;font-weight:800;line-height:1.05}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{position:relative;height:clamp(280px,32vw,340px);overflow:hidden;background:var(--sky1)}
+.scene{position:absolute;inset:0;width:100%;height:100%}
+.s1{stop-color:var(--sky1)}.s2{stop-color:var(--sky2)}.s3{stop-color:var(--sky3)}.hl{stop-color:var(--sun)}
+.sb{fill:var(--sun)}.m1{fill:var(--m1)}.m2{fill:var(--m2)}.m3{fill:var(--m3)}
+.palm{fill:var(--palm)}.palm .tr{fill:none;stroke:var(--palm);stroke-width:8;stroke-linecap:round}
+.b{fill:none;stroke:var(--bird);stroke-width:3;stroke-linecap:round}
+.cl{fill:var(--cloud);opacity:var(--cop)}.st{fill:#fff;opacity:var(--star)}
+.sun{animation:rise 2.4s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translateY(90px)}to{transform:none}}
+.head{position:relative;padding-top:22px}
+.head h1{margin:0;font-size:clamp(34px,5.6vw,52px);color:var(--skyink)}
+.head p{margin:6px 0 0;color:var(--skyink);font-size:17px;max-width:34ch}
+.head .sub{font-size:16px}
+.tools{position:absolute;z-index:1;bottom:14px;right:max(16px,4vw);display:flex;gap:8px}
+.tools button{width:44px;height:44px;padding:0;border-radius:50%;border:2px solid color-mix(in srgb,var(--skyink) 30%,transparent);background:color-mix(in srgb,var(--bg) 75%,transparent);color:var(--skyink);display:grid;place-items:center;cursor:pointer}
+.tools button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tools svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+</style>
+<header class="sky">
+<svg class="scene" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="s1"/><stop offset=".55" class="s2"/><stop offset="1" class="s3"/></linearGradient>
+<radialGradient id="gh"><stop offset="0" class="hl" stop-opacity=".7"/><stop offset="1" class="hl" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="360" fill="url(#gs)"/>
+<g class="st"><circle cx="420" cy="40" r="2"/><circle cx="520" cy="86" r="1.5"/><circle cx="640" cy="30" r="2"/><circle cx="700" cy="110" r="1.5"/><circle cx="860" cy="50" r="2"/><circle cx="960" cy="120" r="1.5"/><circle cx="1080" cy="36" r="2"/><circle cx="1140" cy="96" r="1.5"/><circle cx="560" cy="150" r="1.5"/><circle cx="780" cy="70" r="1.5"/></g>
+<g class="cl"><ellipse cx="1010" cy="78" rx="80" ry="18"/><ellipse cx="1040" cy="64" rx="46" ry="22"/><ellipse cx="1120" cy="136" rx="56" ry="13"/><ellipse cx="900" cy="40" rx="44" ry="11"/></g>
+<g class="sun"><circle cx="760" cy="246" r="170" fill="url(#gh)"/><circle class="sb" cx="760" cy="246" r="62"/></g>
+<path class="b" d="M840 140q9-8 18 0q9-8 18 0M884 118q7-6 14 0q7-6 14 0M900 156q6-5 12 0q6-5 12 0"/>
+<path class="m1" d="M0 250C150 205 300 220 450 238S760 192 905 226S1100 208 1200 230V360H0Z"/>
+<path class="m2" d="M0 286C200 248 380 272 560 282S900 244 1200 272V360H0Z"/>
+<g class="palm"><path class="tr" d="M694 336C698 308 702 278 712 252"/><path d="M712 250C692 236 668 238 650 254C672 246 692 246 712 252Z M712 250C706 228 690 216 670 214C688 224 700 236 710 252Z M712 250C724 228 744 220 764 224C744 230 728 240 714 254Z M712 250C736 242 758 250 772 268C754 258 734 254 714 254Z M712 250C700 258 684 272 678 290C692 274 702 264 714 254Z"/></g>
+<path class="m3" d="M0 322C220 292 420 332 640 318S1000 298 1200 326V360H0Z"/>
+</svg>
+<div class="tools"><button type="button" id="bt-atualizar" aria-label="Atualizar a página" title="Atualizar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button><button type="button" id="bt-tema" aria-label="Trocar entre tema claro e escuro" title="Tema claro ou escuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button></div>
+<div class="wrap head">
+<h1 class="disp">Folhinha do Brasil</h1>
+<p><b id="ola">Olá!</b> Hoje é <span id="hoje">—</span>.</p>
+<p class="sub"><b id="posse">As próximas datas do Brasil, contadas dia a dia.</b></p>
+</div>
+</header>
+
+<style>
+.hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 32px;align-items:center;padding:28px 0 24px}
+.folha{width:clamp(150px,22vw,200px);background:var(--bg);border:3px solid var(--field);border-radius:20px;overflow:hidden;box-shadow:0 7px 0 var(--deep);text-align:center}
+.topo{position:relative;background:var(--field);color:#fff;font:800 18px/1 "Baloo 2",Nunito,sans-serif;padding:13px 0 9px}
+.topo::before,.topo::after{content:"";position:absolute;top:11px;width:13px;height:13px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 3px var(--deep)}
+.topo::before{left:14px}.topo::after{right:14px}
+.fn{font-size:clamp(80px,13vw,116px);color:var(--green);padding-top:14px;line-height:.95}
+.fn.two{font-size:clamp(46px,7vw,62px);padding:24px 0 6px}
+.fl{font-weight:800;font-size:17px;padding:4px 8px 14px}
+.evt h2{margin:0;font-size:clamp(28px,4.4vw,42px);text-wrap:balance}
+.evt .when{margin:8px 0 6px;font-weight:800;font-size:20px;color:var(--green)}
+.evt .when.hot{color:var(--blue)}
+.evt .det{margin:0 0 12px;max-width:60ch}
+.evt .also{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+.tag{display:inline-block;font-size:13px;font-weight:800;background:var(--tint);color:var(--green);border-radius:999px;padding:3px 10px;white-space:nowrap}
+@media (max-width:560px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wrap"><div class="hero" id="hero" aria-live="polite"></div></section>
+
+<style>
+.jump{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:var(--tint);color:var(--green);font-weight:800;font-size:14px;text-decoration:none;white-space:nowrap}
+.jump a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (min-width:900px){.jump{flex-wrap:wrap;overflow:visible}}
+.log{list-style:none;margin:6px 0 0;padding:0}
+.log li{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:2px 12px;padding:9px 0;border-top:1px solid var(--line)}
+.log li:first-child{border-top:0}
+.log time{font-weight:800;color:var(--green);white-space:nowrap}
+.novid{background:var(--tint);border-radius:22px;padding:14px 16px 8px;margin:0 0 14px}
+.novid h3{margin:0;font-size:19px;color:var(--green)}
+.plink[hidden]{display:none}
+</style>
+<nav class="wrap" aria-label="Ir para uma parte da página"><div class="jump" id="jump">
+<a href="#novidades">Novidades</a><a href="#caminho">Linha do tempo</a><a href="#promessas">Promessas</a><a href="#congresso">Congresso</a><a href="#governo">Governo</a><a href="#mercado">Dólar e bolsa</a><a href="#juros">Juros e inflação</a><a href="#datas">Todas as datas</a>
+</div></nav>
+<section class="wrap" id="novidades"><div class="novid">
+<h3 class="disp">O que mudou</h3>
+<ul class="log" id="log"></ul>
+</div>
+<a class="plink" id="zap" hidden href="https://wa.me/">Compartilhar no WhatsApp</a>
+</section>
+
+<style>
+.band{background:var(--tint);border-radius:22px;padding:14px 16px 4px;margin:6px 0 8px}
+.band h3{margin:0;font-size:19px;color:var(--green)}
+.tl{overflow-x:auto;padding:8px 0 6px}
+.tw{position:relative}
+.tw div{position:absolute}
+.ax{height:6px;border-radius:3px;background:repeating-linear-gradient(to right,var(--deep) 0 2px,var(--field) 2px 24px)}
+.mt{width:2px;height:18px;background:var(--deep)}
+.mo{font-size:13px;font-weight:800;color:var(--mute);white-space:nowrap}
+.tsun{width:22px;height:22px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 3px var(--deep)}
+.pt{width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--green);transform:translate(-50%,-50%)}
+.pt.r{background:var(--yellow);border-color:var(--blue)}
+.fl{font-size:13px;font-weight:700;line-height:20px;white-space:nowrap}
+.fl b{font-weight:800;color:var(--green)}
+.fl.r b{color:var(--blue)}
+.ld{width:2px;background:var(--green);opacity:.55}
+.ld.r{background:var(--blue);opacity:.8}
+.leg{margin:2px 0 0;font-size:13px;font-weight:700;color:var(--mute)}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin:0 4px 0 10px;vertical-align:-1px}
+.leg i:first-child{margin-left:0}
+.mr{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:6px 10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.mr:first-child{border-top:0}
+.mn{font:800 18px/1.1 "Baloo 2",Nunito,sans-serif;color:var(--green)}
+.mn small{display:block;font:700 12px/1.2 Nunito,Arial,sans-serif;color:var(--mute)}
+.dc{display:grid;grid-template-columns:repeat(31,minmax(0,1fr));gap:2px}
+.dc i{height:20px;border-radius:4px;background:var(--bg)}
+.dc i.p{opacity:.4}
+.dc i.e{background:var(--field)}
+.dc i.h{background:var(--blue)}
+.dc i.t{background:var(--yellow);box-shadow:inset 0 0 0 2px var(--deep)}
+.ch{grid-column:2;display:flex;flex-wrap:wrap;gap:4px 12px}
+.ch span{font-size:14px;font-weight:700;white-space:nowrap}
+.ch b{font-weight:800;color:var(--green)}
+.ch span.h b{color:var(--blue)}
+
+.axis{left:0;right:0;top:69px;height:8px;border-radius:4px;background:var(--field)}
+.tick{top:62px;width:2px;height:22px;background:var(--deep)}
+.now{top:62px;left:0;width:22px;height:22px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 3px var(--deep)}
+.tk{top:128px;font-size:13px;font-weight:700;color:var(--mute);white-space:nowrap}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--deep);transform:translate(-50%,-50%)}
+.dot.r{background:var(--yellow);border-color:var(--blue)}
+.lab{font-size:13px;font-weight:800;line-height:17px;white-space:nowrap;color:var(--ink)}
+.lab.r{color:var(--blue)}
+.lead{width:2px;background:var(--mute);opacity:.45}
+</style>
+<section class="wrap" id="caminho"><div class="band"><h3 class="disp" id="tlh">O caminho pela frente</h3><p class="leg"><i style="background:var(--yellow)"></i>Hoje<i style="background:var(--blue)"></i>Próximos 7 dias<i style="background:var(--field)"></i>Mais à frente. Arraste para o lado.</p><div class="tl" id="tl" aria-hidden="true"></div></div></section>
+
+<style>
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 4px}
+.chips button{font:800 15px/1 Nunito,Arial,sans-serif;min-height:44px;padding:0 18px;border:2px solid var(--field);border-radius:999px;background:var(--bg);color:var(--green);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--field);color:#fff}
+.chips button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+<style>
+.prom{padding:22px 0 6px}
+.prom h3{margin:0 0 2px;font-size:clamp(24px,3.6vw,30px);color:var(--green)}
+.prom .sub{margin:0 0 12px;color:var(--mute);font-weight:700}
+.pbar{display:flex;height:44px;border-radius:14px;overflow:hidden;border:2px solid var(--deep)}
+.pbar span{display:flex;align-items:center;justify-content:center;font:800 18px/1 "Baloo 2",Nunito,sans-serif;color:#fff}
+.c1{background:#00602c}.c2{background:#2fa35a}.c3{background:#ffd23f}.c4{background:#1d4ed8}.c5{background:#8a958d}
+.pbar .c3{color:#12261a}
+.pleg{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:6px 16px}
+.pleg li{display:flex;align-items:center;gap:8px;font-weight:700}
+.pleg i{flex:none;width:14px;height:14px;border-radius:4px}
+.pleg b{font:800 20px/1 "Baloo 2",Nunito,sans-serif;min-width:1.3em;text-align:right}
+.crono{list-style:none;margin:16px 0 0;padding:0}
+.crono li{display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:2px 14px;padding:10px 0;border-top:1px solid var(--line)}
+.crono time{font-weight:800;color:var(--green);white-space:nowrap}
+.crono b{display:block}
+.prom h4{margin:22px 0 0;font-size:20px}
+.crono a.of{display:inline-block;margin-top:2px;padding:6px 0;font-weight:800;font-size:14px;color:var(--blue)}
+.plink{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;padding:0 18px;border-radius:999px;background:var(--field);color:#fff;font-weight:800;text-decoration:none}
+.plink:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pall{margin-top:14px}
+.pall summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:var(--field);color:#fff;font-weight:800;cursor:pointer;list-style:none}
+.pall summary::-webkit-details-marker{display:none}
+.pall summary::after{content:"+";margin-left:10px;font-size:20px;line-height:1}
+.pall[open] summary::after{content:"\2212"}
+.pall summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pgh{display:flex;align-items:center;gap:8px;margin:18px 0 4px;font:800 17px/1.3 Nunito,Arial,sans-serif}
+.pgh i{flex:none;width:14px;height:14px;border-radius:4px}
+.pit{padding:9px 0;border-top:1px solid var(--line)}
+.pit b{display:block}
+.pit span{color:var(--mute);font-size:15px}
+</style>
+<section class="wrap" id="promessas"><div class="prom">
+<h3 class="disp">Placar das promessas</h3>
+<p class="sub" id="psub">—</p>
+<div class="pbar" id="pbar" role="img" aria-label="Placar das promessas"></div>
+<ul class="pleg" id="pleg"></ul>
+<h4 class="disp">Cronograma das promessas</h4>
+<ul class="crono">
+<li><time>3 dez 2026</time><div><b>Ministério da Segurança Pública</b>Criado. Promessa cumprida.<br><a class="of" href="https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica">Fonte oficial: Ministério da Justiça</a></div></li>
+<li><time>16 dez 2026</time><div><b>Fim da escala 6x1</b>Passam a valer as duas folgas e a jornada de 42 horas.<br><a class="of" href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm">Fonte oficial: Emenda 141 no Planalto</a></div></li>
+<li><time>17 dez 2026</time><div><b>Salário mínimo</b>Depende da votação do Orçamento de 2027, que prevê R$ 1.741.<br><a class="of" href="https://www.camara.leg.br/noticias/1315797-orcamento-de-2027-deve-ser-votado-ate-o-dia-17-de-dezembro">Fonte oficial: calendário na Câmara</a></div></li>
+<li><time>1º jan 2027</time><div><b>Perdão das dívidas e novo teto do MEI</b>O perdão entra em vigor e o teto sobe para R$ 110 mil.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei/perdao-de-divida">Fonte oficial: perguntas e respostas do governo</a></div></li>
+<li><time>Em 2027</time><div><b>Pix MEI</b>Início previsto, ainda sem edital nem data.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei">Fonte oficial: Prospera MEI</a></div></li>
+<li><time>5 mar 2027</time><div><b>Proibição das bets</b>Prazo para o Congresso votar a medida provisória.<br><a class="of" href="https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871">Fonte oficial: MP 1.394 no Congresso</a></div></li>
+<li><time>16 dez 2027</time><div><b>Jornada de 40 horas</b>Segunda etapa da redução da jornada.<br><a class="of" href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm">Fonte oficial: Emenda 141 no Planalto</a></div></li>
+<li><time>1º jan 2028</time><div><b>Teto do MEI em R$ 140 mil</b>Valor cheio prometido na campanha.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei">Fonte oficial: Prospera MEI</a></div></li>
+</ul>
+<details class="pall"><summary id="pallsum">Ver todas as promessas</summary><div id="plist"></div></details>
+</div></section>
+
+<style>
+.cg{padding:14px 0;border-top:1px solid var(--line)}
+.cg:first-of-type{border-top:0}
+.prom .cg h4{margin:0;font:800 19px/1.3 Nunito,Arial,sans-serif}
+.cgo{margin:0;color:var(--mute);font-weight:700;font-size:15px}
+.cgs{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;padding:0}
+.cgs li{font-size:13px;font-weight:800;padding:4px 10px;border-radius:999px;border:1.5px solid var(--line);color:var(--mute);white-space:nowrap}
+.cgs li.ok{background:var(--field);border-color:var(--field);color:#fff}
+.cgs li.ok::before{content:"\2713\00a0"}
+.cgs li.cur{background:var(--yellow);border-color:var(--deep);color:#12261a}
+.cgs li.cur::before{content:"Agora:\00a0"}
+.cg p{margin:0}
+</style>
+<section class="wrap" id="congresso"><div class="prom">
+<h3 class="disp">No Congresso agora</h3>
+<p class="sub">Em que etapa está cada proposta</p>
+<div id="cong"></div>
+</div></section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px;margin-top:4px}
+.nums div{background:var(--tint);border-radius:16px;padding:12px 14px}
+.nums b{display:block;font:800 clamp(24px,4vw,30px)/1.1 "Baloo 2",Nunito,sans-serif;color:var(--green);white-space:nowrap}
+.nums span{display:block;font-weight:800}
+.nums small{display:block;color:var(--mute);font-size:13px;font-weight:700}
+.min{list-style:none;margin:6px 0 0;padding:0}
+.min li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.min b{display:block}
+.min .tag.w{background:var(--glow);color:var(--blue)}
+.min .tag.n{background:transparent;color:var(--mute);border:1.5px solid var(--line)}
+</style>
+<section class="wrap" id="governo"><div class="prom">
+<h3 class="disp">Números de agora</h3>
+<p class="sub">Situação em 9 de dezembro de 2026</p>
+<div class="nums">
+<div><b>13,75%</b><span>Selic</span><small>Nova decisão em 9 de dezembro</small></div>
+<div><b>R$ 5,68</b><span>Dólar</span><small>Fechamento de 9 de dezembro</small></div>
+<div><b>R$ 1.741</b><span>Salário mínimo de 2027</span><small>Previsto no Orçamento</small></div>
+<div><b>R$ 161 bi</b><span>Ajuste fiscal em 2027</span><small>Soma dos dois pacotes</small></div>
+</div>
+<h4 class="disp">Quem vai estar no governo</h4>
+<ul class="min">
+<li><div><b>Fazenda</b>Luiz Carlos Trabuco</div><span class="tag">Confirmado</span></li>
+<li><div><b>Segurança Pública</b>Geraldo Alckmin</div><span class="tag">Confirmado</span></li>
+<li><div><b>Turismo</b>Moses Rodrigues</div><span class="tag">Confirmado</span></li>
+<li><div><b>Integração</b>Pedro Lucas Fernandes</div><span class="tag">Confirmado</span></li>
+<li><div><b>Casa Civil</b>Camilo Santana</div><span class="tag w">Provável</span></li>
+<li><div><b>Planejamento</b>Bruno Moretti, que deve continuar</div><span class="tag w">Provável</span></li>
+<li><div><b>Saúde</b>Alexandre Padilha, que deve continuar</div><span class="tag w">Provável</span></li>
+<li><div><b>Minas e Energia</b>Rui Costa, que deve ser o próximo anunciado</div><span class="tag w">Provável</span></li>
+<li><div><b>Defesa, Justiça e Comunicação</b>Ainda sem nome</div><span class="tag n">Em negociação</span></li>
+</ul>
+</div></section>
+
+<style>
+.usdfig{position:relative;height:270px;margin-top:14px}
+.usdfig svg{position:absolute;inset:0;width:100%;height:100%}
+.usdfig text{font:700 13px Nunito,Arial,sans-serif;fill:var(--mute)}
+.usdfig text.v{font-weight:800;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.usdnote{margin:8px 0 0;font-size:14px;color:var(--mute)}
+.prom h4.usdh{margin:6px 0 8px}
+.prom h4.ibvh{margin:26px 0 8px}
+</style>
+<section class="wrap" id="mercado"><div class="prom">
+<h3 class="disp">O dólar e a bolsa desde a eleição</h3>
+<p class="sub">Dia a dia, a partir da sexta-feira antes do segundo turno</p>
+<h4 class="disp usdh">O dólar</h4>
+<div class="nums">
+<div><b id="u0">—</b><span>Antes da eleição</span><small id="u0d">—</small></div>
+<div><b id="u1">—</b><span>Última cotação</span><small id="u1d">—</small></div>
+<div><b id="uv">—</b><span>Variação no período</span><small id="uvd">—</small></div>
+<div><b id="um">—</b><span>Maior cotação</span><small id="umd">—</small></div>
+</div>
+<div class="usdfig"><svg id="usd" role="img" aria-label="Gráfico da cotação diária do dólar desde 23 de outubro de 2026"></svg></div>
+<p class="usdnote">Os valores são a PTAX de venda, a média do dia calculada pelo Banco Central. O fechamento do dólar comercial que sai nas notícias pode diferir em alguns centavos.</p>
+<h4 class="disp ibvh">A bolsa</h4>
+<div class="nums">
+<div><b id="i0">—</b><span>Antes da eleição</span><small id="i0d">—</small></div>
+<div><b id="i1">—</b><span>Último fechamento</span><small id="i1d">—</small></div>
+<div><b id="iv">—</b><span>Variação no período</span><small id="ivd">—</small></div>
+<div><b id="im">—</b><span>Menor fechamento</span><small id="imd">—</small></div>
+</div>
+<div class="usdfig"><svg id="ibv" role="img" aria-label="Gráfico do fechamento do Ibovespa desde 23 de outubro de 2026"></svg></div>
+<p class="usdnote">Pontos do Ibovespa, o principal índice da bolsa brasileira, reunidos do noticiário de mercado. Alguns dias de novembro e do começo de dezembro ainda não entraram.</p>
+</div></section>
+
+<section class="wrap" id="juros"><div class="prom">
+<h3 class="disp">Juros e inflação em 2026</h3>
+<p class="sub">A taxa Selic e a inflação acumulada em 12 meses</p>
+<div class="nums">
+<div><b id="j0">—</b><span>Selic</span><small id="j0d">—</small></div>
+<div><b id="j1">—</b><span>Inflação em 12 meses</span><small id="j1d">—</small></div>
+<div><b id="j2">—</b><span>Juro acima da inflação</span><small>Selic menos inflação</small></div>
+</div>
+<div class="usdfig"><svg id="jur" role="img" aria-label="Gráfico da taxa Selic e da inflação em 12 meses ao longo de 2026"></svg></div>
+<p class="usdnote">A Selic é a meta definida pelo Copom. A inflação é o IPCA do IBGE acumulado em 12 meses. As duas séries vêm do Banco Central.</p>
+</div></section>
+
+<nav class="wrap" id="datas" aria-label="Filtrar por tema"><div class="chips" id="chips"></div></nav>
+
+<style>
+.mes{margin:26px 0 4px;font-size:clamp(24px,3.6vw,30px);color:var(--green)}
+.row{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:4px 18px;padding:14px 12px;border-bottom:1px solid var(--line);align-items:start;border-radius:16px}
+.cal{border:2px solid var(--field);border-radius:12px;overflow:hidden;text-align:center;background:var(--bg)}
+.cal .w{background:var(--field);color:#fff;font-weight:800;font-size:13px;line-height:1;padding:5px 0 4px;white-space:nowrap}
+.cal .dd{font:800 34px/1 "Baloo 2",Nunito,Arial,sans-serif;color:var(--green);padding-top:6px}
+.cal .dd.two{font-size:21px;padding:12px 0 5px}
+.cal .mm{font-weight:800;font-size:13px;line-height:1.2;padding:2px 0 7px}
+.row.hot{background:var(--glow);border-bottom-color:transparent}
+.row h4{margin:2px 0 0;font-size:19px;line-height:1.3;font-weight:800}
+.row .qd{margin:2px 0 4px;font-weight:800;font-size:16px;color:var(--green)}
+.row.hot .qd{color:var(--blue)}
+.row p{margin:0}
+.row .tag{margin-top:4px}
+.empty{color:var(--mute);padding:18px 0}
+@media (max-width:600px){.row{grid-template-columns:64px minmax(0,1fr);gap:4px 14px;padding-left:8px;padding-right:8px}.row .tag{grid-column:2;justify-self:start}}
+</style>
+<main class="wrap" id="lista"></main>
+
+<style>
+.past{margin-top:26px}
+.past summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;color:var(--green)}
+.past .row{opacity:.7}
+.foot{background:var(--field);color:#fff;margin-top:36px}
+.foot p{margin:0;max-width:70ch;padding:26px 0 34px}
+</style>
+<section class="wrap"><details class="past" id="past" hidden><summary id="pastsum">Já passou</summary><div id="pastlist"></div></details></section>
+<footer class="foot"><div class="wrap"><p>Datas conferidas em 9 de dezembro de 2026, às 19h, a partir de notícias e calendários do TSE, do Banco Central, do IBGE e do Congresso. Votações podem ser adiadas. A contagem segue a data deste aparelho e vira sozinha à meia-noite. A Folhinha do Brasil é um site independente, sem ligação com governo ou partidos.</p></div></footer>
+
+<script>
+{
+const EV=[
+ {d:"2026-12-08",t:"Maioridade penal na Câmara",l:"Maioridade",c:"Congresso",x:"Aprovada na comissão especial por 22 votos a 7. A redução de 18 para 16 anos segue para o plenário."},
+ {d:"2026-12-09",e:"2026-12-11",t:"Ajuste fiscal no Congresso",l:"Ajuste",c:"Congresso",x:"Segunda etapa do pacote. Na quarta, a Câmara vota o projeto que aumenta a arrecadação e o Senado, a PEC que corta despesas. Na quinta as Casas trocam os textos, e a sexta fica para pendências."},
+ {d:"2026-12-09",h:"18:30",t:"Copom decide a Selic",l:"Copom",c:"Economia",x:"O mercado espera manutenção em 13,75%. Nos EUA, o banco central subiu os juros em 0,25 ponto no mesmo dia, para a faixa de 4% a 4,25%.",m:1},
+ {d:"2026-12-09",t:"Alíquota da CBS na comissão do Senado",l:"CBS",c:"Economia",x:"A Comissão de Assuntos Econômicos aprovou a alíquota de referência de 10,5% para 2027, abaixo dos 11,3% calculados pelo TCU. Falta o plenário do Senado."},
+ {d:"2026-12-09",t:"LDO na Comissão de Orçamento",l:"LDO",c:"Congresso",x:"A Comissão Mista de Orçamento aprovou as diretrizes do Orçamento de 2027, com meta de superávit de 0,5% do PIB, e rejeitou os destaques. O texto segue para o plenário do Congresso."},
+ {d:"2026-12-10",h:"17:00",t:"Diplomação de Lula e Alckmin",l:"Diplomação",c:"Política",x:"Cerimônia no TSE, em Brasília. Encerra o processo eleitoral.",m:1},
+ {d:"2026-12-11",h:"09:00",t:"IPCA de novembro",l:"IPCA",c:"Economia",x:"Inflação oficial do mês, divulgada pelo IBGE."},
+ {d:"2026-12-14",e:"2026-12-15",t:"G20 em Miami",l:"G20",c:"Política",x:"Cúpula nos dias 14 e 15. O governo tenta uma reunião de Lula com Trump.",m:1},
+ {d:"2026-12-15",t:"Líderes decidem sobre a maioridade penal",l:"Maioridade",c:"Congresso",x:"A votação no plenário, esperada para 9 de dezembro, foi adiada por causa do ajuste fiscal. A reunião de líderes da Câmara decide se a PEC entra na pauta da última semana antes do recesso. Precisa de 308 votos em dois turnos e depois vai ao Senado."},
+ {d:"2026-12-15",t:"Prazo da alíquota da CBS no Senado",l:"CBS",c:"Economia",x:"Último dia para o plenário do Senado fixar a alíquota de referência da CBS de 2027. A comissão aprovou 10,5%."},
+ {d:"2026-12-15",h:"08:00",t:"Ata do Copom",l:"Ata",c:"Economia",x:"O Banco Central explica a decisão sobre a Selic."},
+ {d:"2026-12-16",t:"Fim da escala 6x1",l:"6x1",c:"Trabalho",x:"Duas folgas por semana e jornada máxima de 42 horas.",m:1},
+ {d:"2026-12-17",t:"Orçamento de 2027 no Congresso",l:"Orçamento",c:"Congresso",x:"A comissão vota no dia 16 e o plenário no 17. Prevê salário mínimo de R$ 1.741.",m:1},
+ {d:"2026-12-18",t:"Congresso encerra as votações",l:"Votações",c:"Congresso",x:"Último dia previsto de sessões antes do recesso."},
+ {d:"2026-12-18",t:"Prazo da 2ª parcela do 13º",l:"13º",c:"Loja",x:"O dia 20 cai num domingo, então o pagamento sai até sexta."},
+ {d:"2026-12-23",t:"Começa o recesso parlamentar",l:"Recesso",c:"Congresso",x:"Pausa até 1º de fevereiro. Pode haver sessões extras em janeiro para a PEC do ajuste."},
+ {d:"2026-12-25",t:"Natal",l:"Natal",c:"Loja",x:"A data mais forte do varejo.",m:1},
+ {d:"2027-01-01",t:"Perdão das dívidas do MEI",l:"MEI",c:"MEI",x:"O perdão automático entra em vigor e o teto do MEI sobe para R$ 110 mil.",m:1},
+ {d:"2027-01-01",t:"Começa a cobrança da CBS",l:"CBS",c:"Economia",x:"Primeiro ano da reforma tributária do consumo. A alíquota de referência aprovada na comissão do Senado é de 10,5%."},
+ {d:"2027-01-01",t:"Novo salário mínimo",l:"Salário",c:"Economia",x:"R$ 1.741 previsto no Orçamento de 2027."},
+ {d:"2027-01-05",t:"Posse de Lula",l:"Posse",c:"Política",x:"Começa o quarto mandato, com os novos ministros.",m:1},
+ {d:"2027-01-06",t:"Posse dos governadores",l:"Governadores",c:"Política",x:"Os governadores eleitos em outubro assumem."},
+ {d:"2027-01-20",t:"1º DAS do semestre do perdão",l:"DAS",c:"MEI",x:"Pagar o DAS em dia de janeiro a junho para manter o perdão."},
+ {d:"2027-01-27",h:"18:30",t:"Primeiro Copom de 2027",l:"Copom",c:"Economia",x:"Reunião nos dias 26 e 27, com decisão no dia 27. Os EUA decidem os juros nas mesmas datas.",m:1},
+ {d:"2027-02-01",t:"Posse do novo Congresso",l:"Congresso",c:"Congresso",x:"Deputados e senadores eleitos assumem e escolhem os presidentes da Câmara e do Senado.",m:1},
+ {d:"2027-03-05",t:"Prazo da MP das bets",l:"Bets",c:"Congresso",x:"Se não for votada até aqui, a proibição das apostas online perde a validade.",m:1},
+ {d:"2027-12-16",t:"Jornada máxima cai para 40h",l:"40h",c:"Trabalho",x:"Segunda etapa da emenda que acabou com a escala 6x1."}
+];
+const WD=["dom","seg","ter","qua","qui","sex","sáb"];
+const WL=["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
+const MO=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const ML=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const CATS=["Tudo","Economia","Política","Congresso","Trabalho","MEI","Loja"];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const P=s=>{const a=s.split("-").map(Number);return{y:a[0],m:a[1],d:a[2]}};
+const DN=(y,m,d)=>Math.round(Date.UTC(y,m-1,d)/864e5);
+const WK=o=>new Date(o.y,o.m-1,o.d).getDay();
+const hr=h=>{const a=h.split(":");return Number(a[0])+"h"+(a[1]==="00"?"":a[1])};
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+let filt="Tudo",TY=0,TT=-1,UP=[];
+try{const v=localStorage.getItem("contagem-filtro");if(CATS.includes(v))filt=v}catch(_){}
+
+const WS=["domingo","segunda","terça","quarta","quinta","sexta","sábado"];
+function phrase(x){
+  if(x.past){const g=-x.b;return g===1?"Ontem":`Há ${g} dias`}
+  let p=x.live?"Acontecendo agora":x.n===0?"Hoje":x.n===1?"Amanhã":`Faltam ${x.n} dias`;
+  if(x.h&&!x.live)p+=`, às ${hr(x.h)}`;
+  return p;
+}
+const dayTxt=x=>x.e?`${x.s.d}–${P(x.e).d}`:String(x.s.d);
+function chip(x){
+  const s=x.s,w=x.e?`${WD[WK(s)]}–${WD[WK(P(x.e))]}`:WD[WK(s)];
+  return `<div class="cal"><div class="w">${w}</div><div class="dd num${x.e?" two":""}">${dayTxt(x)}</div><div class="mm">${MO[s.m-1]}</div></div>`;
+}
+function calc(){
+  const t=new Date(),T=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
+  TY=t.getFullYear();TT=T;
+  const L=EV.map((e,i)=>{const s=P(e.d),f=e.e?P(e.e):s,a=DN(s.y,s.m,s.d)-T,b=DN(f.y,f.m,f.d)-T;
+    return Object.assign({},e,{i,s,a,b,n:Math.max(a,0),live:a<0&&b>=0,past:b<0})});
+  return{t,L};
+}
+function greet(){
+  const h=new Date().getHours();
+  document.getElementById("ola").textContent=h>=5&&h<12?"Bom dia!":h>=12&&h<18?"Boa tarde!":"Boa noite!";
+}
+function heroHTML(up){
+  if(!up.length)return'<p class="det">Nenhuma data pela frente neste filtro.</p>';
+  const n=up[0].n,same=up.filter(x=>x.n===n),f=same[0],s=f.s;
+  const top=f.e?`${WD[WK(s)]} e ${WD[WK(P(f.e))]}`:WS[WK(s)];
+  const also=same.length>1?`<p class="also"><b>No mesmo dia:</b> ${same.slice(1).map(x=>esc(x.t)).join("; ")}</p>`:"";
+  return `<div class="folha"><div class="topo">${top}</div><div class="fn disp num${f.e?" two":""}">${dayTxt(f)}</div><div class="fl">${ML[s.m-1]}${s.y!==TY?" de "+s.y:""}</div></div><div class="evt"><h2 class="disp">${esc(f.t)}</h2><p class="when${n<=3?" hot":""}">${phrase(f)}</p><p class="det">${esc(f.x)}</p><span class="tag">${esc(f.c)}</span>${also}</div>`;
+}
+function rowsHTML(list,past){
+  let h="",cur=-1;
+  for(const x of list){
+    const k=x.s.y*12+x.s.m;
+    if(!past&&k!==cur){cur=k;h+=`<h3 class="mes disp">${cap(ML[x.s.m-1])} de ${x.s.y}</h3>`}
+    h+=`<article class="row${!past&&x.n<=3?" hot":""}">${chip(x)}<div><h4>${esc(x.t)}</h4><p class="qd">${phrase(x)}</p><p>${esc(x.x)}</p></div><span class="tag">${esc(x.c)}</span></article>`;
+  }
+  return h;
+}
+function band(){
+  const el=document.getElementById("tl"),inR=UP.filter(x=>x.n<=120);
+  const PX=24,X0=16,AX=78,LH=20,X=n=>X0+n*PX;
+  const span=Math.max(21,(inR.length?inR[inR.length-1].n:0)+2);
+  document.getElementById("tlh").textContent=`A linha do tempo dos próximos ${span} dias`;
+  const cx=document.createElement("canvas").getContext("2d");
+  cx.font="800 13px Nunito, Arial, sans-serif";
+  const groups=[];
+  for(const x of inR){
+    const g=groups[groups.length-1];
+    if(g&&g.n===x.n)g.l.push(x.l);else groups.push({n:x.n,d:x.live?"Agora":x.n===0?"Hoje":String(x.s.d),l:[x.l]});
+  }
+  let h=`<div class="ax" style="left:${X0}px;top:${AX}px;width:${span*PX}px"></div>`,maxR=X(span);
+  const t=new Date();
+  h+=`<div class="mo" style="left:0;top:162px">${MO[t.getMonth()]}</div>`;
+  for(let k=1;k<=12;k++){
+    const md=new Date(t.getFullYear(),t.getMonth()+k,1),n=DN(md.getFullYear(),md.getMonth()+1,1)-TT;
+    if(n>span)break;
+    h+=`<div class="mt" style="left:${X(n)-1}px;top:${AX-6}px"></div>`;
+    if(n>2)h+=`<div class="mo" style="left:${X(n)+4}px;top:162px">${MO[md.getMonth()]}${md.getMonth()===0?" "+md.getFullYear():""}</div>`;
+  }
+  const occ=[[[],[],[]],[[],[],[]]],placed=[];
+  for(let gi=groups.length-1;gi>=0;gi--){
+    const g=groups[gi],lab=g.l.join(", "),px=X(g.n);
+    const w=Math.ceil(cx.measureText(g.d+" "+lab).width)+4,a=px-2,b=px+6+w;
+    const pref=gi%2;
+    let pick=null;
+    for(const s of [pref,1-pref]){
+      for(let j=0;j<3;j++){
+        if(!occ[s][j].every(q=>b+6<q[0]||a>q[1]+6))continue;
+        if(placed.some(p=>p.s===s&&p.j>j&&p.px>=a&&p.px<=b+2))continue;
+        pick={s,j};break;
+      }
+      if(pick)break;
+    }
+    if(!pick)pick={s:pref,j:2};
+    occ[pick.s][pick.j].push([a,b]);
+    placed.push({s:pick.s,j:pick.j,px});
+    const top=pick.s?AX+18+pick.j*LH:AX-14-(pick.j+1)*LH;
+    const lt=pick.s?AX+6:top+3,lh=pick.s?top+LH-4-(AX+6):AX-(top+3);
+    const r=g.n<=7?" r":"";
+    h+=`<div class="ld${r}" style="left:${px-1}px;top:${lt}px;height:${lh}px"></div><div class="fl${r}" style="left:${px+5}px;top:${top}px"><b>${g.d}</b> ${esc(lab)}</div>`;
+    if(g.n>0)h+=`<div class="pt${r}" style="left:${px}px;top:${AX+3}px"></div>`;
+    maxR=Math.max(maxR,b);
+  }
+  h+=`<div class="tsun" style="left:${X0-11}px;top:${AX-8}px"></div>`;
+  el.innerHTML=`<div class="tw" style="width:${maxR+16}px;height:182px">${h}</div>`;
+}
+function bandMonths(){
+  const el=document.getElementById("tl"),inR=UP.filter(x=>x.n<=120);
+  const t=new Date(),y0=t.getFullYear(),m0=t.getMonth();
+  const last=inR.length?inR[inR.length-1]:null;
+  const months=last?Math.max(0,(last.s.y-y0)*12+(last.s.m-1-m0)):0;
+  document.getElementById("tlh").textContent="O caminho pela frente, dia a dia";
+  let h="";
+  for(let k=0;k<=months;k++){
+    const md=new Date(y0,m0+k,1),Y=md.getFullYear(),M=md.getMonth()+1,nd=new Date(Y,M,0).getDate();
+    const byDay={},mark={};
+    for(const x of inR){
+      if(x.s.y!==Y||x.s.m!==M)continue;
+      (byDay[x.s.d]=byDay[x.s.d]||[]).push(x);
+      const ed=x.e?P(x.e).d:x.s.d;
+      for(let d=x.s.d;d<=ed;d++)mark[d]=1;
+    }
+    let cells="";
+    for(let d=1;d<=nd;d++){const n=DN(Y,M,d)-TT;cells+=`<i class="${n<0?"p":n===0?"t":mark[d]?(n<=7?"h":"e"):""}"></i>`}
+    const chips=Object.keys(byDay).map(Number).sort((a,b)=>a-b).map(d=>{const n=DN(Y,M,d)-TT;return `<span class="${n>=0&&n<=7?"h":""}"><b>${d}</b> ${byDay[d].map(x=>esc(x.l)).join(", ")}</span>`}).join("");
+    h+=`<div class="mr"><div class="mn">${MO[M-1]}${Y!==y0?`<small>${Y}</small>`:""}</div><div class="dc">${cells}</div>${chips?`<div class="ch">${chips}</div>`:""}</div>`;
+  }
+  el.innerHTML=h;
+}
+function bandOld(){
+  const el=document.getElementById("tl"),W=el.clientWidth;if(!W)return;
+  const inR=UP.filter(x=>x.n<=120);
+  const span=Math.max(30,(inR.length?Math.max(...inR.map(x=>x.n)):0)+4);
+  document.getElementById("tlh").textContent=`O caminho dos próximos ${span} dias`;
+  const X=n=>Math.round(14+(W-28)*n/span);
+  let h='<div class="axis"></div><div class="tk" style="left:0">hoje</div>';
+  const t=new Date();
+  for(let k=1;k<=12;k++){
+    const md=new Date(t.getFullYear(),t.getMonth()+k,1),n=DN(md.getFullYear(),md.getMonth()+1,1)-TT;
+    if(n>span)break;
+    const x=X(n);
+    h+=`<div class="tick" style="left:${x}px"></div>`;
+    if(x>46&&x<W-48)h+=`<div class="tk" style="left:${x+4}px">${MO[md.getMonth()]}${md.getMonth()===0?" "+md.getFullYear():""}</div>`;
+  }
+  const seen=new Set();
+  for(const x of inR){if(x.n===0||seen.has(x.n))continue;seen.add(x.n);h+=`<div class="dot${x.n<=7?" r":""}" style="left:${X(x.n)}px;top:73px"></div>`}
+  h+='<div class="now"></div>';
+  const lanes=[{y:44,s:0,near:1},{y:22,s:0,near:0},{y:88,s:1,near:1},{y:108,s:1,near:0}];
+  const occ=[[],[],[],[]],leads=[[],[]];
+  const cx=document.createElement("canvas").getContext("2d");
+  cx.font="800 13px Nunito, Arial, sans-serif";
+  const cand=inR.slice().sort((a,b)=>(b.m||0)-(a.m||0)||a.n-b.n);
+  for(const x of cand){
+    const w=Math.ceil(cx.measureText(x.l).width)+2,px=X(x.n),l=Math.min(Math.max(px-w/2,0),W-w);
+    for(let i=0;i<4;i++){
+      const L=lanes[i];
+      if(!occ[i].every(q=>l+w+8<q[0]||l>q[1]+8))continue;
+      if(L.near){if(leads[L.s].some(v=>v>=l-4&&v<=l+w+4))continue}
+      else if(occ[L.s?2:0].some(q=>px>=q[0]-4&&px<=q[1]+4))continue;
+      occ[i].push([l,l+w]);if(!L.near)leads[L.s].push(px);
+      const top=L.s?81:L.y+17,ht=L.s?L.y-81:65-(L.y+17);
+      if(ht>0)h+=`<div class="lead" style="left:${px-1}px;top:${top}px;height:${ht}px"></div>`;
+      h+=`<div class="lab${x.n<=7?" r":""}" style="left:${l}px;top:${L.y}px">${esc(x.l)}</div>`;
+      break;
+    }
+  }
+  el.innerHTML=h;
+}
+function render(){
+  const {t,L}=calc();
+  greet();
+  {const dp=DN(2027,1,5)-TT;document.getElementById("posse").textContent=dp>1?`Faltam ${dp} dias para a posse.`:dp===1?"A posse é amanhã.":dp===0?"Hoje é o dia da posse.":`O novo mandato começou há ${-dp} ${dp===-1?"dia":"dias"}.`}
+  document.getElementById("hoje").textContent=`${WL[t.getDay()]}, ${t.getDate()} de ${ML[t.getMonth()]} de ${t.getFullYear()}`;
+  const F=L.filter(x=>filt==="Tudo"||x.c===filt);
+  UP=F.filter(x=>!x.past).sort((a,b)=>a.n-b.n||a.i-b.i);
+  const PA=F.filter(x=>x.past).sort((a,b)=>b.b-a.b);
+  document.getElementById("hero").innerHTML=heroHTML(UP);
+  document.getElementById("log").innerHTML=logHTML();
+  band();
+  document.getElementById("lista").innerHTML=UP.length?rowsHTML(UP,false):'<p class="empty">Nada pela frente neste filtro.</p>';
+  document.getElementById("past").hidden=!PA.length;
+  document.getElementById("pastsum").textContent=`Já passou (${PA.length})`;
+  document.getElementById("pastlist").innerHTML=rowsHTML(PA,true);
+}
+const USD=[["2026-10-23",5.0377],["2026-10-26",5.5007],["2026-10-27",5.3346],["2026-10-28",5.3420],["2026-10-29",5.3744],["2026-10-30",5.4212],["2026-11-03",5.4935],["2026-11-04",5.4778],["2026-11-05",5.4621],["2026-11-06",5.5013],["2026-11-09",5.5146],["2026-11-10",5.5840],["2026-11-11",5.5606],["2026-11-12",5.6143],["2026-11-13",5.6518],["2026-11-16",5.7324],["2026-11-17",5.7851],["2026-11-18",5.8102],["2026-11-19",5.8889],["2026-11-23",5.9708],["2026-11-24",5.8573],["2026-11-25",5.8825],["2026-11-26",5.7446],["2026-11-27",5.5430],["2026-11-30",5.5501],["2026-12-01",5.5686],["2026-12-02",5.5912],["2026-12-03",5.6065],["2026-12-04",5.6934],["2026-12-07",5.6706],["2026-12-08",5.7726],["2026-12-09",5.6853]];
+const IBOV=[["2026-10-23",205083],["2026-10-26",176608],["2026-10-27",175707],["2026-10-28",170998],["2026-10-29",169186],["2026-10-30",167922],["2026-11-05",166191],["2026-11-06",168498],["2026-11-09",172239],["2026-11-10",171344],["2026-11-11",172063],["2026-11-12",171324],["2026-11-13",172458],["2026-11-18",167538],["2026-11-19",166376],["2026-11-23",164796],["2026-11-24",164087],["2026-11-25",166682],["2026-11-26",176800],["2026-11-27",176573],["2026-12-04",170284],["2026-12-07",168867],["2026-12-08",167726]];
+const SELIC=[["2026-01-01",15],["2026-03-19",14.75],["2026-04-30",14.5],["2026-06-18",14.25],["2026-08-06",14],["2026-09-17",13.75]];
+const IPCA12=[["2025-12-31",4.26],["2026-01-31",4.44],["2026-02-28",3.81],["2026-03-31",4.14],["2026-04-30",4.39],["2026-05-31",4.72],["2026-06-30",4.64],["2026-07-31",4.44],["2026-08-31",4.22],["2026-09-30",4.58],["2026-10-31",4.63]];
+const CONG=[
+ {n:"PEC do ajuste fiscal",o:"Limita o crescimento dos gastos e corta até 30% das emendas se a dívida subir",steps:["Senado","Câmara","Promulgação"],at:0,s:"Vai direto ao plenário do Senado em 9 de dezembro, sem passar pela comissão. Precisa de três quintos dos votos, em dois turnos, em cada Casa."},
+ {n:"Projeto de lei do ajuste fiscal",o:"Aumenta a arrecadação, com imposto maior para bancos e cobrança sobre grandes plataformas",steps:["Câmara","Senado","Sanção"],at:0,s:"A urgência foi aprovada em 8 de dezembro por 318 votos a 153, e o projeto vai direto ao plenário. A votação do texto na Câmara estava prevista para 9 de dezembro."},
+ {n:"Maioridade penal aos 16 anos",o:"PEC 32/2015",steps:["Comissão","Plenário da Câmara","Senado","Promulgação"],at:1,s:"Aprovada na comissão especial por 22 votos a 7 em 8 de dezembro. A votação no plenário foi adiada, e a definição ficou para a semana de 14 de dezembro."},
+ {n:"Orçamento de 2027",o:"Prevê salário mínimo de R$ 1.741",steps:["Comissão","Congresso","Sanção"],at:0,s:"Os relatórios por área foram aprovados em 3 de dezembro. O relatório final vai a voto na comissão em 16 de dezembro e no Congresso no dia 17."},
+ {n:"Proibição das bets",o:"Medida provisória 1.394",steps:["Em vigor","Comissão mista","Câmara","Senado","Lei"],at:1,s:"Vale desde setembro. Perde a validade se o Congresso não votar até 5 de março de 2027."},
+ {n:"Tarifa zero no transporte",o:"PEC 18/2026",steps:["Comissão","Plenário da Câmara","Senado","Promulgação"],at:0,s:"Chegou à Câmara em 21 de outubro e ainda aguarda a comissão especial que vai analisar o texto."}
+];
+const LOG=[
+ {d:"2026-12-09",h:"19h",t:"O dólar fechou em queda, a R$ 5,68."},
+ {d:"2026-12-09",h:"19h",t:"A Comissão de Orçamento aprovou a LDO de 2027, com meta de superávit de 0,5% do PIB."},
+ {d:"2026-12-09",h:"19h",t:"Os EUA subiram os juros em 0,25 ponto, para a faixa de 4% a 4,25%."},
+ {d:"2026-12-09",h:"16h",t:"Entraram no site a bolsa, o painel do Congresso e os juros e a inflação."},
+ {d:"2026-12-09",h:"14h",t:"A votação da maioridade penal no plenário foi adiada. Os líderes decidem em 15 de dezembro."},
+ {d:"2026-12-09",h:"14h",t:"A PEC do ajuste fiscal vai direto ao plenário do Senado, sem passar pela comissão."},
+ {d:"2026-12-08",h:"19h",t:"O dólar fechou em R$ 5,72 e a bolsa caiu para 167,7 mil pontos."},
+ {d:"2026-12-08",h:"18h",t:"Maioridade penal aos 16 anos aprovada na comissão especial por 22 votos a 7."},
+ {d:"2026-12-07",h:"",t:"O governo anunciou o segundo pacote fiscal, de R$ 100,4 bilhões para 2027."}
+];
+const brl=v=>"R$ "+v.toFixed(2).replace(".",",");
+const num2=v=>v.toFixed(2).replace(".",",");
+const mil=v=>String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const dshort=s=>{const p=P(s);return p.d+" "+MO[p.m-1]};
+const dn=s=>{const p=P(s);return DN(p.y,p.m,p.d)};
+const setT=(id,t)=>{const e=document.getElementById(id);if(e)e.textContent=t};
+const pctT=p=>(p>=0?"+":"−")+Math.abs(p).toFixed(1).replace(".",",")+"%";
+function serieStats(rows,ids,fmt,ext){
+  const a=rows[0],z=rows[rows.length-1];
+  let m=rows[0];
+  for(const r of rows)if(ext==="max"?r[1]>m[1]:r[1]<m[1])m=r;
+  setT(ids[0],fmt(a[1]));setT(ids[1],"Sexta, "+dshort(a[0]));
+  setT(ids[2],fmt(z[1]));setT(ids[3],"Em "+dshort(z[0]));
+  setT(ids[4],pctT((z[1]/a[1]-1)*100));setT(ids[5],"Desde "+dshort(a[0]));
+  setT(ids[6],fmt(m[1]));setT(ids[7],"Em "+dshort(m[0]));
+}
+function serieDraw(id,rows,o){
+  const s=document.getElementById(id);
+  if(!s)return;
+  const W=s.clientWidth,H=s.clientHeight;
+  if(!W||!H)return;
+  const L=o.left,R=16,T=24,B=28,n=rows.length;
+  const vals=rows.map(r=>r[1]),ds=rows.map(r=>dn(r[0]));
+  const lo=Math.floor((Math.min(...vals)-o.pad)/o.step)*o.step,hi=Math.ceil((Math.max(...vals)+o.pad)/o.step)*o.step;
+  const d0=ds[0],d1=ds[n-1];
+  const X=d=>L+(W-L-R)*(d-d0)/Math.max(1,d1-d0),Y=v=>T+(H-T-B)*(1-(v-lo)/(hi-lo));
+  let g="";
+  for(let v=lo;v<=hi+1e-9;v+=o.step){
+    g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${o.tick(v)}</text>`;
+  }
+  g+=`<text x="${L}" y="${H-8}">${dshort(rows[0][0])}</text>`;
+  {
+    const p=P(rows[0][0]);
+    let y=p.y,m=p.m;
+    for(let k=0;k<36;k++){
+      m++;if(m>12){m=1;y++}
+      const d=DN(y,m,1);
+      if(d>d1)break;
+      const x=X(d);
+      if(x-L>70&&W-R-x>24)g+=`<line x1="${x}" x2="${x}" y1="${T}" y2="${H-B}" stroke="var(--line)" stroke-width="1"/><text x="${x+4}" y="${H-8}">${MO[m-1]}</text>`;
+    }
+  }
+  const pts=rows.map((r,i)=>`${X(ds[i]).toFixed(1)},${Y(r[1]).toFixed(1)}`);
+  g+=`<path d="M${pts.join("L")}L${X(d1)},${H-B}L${X(d0)},${H-B}Z" fill="var(--green)" opacity=".14"/>`;
+  g+=`<path d="M${pts.join("L")}" fill="none" stroke="var(--green)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+  const up=o.ext==="max";
+  let mi=0;
+  vals.forEach((v,i)=>{if(up?v>vals[mi]:v<vals[mi])mi=i});
+  const mark=(i,fill,stroke,anchor,dy)=>{
+    const x=X(ds[i]),y=Y(vals[i]);
+    const tx=anchor==="end"?Math.min(x,W-R):anchor==="start"?x:Math.min(Math.max(x,L+30),W-R-30);
+    return `<circle cx="${x}" cy="${y}" r="6" fill="${fill}" stroke="${stroke}" stroke-width="3"/><text class="v" x="${tx}" y="${y+dy}" text-anchor="${anchor}">${o.val(vals[i])}</text>`;
+  };
+  g+=mark(0,"var(--bg)","var(--green)","start",up?22:-12);
+  if(mi!==0&&mi!==n-1)g+=mark(mi,"var(--bg)","var(--blue)","middle",up?-12:22);
+  g+=mark(n-1,"var(--yellow)","var(--deep)","end",up&&W-R-X(ds[mi])<70?22:-12);
+  s.innerHTML=g;
+}
+function jurStats(){
+  const sl=SELIC[SELIC.length-1],ip=IPCA12[IPCA12.length-1],p=P(ip[0]);
+  setT("j0",num2(sl[1])+"%");setT("j0d","Neste nível desde "+dshort(sl[0]));
+  setT("j1",num2(ip[1])+"%");setT("j1d","Até "+ML[p.m-1]+" de "+p.y);
+  setT("j2",(sl[1]-ip[1]).toFixed(1).replace(".",",")+" pontos");
+}
+function jurDraw(){
+  const s=document.getElementById("jur");
+  if(!s)return;
+  const W=s.clientWidth,H=s.clientHeight;
+  if(!W||!H)return;
+  const L=40,R=16,T=20,B=28,top=16;
+  const t=new Date(),dT=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
+  const d0=dn(IPCA12[0][0]),d1=Math.max(dT,dn(SELIC[SELIC.length-1][0]),dn(IPCA12[IPCA12.length-1][0]));
+  const X=d=>L+(W-L-R)*(Math.max(d,d0)-d0)/Math.max(1,d1-d0),Y=v=>T+(H-T-B)*(1-v/top);
+  let g="";
+  for(let v=0;v<=top;v+=4)g+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="1"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end">${v}%</text>`;
+  {
+    const p=P(IPCA12[0][0]);
+    let y=p.y,m=p.m,last=-99;
+    for(let k=0;k<48;k++){
+      m++;if(m>12){m=1;y++}
+      const d=DN(y,m,1);
+      if(d>d1)break;
+      if((m-1)%3!==0)continue;
+      const x=X(d);
+      if(x-last<46||W-R-x<24)continue;
+      last=x;
+      g+=`<text x="${x}" y="${H-8}">${MO[m-1]}${m===1&&x-L>20?" "+y:""}</text>`;
+    }
+  }
+  const de=DN(2026,10,25);
+  if(de>d0&&de<d1)g+=`<line x1="${X(de)}" x2="${X(de)}" y1="${T}" y2="${H-B}" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="${X(de)-6}" y="${H-B-8}" text-anchor="end">eleição</text>`;
+  let sp="";
+  SELIC.forEach((r,i)=>{sp+=i===0?`M${X(dn(r[0])).toFixed(1)},${Y(r[1]).toFixed(1)}`:`H${X(dn(r[0])).toFixed(1)}V${Y(r[1]).toFixed(1)}`});
+  sp+=`H${X(d1).toFixed(1)}`;
+  g+=`<path d="${sp}" fill="none" stroke="var(--green)" stroke-width="3" stroke-linejoin="round"/>`;
+  const ip=IPCA12.map(r=>[X(dn(r[0])),Y(r[1])]);
+  g+=`<path d="M${ip.map(q=>q[0].toFixed(1)+","+q[1].toFixed(1)).join("L")}" fill="none" stroke="var(--blue)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>`;
+  for(const q of ip)g+=`<circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="var(--bg)" stroke="var(--blue)" stroke-width="2"/>`;
+  const sl=SELIC[SELIC.length-1][1],il=IPCA12[IPCA12.length-1][1];
+  g+=`<text class="v" x="${W-R}" y="${Y(sl)-10}" text-anchor="end">Selic ${num2(sl)}%</text>`;
+  g+=`<text class="v" x="${W-R}" y="${Y(il)-12}" text-anchor="end">Inflação ${num2(il)}%</text>`;
+  s.innerHTML=g;
+}
+function congHTML(){
+  return CONG.map(c=>{
+    const st=c.steps.map((x,i)=>`<li class="${i<c.at?"ok":i===c.at?"cur":""}">${esc(x)}</li>`).join("");
+    return `<article class="cg"><h4>${esc(c.n)}</h4>${c.o?`<p class="cgo">${esc(c.o)}</p>`:""}<ol class="cgs">${st}</ol><p>${esc(c.s)}</p></article>`;
+  }).join("");
+}
+function logHTML(){
+  return LOG.slice(0,6).map(e=>{
+    const n=dn(e.d)-TT,q=n===0?"Hoje":n===-1?"Ontem":dshort(e.d);
+    return `<li><time>${q}${e.h?", "+esc(e.h):""}</time><span>${esc(e.t)}</span></li>`;
+  }).join("");
+}
+const USDO={left:46,step:0.25,pad:0.05,ext:"max",tick:num2,val:num2};
+const IBVO={left:58,step:10000,pad:6000,ext:"min",tick:v=>Math.round(v/1000)+" mil",val:mil};
+function drawAll(){serieDraw("usd",USD,USDO);serieDraw("ibv",IBOV,IBVO);jurDraw()}
+serieStats(USD,["u0","u0d","u1","u1d","uv","uvd","um","umd"],brl,"max");
+serieStats(IBOV,["i0","i0d","i1","i1d","iv","ivd","im","imd"],mil,"min");
+jurStats();
+const PROMD="2026-12-08";
+const PROM=[
+ {"a": "Trabalho", "p": "Fim da escala 6x1", "st": "Em andamento", "s": "EC 141 promulgada em 16/10/2026; 2 folgas e 42h valem a partir de 16/12/2026"},
+ {"a": "Trabalho", "p": "Jornada de 40 horas semanais", "st": "Aprovada", "s": "Está na EC 141/2026: 42h a partir de 16/12/2026 e 40h a partir de 16/12/2027"},
+ {"a": "Trabalho", "p": "Proteção a trabalhadores de aplicativo", "st": "Não iniciada", "s": "Sem projeto aprovado"},
+ {"a": "Trabalho", "p": "R$ 10 por entrega (apps e motoboys)", "st": "Depende do Congresso", "s": "Projeto de lei em tramitação na Câmara"},
+ {"a": "Trabalho", "p": "Plataforma de empregos com IA", "st": "Não iniciada", "s": "—"},
+ {"a": "MEI e crédito", "p": "Perdão de dívidas dos MEIs (Prospera MEI)", "st": "Aprovada", "s": "Sancionada em 21/10/2026 (LC 238); perdão automático a partir de 1º/1/2027, com DAS em dia por 6 meses"},
+ {"a": "MEI e crédito", "p": "Teto do MEI para R$ 140 mil", "st": "Aprovada", "s": "Sancionado em 21/10/2026; R$ 110 mil em 2027 e R$ 140 mil em 2028"},
+ {"a": "MEI e crédito", "p": "Pix MEI", "st": "Em andamento", "s": "Começa em 2027; ainda sem edital, cadastro ou data do 1º depósito"},
+ {"a": "MEI e crédito", "p": "Desenrola 3.0", "st": "Em andamento", "s": "Edital lançado"},
+ {"a": "Economia", "p": "Proibição de cassinos online / bets", "st": "Depende do Congresso", "s": "MP 1.394 prorrogada em 11/11; perde a validade se não for votada até 5/3/2027"},
+ {"a": "Economia", "p": "Salário mínimo de R$ 1.717 em 2027", "st": "Depende do Congresso", "s": "Orçamento de 2027 prevê R$ 1.741; votação no Congresso prevista para 17/12"},
+ {"a": "Economia", "p": "Isenção de IR até R$ 5 mil", "st": "Cumprida", "s": "Já em vigor; plano promete manter"},
+ {"a": "Economia", "p": "Ampliar o Bolsa Família", "st": "Em andamento", "s": "Reajuste anunciado na campanha"},
+ {"a": "Economia", "p": "Petrobras de volta à distribuição de combustíveis", "st": "Não iniciada", "s": "—"},
+ {"a": "Economia", "p": "Manter o arcabouço fiscal", "st": "Em andamento", "s": "Pacote fiscal 1 (PLP 299) sancionado em 24/11; pacote 2 (R$ 100,4 bi em 2027) anunciado em 7/12, depende de PEC"},
+ {"a": "Segurança", "p": "Criar o Ministério da Segurança Pública", "st": "Cumprida", "s": "PEC da Segurança promulgada (EC 142) e ministério criado em 3/12/2026; Alckmin assume em 2027"},
+ {"a": "Segurança", "p": "Pacto nacional de execução penal", "st": "Não iniciada", "s": "—"},
+ {"a": "Segurança", "p": "Ampliar câmeras corporais", "st": "Em andamento", "s": "—"},
+ {"a": "Segurança", "p": "Brasil Contra o Crime Organizado", "st": "Em andamento", "s": "Programa existente a ampliar"},
+ {"a": "Educação", "p": "Escola em tempo integral", "st": "Em andamento", "s": "—"},
+ {"a": "Educação", "p": "Alfabetizar 80% das crianças na idade certa", "st": "Em andamento", "s": "—"},
+ {"a": "Educação", "p": "Expandir o Pé-de-Meia", "st": "Em andamento", "s": "—"},
+ {"a": "Educação", "p": "Internet em todas as escolas", "st": "Em andamento", "s": "—"},
+ {"a": "Educação", "p": "Política Nacional de Alfabetização Digital", "st": "Não iniciada", "s": "—"},
+ {"a": "Saúde", "p": "Ampliar o Agora Tem Especialistas", "st": "Em andamento", "s": "—"},
+ {"a": "Saúde", "p": "IA para organizar filas do SUS e prontuário único", "st": "Não iniciada", "s": "—"},
+ {"a": "Saúde", "p": "Expandir a Farmácia Popular", "st": "Em andamento", "s": "—"},
+ {"a": "Habitação", "p": "Ampliar o Minha Casa, Minha Vida", "st": "Em andamento", "s": "—"},
+ {"a": "Habitação", "p": "Tarifa zero no transporte público", "st": "Depende do Congresso", "s": "PEC da tarifa zero enviada ao Congresso em out/2026"},
+ {"a": "Ambiente", "p": "Desmatamento zero até 2030", "st": "Em andamento", "s": "—"},
+ {"a": "Ambiente", "p": "Cortar 59% a 67% das emissões até 2035", "st": "Em andamento", "s": "—"},
+ {"a": "Instituições", "p": "Reforma política", "st": "Depende do Congresso", "s": "Voto distrital misto na pauta do Congresso, ainda sem data"},
+ {"a": "Instituições", "p": "Conselho Nacional para a Soberania Digital", "st": "Não iniciada", "s": "—"},
+ {"a": "Instituições", "p": "Política de minerais críticos e terras raras", "st": "Depende do Congresso", "s": "Marco em discussão no Congresso"}
+];
+const PST=[["Cumprida","Cumpridas","c1"],["Aprovada","Aprovadas","c2"],["Em andamento","Em andamento","c3"],["Depende do Congresso","Dependem do Congresso","c4"],["Não iniciada","Não iniciadas","c5"]];
+function promRender(){
+  const n=PROM.length,cnt=PST.map(q=>PROM.filter(x=>x.st===q[0]).length),pd=P(PROMD);
+  setT("psub",`${n} promessas da campanha de 2026, situação em ${pd.d} de ${ML[pd.m-1]} de ${pd.y}`);
+  const bar=document.getElementById("pbar");
+  bar.innerHTML=PST.map((q,i)=>cnt[i]?`<span class="${q[2]}" style="width:${(cnt[i]/n*100).toFixed(1)}%">${cnt[i]/n>=0.12?cnt[i]:""}</span>`:"").join("");
+  bar.setAttribute("aria-label",PST.map((q,i)=>`${cnt[i]} ${q[1]}`).join(", "));
+  document.getElementById("pleg").innerHTML=PST.map((q,i)=>`<li><i class="${q[2]}"></i><b>${cnt[i]}</b> ${q[1]}</li>`).join("");
+  setT("pallsum",`Ver as ${n} promessas`);
+  document.getElementById("plist").innerHTML=PST.map((q,i)=>cnt[i]?`<h5 class="pgh"><i class="${q[2]}"></i>${q[1]} (${cnt[i]})</h5>`+PROM.filter(x=>x.st===q[0]).map(x=>`<div class="pit"><b>${esc(x.p)}</b><span>${esc(x.a)}${x.s&&x.s!=="—"?" · "+esc(x.s):""}</span></div>`).join(""):"").join("");
+}
+promRender();
+document.getElementById("bt-tema").addEventListener("click",()=>{
+  const r=document.documentElement,d=r.getAttribute("data-theme")==="dark"?"light":"dark";
+  r.setAttribute("data-theme",d);
+  try{localStorage.setItem("folhinha-tema",d)}catch(_){}
+});
+document.getElementById("bt-atualizar").addEventListener("click",()=>{location.reload()});
+document.getElementById("cong").innerHTML=congHTML();
+drawAll();
+const figObs=new ResizeObserver(()=>drawAll());
+for(const k of ["usd","ibv","jur"])figObs.observe(document.getElementById(k));
+document.getElementById("jump").addEventListener("click",ev=>{
+  const a=ev.target.closest("a");if(!a)return;
+  const el=document.getElementById(a.getAttribute("href").slice(1));
+  if(el){ev.preventDefault();el.scrollIntoView({behavior:"smooth",block:"start"})}
+});
+if(/(^|\.)folhinhadobrasil\.com\.br$/.test(location.hostname)){
+  const z=document.getElementById("zap");
+  z.href="https://wa.me/?text="+encodeURIComponent("Folhinha do Brasil: as próximas datas do país, contadas dia a dia. https://folhinhadobrasil.com.br");
+  z.hidden=false;
+}
+const chips=document.getElementById("chips");
+chips.innerHTML=CATS.map(c=>`<button type="button" id="f-${c==="Política"?"politica":c.toLowerCase()}" data-c="${c}" aria-pressed="${c===filt}">${c}</button>`).join("");
+chips.addEventListener("click",ev=>{
+  const b=ev.target.closest("button");if(!b)return;
+  filt=b.dataset.c;
+  for(const o of chips.querySelectorAll("button"))o.setAttribute("aria-pressed",String(o===b));
+  try{localStorage.setItem("contagem-filtro",filt)}catch(_){}
+  render();
+});
+const check=()=>{const t=new Date();greet();if(DN(t.getFullYear(),t.getMonth()+1,t.getDate())!==TT)render()};
+render();
+setInterval(check,60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)check()});
+const tlObs=new ResizeObserver(()=>band());
+tlObs.observe(document.getElementById("tl"));
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(band);
+}
+</script>
+</body>
+</html>

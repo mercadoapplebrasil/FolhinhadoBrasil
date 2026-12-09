@@ -1,1 +1,47 @@
-# FolhinhadoBrasil
+# Folhinha do Brasil — folhinhadobrasil.com.br
+
+Site de uma página só: as próximas datas do Brasil contadas dia a dia, o placar das
+promessas de campanha, o andamento das propostas no Congresso, os ministros do novo
+governo e os gráficos do dólar, da bolsa, dos juros e da inflação desde a eleição de 2026.
+
+## Arquivos
+
+- `index.html` — o site inteiro (HTML, estilo e script num arquivo só).
+- `og.png` — imagem que aparece quando o link é compartilhado (1200×630).
+- `icone.png` — ícone da Tela de Início do celular (180×180).
+- `CNAME` — domínio do GitHub Pages.
+- `robots.txt` e `sitemap.xml` — para o Google.
+- `.nojekyll` — o GitHub Pages publica os arquivos como estão.
+
+## Colocar no ar (mesmo caminho dos outros sites)
+
+1. Pagar o registro do domínio no Registro.br (pedido 32834546).
+2. GitHub, conta `mercadoapplebrasil`: criar o repositório `folhinhadobrasil`, subir estes
+   arquivos e ligar o GitHub Pages no ramo principal, com o domínio `folhinhadobrasil.com.br`.
+3. Cloudflare: adicionar o domínio e criar os registros, todos em "Somente DNS":
+   - A `@` → 185.199.108.153
+   - A `@` → 185.199.109.153
+   - A `@` → 185.199.110.153
+   - A `@` → 185.199.111.153
+   - CNAME `www` → `mercadoapplebrasil.github.io`
+4. Registro.br: trocar os servidores DNS do domínio pelos dois que o Cloudflare indicar.
+5. Esperar a propagação, conferir o domínio no GitHub Pages e marcar "Enforce HTTPS".
+
+## Onde ficam os dados
+
+Tudo o que muda fica em listas no `<script>` do `index.html`; os gráficos, o placar e os
+números saem sozinhos delas:
+
+- `EV` — as datas.
+- `LOG` — "O que mudou".
+- `CONG` — "No Congresso agora".
+- `PROM` e `PROMD` — as 34 promessas e a data da situação.
+- `USD` — dólar (PTAX de venda do Banco Central, série 1 do SGS).
+- `IBOV` — fechamento do Ibovespa.
+- `SELIC` e `IPCA12` — juros e inflação em 12 meses (séries 432 e 13522 do SGS).
+
+Os blocos "Números de agora" e "Quem vai estar no governo" são texto no HTML.
+
+## O que só aparece no domínio
+
+O botão "Compartilhar no WhatsApp" fica escondido fora de `folhinhadobrasil.com.br`.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://folhinhadobrasil.com.br/sitemap.xml
