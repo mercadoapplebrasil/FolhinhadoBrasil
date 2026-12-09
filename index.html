@@ -122,7 +122,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Aria
 .plink[hidden]{display:none}
 </style>
 <nav class="wrap" aria-label="Ir para uma parte da página"><div class="jump" id="jump">
-<a href="#novidades">Novidades</a><a href="#caminho">Linha do tempo</a><a href="#promessas">Promessas</a><a href="#congresso">Congresso</a><a href="#governo">Governo</a><a href="#mercado">Dólar e bolsa</a><a href="#juros">Juros e inflação</a><a href="#datas">Todas as datas</a>
+<a href="#novidades">Novidades</a><a href="#caminho">Linha do tempo</a><a href="#promessas">Promessas</a><a href="#congresso">Congresso</a><a href="#governo">Governo</a><a href="#mercado">Dólar e bolsa</a><a href="#juros">Juros e inflação</a><a href="#datas">Todas as datas</a><a href="#outros">Outros sites</a>
 </div></nav>
 <section class="wrap" id="novidades"><div class="novid">
 <h3 class="disp">O que mudou</h3>
@@ -362,6 +362,23 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Aria
 .foot p{margin:0;max-width:70ch;padding:26px 0 34px}
 </style>
 <section class="wrap"><details class="past" id="past" hidden><summary id="pastsum">Já passou</summary><div id="pastlist"></div></details></section>
+<section class="wrap" id="outros"><div class="prom">
+<h3 class="disp">Acompanhe também</h3>
+<p class="sub">Outros sites com a mesma ideia: o que está acontecendo, dia a dia</p>
+<div class="sites">
+<a href="https://timenovermelho.com.br/"><b>Time no Vermelho</b><span>Os clubes brasileiros proibidos de contratar e as dívidas de cada um</span><small>timenovermelho.com.br</small></a>
+<a href="https://betrack.com.br/"><b>BetTrack</b><span>A contagem para o fim das bets no Brasil</span><small>betrack.com.br</small></a>
+</div>
+</div></section>
+<style>
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:10px;margin-top:8px}
+.sites a{display:block;background:var(--tint);border-radius:16px;padding:14px 16px;color:var(--ink);text-decoration:none;border:2px solid transparent}
+.sites a:hover{border-color:var(--green)}
+.sites a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.sites b{display:block;font:800 22px/1.15 "Baloo 2",Nunito,sans-serif;color:var(--green)}
+.sites span{display:block;margin-top:2px}
+.sites small{display:block;margin-top:6px;color:var(--mute);font-size:13px;font-weight:800}
+</style>
 <footer class="foot"><div class="wrap"><p>Datas conferidas em 9 de dezembro de 2026, às 19h, a partir de notícias e calendários do TSE, do Banco Central, do IBGE e do Congresso. Votações podem ser adiadas. A contagem segue a data deste aparelho e vira sozinha à meia-noite. A Folhinha do Brasil é um site independente, sem ligação com governo ou partidos.</p></div></footer>
 
 <script>
