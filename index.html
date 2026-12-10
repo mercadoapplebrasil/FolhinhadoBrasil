@@ -1242,7 +1242,7 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
       var quando=hoje?(ult.tipoBoletim==="Fechamento"?"Fechamento de hoje":"Hoje, boletim das "+hm):(ult.tipoBoletim==="Fechamento"?"Fechamento de ":"Boletim de ")+d.toLocaleDateString("pt-BR",{day:"numeric",month:"long"});
       var varr="";
       if(ant){ var p=(ult.cotacaoVenda/ant.cotacaoVenda-1)*100; varr=' · <span class="'+(p>0?"sobe":p<0?"desce":"")+'">'+(p>0?"▲ +":p<0?"▼ ":"")+br(p,2).replace("-","−")+"%</span>"; }
-      box.innerHTML="<b>R$ "+br(ult.cotacaoVenda,2)+"</b><span>Dólar"+(hoje&&ult.tipoBoletim!=="Fechamento"?' <em class="vivo"><i></i>ao vivo</em>':"")+"</span><small>"+quando+varr+'. PTAX do <a href="https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes" target="_blank" rel="noopener">Banco Central</a></small>';
+      box.innerHTML="<b>R$ "+br(ult.cotacaoVenda,2)+"</b><span>Dólar"+(hoje&&ult.tipoBoletim!=="Fechamento"?' <em class="vivo"><i></i>ao vivo</em>':"")+"</span><small>"+quando+varr+'<br>Fonte: <a href="https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes" target="_blank" rel="noopener">Banco Central</a> (PTAX)</small>';
       box.title="Cotação PTAX de venda: R$ "+br(ult.cotacaoVenda,4);
     }).catch(function(){});
   };
