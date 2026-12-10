@@ -8,7 +8,9 @@ governo e os gráficos do dólar, da bolsa, dos juros e da inflação desde a el
 
 - `index.html` — o site inteiro (HTML, estilo e script num arquivo só).
 - `og.png` — imagem que aparece quando o link é compartilhado (1200×630).
-- `icone.png` — ícone da Tela de Início do celular (180×180).
+- `apple-touch-icon.png`, `favicon.ico`, `favicon.svg`, `favicon-32.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png` e `manifest.webmanifest` — ícones e instalação na Tela de Início. (`icone.png` é o ícone antigo, sem uso.)
+- `404.html` e `privacidade/index.html` — páginas de apoio, geradas por `tools/paginas.py` (o texto muda lá).
+- `ROADMAP.md` — o que já foi feito e o que vem a seguir. `google5dd4744fd3b29297.html` verifica o Search Console (não apagar).
 - `CNAME` — domínio do GitHub Pages.
 - `robots.txt` e `sitemap.xml` — para o Google.
 - `.nojekyll` — o GitHub Pages publica os arquivos como estão.
@@ -52,3 +54,8 @@ A tarefa agendada "Atualizar Folhinha do Brasil" (dias úteis, por volta das 6h,
 atualiza a página no artefato do Claude e depois copia o `index.html` para cá com
 `python3 -I tools/espelhar.py <arquivo baixado do artefato>`. O script tira as cascas de
 visualização, confere a página e só grava se estiver inteira.
+
+## Padrão dos sites (09/12/2026)
+
+`tools/aplicar-padrao.py` mantém no `index.html` o que todos os sites do Vila têm: ícones completos, tema claro por padrão com a cor da barra do navegador por tema, link de pular para o conteúdo, `<main>`, JSON-LD, contraste do verde e link de Privacidade.
+O `tools/espelhar.py` chama esse script depois de copiar a página, então o padrão volta sozinho mesmo que a página do artefato seja regravada. As mesmas trocas (`python3 tools/aplicar-padrao.py --json`) valem na página original.

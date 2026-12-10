@@ -1,0 +1,5 @@
+# GitHub Pages: publica só o site. Os arquivos de documentação ficam no repositório.
+exclude:
+  - README.md
+  - ROADMAP.md
+  - tools

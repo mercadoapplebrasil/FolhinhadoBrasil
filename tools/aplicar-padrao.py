@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Aplica o padrão dos sites do Vila (09/12/2026) no index.html da Folhinha do Brasil. Idempotente.
+
+Por que existe: o index.html é espelho da página "Folhinha do Brasil" no Claude, e a tarefa agendada regrava
+o arquivo a cada atualização. Este script devolve o padrão (ícones completos, tema claro/escuro com cor da barra,
+link de pular, <main>, JSON-LD, contraste do verde, link de Privacidade). O espelhar.py chama este script depois de copiar.
+  python3 tools/aplicar-padrao.py            aplica no index.html
+  python3 tools/aplicar-padrao.py --json     imprime as trocas (antigo/novo) em JSON, para o edit_version da página original
+As mesmas trocas valem nos dois lugares.
+"""
+import json, re, sys, os
+
+SITE = 'https://folhinhadobrasil.com.br/'
+DESC = 'As próximas datas do Brasil, contadas dia a dia: governo, Congresso e economia, com o placar das promessas de campanha e o dólar, a bolsa e os juros desde a eleição de 2026.'
+LD = json.dumps({'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Folhinha do Brasil', 'url': SITE, 'inLanguage': 'pt-BR', 'description': DESC},
+                ensure_ascii=False, separators=(',', ':'))
+CLARO, ESCURO = '#7dc9ff', '#081b41'   # cor do topo da página em cada tema (a barra do navegador acompanha)
+
+HEAD_NOVO = f'''<meta property="og:image:alt" content="Folhinha do Brasil: as próximas datas do Brasil, contadas dia a dia">
+<meta name="twitter:title" content="Folhinha do Brasil">
+<meta name="twitter:description" content="{DESC}">
+<meta name="twitter:image" content="{SITE}og.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" href="{SITE}favicon.ico" sizes="any">
+<link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{SITE}favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{SITE}apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="{SITE}manifest.webmanifest">
+<script type="application/ld+json">{LD}</script>
+<script>try{{var t=localStorage.getItem("folhinha-tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="dark"?"{ESCURO}":"{CLARO}"}}catch(e){{}}</script>'''
+
+CSS_NOVO = '''.pular{position:absolute;left:12px;top:-80px;z-index:99999;background:#fff;color:#111;padding:10px 16px;border-radius:10px;font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.35)}.pular:focus{top:12px;outline:3px solid #1a73e8}
+#bt-tema .sol{display:none}:root[data-theme=dark] #bt-tema .lua{display:none}:root[data-theme=dark] #bt-tema .sol{display:block}
+.foot p.foot-l{padding:0 0 30px;margin-top:-14px}.foot-l a{color:#fff;font-weight:700}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>'''
+
+BOTAO_NOVO = ('<button type="button" id="bt-tema" aria-label="Mudar para o modo escuro" aria-pressed="false" title="Modo claro ou escuro">'
+ '<svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>'
+ '<svg class="sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>')
+
+JS_NOVO = f'''{{const bt=document.getElementById("bt-tema"),rz=document.documentElement,mt=document.querySelector('meta[name="theme-color"]');
+const rotulo=()=>{{const e=rz.getAttribute("data-theme")==="dark";bt.setAttribute("aria-label",e?"Mudar para o modo claro":"Mudar para o modo escuro");bt.setAttribute("aria-pressed",e?"true":"false");if(mt)mt.content=e?"{ESCURO}":"{CLARO}"}};
+bt.addEventListener("click",()=>{{const d=rz.getAttribute("data-theme")==="dark"?"light":"dark";rz.setAttribute("data-theme",d);try{{localStorage.setItem("folhinha-tema",d)}}catch(_){{}}rotulo()}});
+rotulo()}}'''
+
+
+def trocas(h):
+    """Lista de (antigo, novo) que faltam em h; cada antigo aparece uma vez."""
+    out = []
+
+    def add(antigo, novo, marca):
+        if marca in h:
+            return
+        if h.count(antigo) != 1:
+            raise SystemExit('trecho não achado exatamente uma vez (%d): %s' % (h.count(antigo), antigo[:80]))
+        out.append((antigo, novo))
+
+    # 1) verde de texto mais escuro no claro: #00843d dava 4,32:1 sobre o fundo claro dos chips; #00702f dá mais de 5:1
+    add('--green:#00843d;--field:#00843d;', '--green:#00702f;--field:#00843d;', '--green:#00702f;')
+    # 2) cabeçalho: ícones completos, twitter, JSON-LD, tema inicial com cor da barra
+    m = re.search(r'<link rel="icon" href="data:image/svg\+xml[^\n]*\n<link rel="apple-touch-icon" href="icone\.png">\n<script>try\{var t=localStorage\.getItem\("folhinha-tema"\);[^\n]*</script>', h)
+    if 'rel="manifest"' not in h:
+        if not m:
+            raise SystemExit('bloco do cabeçalho não achado')
+        out.append((m.group(0), HEAD_NOVO))
+    add('<meta name="theme-color" content="#00843d">', '<meta name="theme-color" content="%s">' % CLARO, 'content="%s">' % CLARO)
+    # 3) CSS do link de pular, troca de ícone do tema e link do rodapé; link de pular no começo do corpo
+    add('</style>\n</head>\n<body>', CSS_NOVO, '.pular{')
+    # 4) botão de tema com os dois ícones
+    m = re.search(r'<button type="button" id="bt-tema".*?</button>', h)
+    if 'class="lua"' not in h:
+        out.append((m.group(0), BOTAO_NOVO))
+    # 5) <main> em volta do conteúdo (a lista vira div para não ter dois main)
+    add('<section class="wrap"><div class="hero" id="hero" aria-live="polite"></div></section>',
+        '<main id="conteudo">\n<section class="wrap"><div class="hero" id="hero" aria-live="polite"></div></section>', '<main id="conteudo">')
+    add('<main class="wrap" id="lista"></main>', '<div class="wrap" id="lista"></div>', '<div class="wrap" id="lista"></div>')
+    add('<footer class="foot">', '</main>\n<footer class="foot">', '</main>\n<footer class="foot">')
+    add('sem ligação com governo ou partidos.</p></div></footer>',
+        'sem ligação com governo ou partidos.</p><p class="foot-l"><a href="%sprivacidade/">Privacidade</a></p></div></footer>' % SITE, 'privacidade/">Privacidade')
+    # 6) botão de tema: rótulo dinâmico, aria-pressed e cor da barra do navegador
+    m = re.search(r'document\.getElementById\("bt-tema"\)\.addEventListener\("click",\(\)=>\{\n[^\n]*\n[^\n]*\n[^\n]*\n\}\);', h)
+    if 'const rotulo=' not in h:
+        if not m:
+            raise SystemExit('script do botão de tema não achado')
+        out.append((m.group(0), JS_NOVO))
+    return out
+
+
+if __name__ == '__main__':
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html')
+    h = open(p, encoding='utf-8').read()
+    t = trocas(h)
+    if '--json' in sys.argv:
+        print(json.dumps([{'old_text': a, 'new_text': b} for a, b in t], ensure_ascii=False))
+        sys.exit(0)
+    for a, b in t:
+        h = h.replace(a, b, 1)
+    open(p, 'w', encoding='utf-8').write(h)
+    print('trocas aplicadas: %d%s' % (len(t), '' if t else ' (já estava no padrão)'))

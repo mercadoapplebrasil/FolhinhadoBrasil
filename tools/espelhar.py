@@ -25,6 +25,21 @@ def falha(msg):
     sys.exit(1)
 
 
+def aplicar_padrao(h):
+    """Devolve o padrão dos sites (ícones, tema, link de pular, main...) se a página do artefato não o tiver.
+    Veja tools/aplicar-padrao.py. Se algum trecho não for achado, avisa e grava a página como veio."""
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("padrao", RAIZ / "tools" / "aplicar-padrao.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        for antigo, novo in mod.trocas(h):
+            h = h.replace(antigo, novo, 1)
+    except SystemExit as e:
+        print("aviso: padrão dos sites não aplicado (%s)" % e)
+    return h
+
+
 def main():
     if len(sys.argv) != 2:
         falha("informe o caminho do index.html baixado do artefato")
@@ -58,6 +73,7 @@ def main():
             falha("o script da página tem erro de sintaxe:\n" + r.stderr[:600])
     else:
         print("aviso: node não encontrado, sintaxe do script não conferida")
+    h = aplicar_padrao(h)
     destino = RAIZ / "index.html"
     atual = destino.read_text(encoding="utf-8") if destino.exists() else ""
     if atual == h:
