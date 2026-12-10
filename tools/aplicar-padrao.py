@@ -49,15 +49,20 @@ bt.addEventListener("click",()=>{{const d=rz.getAttribute("data-theme")==="dark"
 rotulo()}}'''
 
 
+AVISOS = []   # trechos que não foram achados: o resto do padrão é aplicado mesmo assim
+
+
 def trocas(h):
     """Lista de (antigo, novo) que faltam em h; cada antigo aparece uma vez."""
     out = []
+    AVISOS.clear()
 
     def add(antigo, novo, marca):
         if marca in h:
             return
         if h.count(antigo) != 1:
-            raise SystemExit('trecho não achado exatamente uma vez (%d): %s' % (h.count(antigo), antigo[:80]))
+            AVISOS.append('trecho não achado exatamente uma vez (%d): %s' % (h.count(antigo), antigo[:80]))
+            return
         out.append((antigo, novo))
 
     # 1) verde de texto mais escuro no claro: #00843d dava 4,32:1 sobre o fundo claro dos chips; #00702f dá mais de 5:1
@@ -66,14 +71,15 @@ def trocas(h):
     m = re.search(r'<link rel="icon" href="data:image/svg\+xml[^\n]*\n<link rel="apple-touch-icon" href="icone\.png">\n<script>try\{var t=localStorage\.getItem\("folhinha-tema"\);[^\n]*</script>', h)
     if 'rel="manifest"' not in h:
         if not m:
-            raise SystemExit('bloco do cabeçalho não achado')
-        out.append((m.group(0), HEAD_NOVO))
+            AVISOS.append('bloco do cabeçalho não achado')
+        else:
+            out.append((m.group(0), HEAD_NOVO))
     add('<meta name="theme-color" content="#00843d">', '<meta name="theme-color" content="%s">' % CLARO, 'content="%s">' % CLARO)
     # 3) CSS do link de pular, troca de ícone do tema e link do rodapé; link de pular no começo do corpo
     add('</style>\n</head>\n<body>', CSS_NOVO, '.pular{')
     # 4) botão de tema com os dois ícones
     m = re.search(r'<button type="button" id="bt-tema".*?</button>', h)
-    if 'class="lua"' not in h:
+    if 'class="lua"' not in h and m:
         out.append((m.group(0), BOTAO_NOVO))
     # 5) <main> em volta do conteúdo (a lista vira div para não ter dois main)
     add('<section class="wrap"><div class="hero" id="hero" aria-live="polite"></div></section>',
@@ -86,8 +92,9 @@ def trocas(h):
     m = re.search(r'document\.getElementById\("bt-tema"\)\.addEventListener\("click",\(\)=>\{\n[^\n]*\n[^\n]*\n[^\n]*\n\}\);', h)
     if 'const rotulo=' not in h:
         if not m:
-            raise SystemExit('script do botão de tema não achado')
-        out.append((m.group(0), JS_NOVO))
+            AVISOS.append('script do botão de tema não achado')
+        else:
+            out.append((m.group(0), JS_NOVO))
     return out
 
 
@@ -95,6 +102,8 @@ if __name__ == '__main__':
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'index.html')
     h = open(p, encoding='utf-8').read()
     t = trocas(h)
+    for a in AVISOS:
+        print('aviso:', a, file=sys.stderr)
     if '--json' in sys.argv:
         print(json.dumps([{'old_text': a, 'new_text': b} for a, b in t], ensure_ascii=False))
         sys.exit(0)

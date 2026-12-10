@@ -35,6 +35,8 @@ def aplicar_padrao(h):
         spec.loader.exec_module(mod)
         for antigo, novo in mod.trocas(h):
             h = h.replace(antigo, novo, 1)
+        for aviso in getattr(mod, "AVISOS", []):
+            print("aviso (padrão): " + aviso)
     except SystemExit as e:
         print("aviso: padrão dos sites não aplicado (%s)" % e)
     return h
