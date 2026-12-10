@@ -16,6 +16,7 @@ Atualizado em 09/12/2026.
 - [x] HTTPS obrigatório ligado no GitHub Pages (09/12)
 - [x] Identidade visual (09/12): símbolo novo (a folhinha com o sol nascendo atrás do morro) no topo do site e em todos os ícones; logo, guia em PDF e arquivos no Drive › DESENVOLVEDOR › SITES › Folhinha do Brasil
 - [x] Rodapé menor (09/12): duas linhas, letra 13px, mesmo aviso de independência
+- [x] **Versão 1.0 (10/12/2026): lançamento público.** O número da versão fica no rodapé; mudança grande daqui pra frente vira 1.1, 1.2…
 
 ## Próximos (em ordem)
 - [ ] Conferir, nas próximas atualizações automáticas, que o padrão continua no ar (o espelhar.py devolve sozinho)
