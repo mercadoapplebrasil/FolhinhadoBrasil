@@ -1024,6 +1024,58 @@ function t(){var h=f.format(new Date()).replace(":","h");p.innerHTML="Agora: <b>
 t();setInterval(t,15000);document.addEventListener("visibilitychange",function(){if(!document.hidden)t();});
 })();</script>
 <!--/hora-->
+<!--mnl-->
+<style>
+#gaveta{--mn-bg:var(--bg);--mn-tx:var(--ink);--mn-ln:var(--line);--mn-mu:var(--mute);--mn-cx:var(--tint);--mn-ac:var(--deep)}
+:root[data-theme="dark"] #gaveta{}
+#mbtn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.mn-fundo{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9990}
+.mn-fundo[hidden],#gaveta[hidden]{display:none}
+#gaveta{position:fixed;top:0;right:0;bottom:0;width:min(320px,86vw);box-sizing:border-box;margin:0;background:var(--mn-bg);color:var(--mn-tx);z-index:9991;
+ padding:calc(18px + env(safe-area-inset-top,0px)) 20px calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:4px;overflow:auto;overscroll-behavior:contain;
+ box-shadow:-10px 0 40px rgba(0,0,0,.3);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:left;text-transform:none;letter-spacing:0}
+#gaveta .mn-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+#gaveta .mn-top img{width:44px;height:44px;flex:none;border-radius:12px;background:#fff;object-fit:contain}
+#gaveta .mn-top b{flex:1;font-size:20px;font-weight:800;line-height:1.15;color:inherit}
+#gaveta #gx{width:48px;height:48px;flex:none;margin:0;padding:0;border:0;border-radius:12px;background:var(--mn-cx);color:var(--mn-tx);display:flex;align-items:center;justify-content:center;cursor:pointer}
+#gaveta #gx svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+#gaveta a{display:flex;align-items:center;gap:12px;min-height:56px;padding:0 14px;border-radius:12px;color:var(--mn-tx);font-weight:700;font-size:20px;line-height:1.2;text-decoration:none}
+#gaveta a svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#gaveta a:hover,#gaveta a:focus-visible{background:var(--mn-cx);color:var(--mn-ac)}
+#gaveta a:focus-visible,#gaveta #gx:focus-visible,#mbtn:focus-visible{outline:3px solid #2f7bf5;outline-offset:2px}
+#gaveta .ginfo{margin-top:auto;padding:16px 14px 6px;border-top:1px solid var(--mn-ln);color:var(--mn-mu);font-size:17px;line-height:1.5}
+html.mn-trava,html.mn-trava body{overflow:hidden}
+
+</style>
+<div class="mn-fundo" id="mnFundo" hidden></div>
+<nav id="gaveta" aria-label="Menu" hidden>
+  <div class="mn-top"><img src="/favicon.svg" width="44" height="44" alt=""><b>Folhinha do Brasil</b><button type="button" id="gx" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a href="#novidades">Novidades</a>
+  <a href="#governo">Ministros</a>
+  <a href="#congresso">Congresso</a>
+  <a href="#stf">STF</a>
+  <a href="#numeros">Números</a>
+  <a href="#mercado">Dólar e bolsa</a>
+  <a href="#promessas">Promessas</a>
+  <a href="#caminho">Linha do tempo</a>
+  <a href="#todas">Todas as datas</a>
+  <a href="#outros">Outros sites</a>
+  <div class="ginfo">As próximas datas do Brasil, contadas dia a dia.</div>
+</nav>
+<script>/* menu lateral (☰), igual ao da Lotérica da Avenida */(function(){var D=document,g=D.getElementById("gaveta"),f=D.getElementById("mnFundo"),x=D.getElementById("gx");if(!g||D.getElementById("mbtn"))return;
+var ref=D.querySelector(".tools #bt-atualizar");if(!ref)return;
+var b=D.createElement("button");b.type="button";b.id="mbtn";if("")b.className="";b.title="Menu";
+b.setAttribute("aria-label","Abrir menu");b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","gaveta");b.innerHTML="<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 7h16M4 12h16M4 17h16\"/><\/svg>";
+ref.parentNode.appendChild(b);
+var t=null;
+function abre(){clearTimeout(t);g.hidden=false;f.hidden=false;b.setAttribute("aria-expanded","true");D.documentElement.classList.add("mn-trava");x.focus();}
+function fecha(v){if(g.hidden)return;f.hidden=true;b.setAttribute("aria-expanded","false");D.documentElement.classList.remove("mn-trava");g.hidden=true;if(v!==false)b.focus();}
+b.addEventListener("click",abre);x.addEventListener("click",function(){fecha();});f.addEventListener("click",function(){fecha();});
+D.addEventListener("keydown",function(e){if(g.hidden)return;if(e.key==="Escape"){fecha();return;}
+ if(e.key==="Tab"){var L=g.querySelectorAll("a,button"),p=L[0],u=L[L.length-1];if(e.shiftKey&&D.activeElement===p){e.preventDefault();u.focus();}else if(!e.shiftKey&&D.activeElement===u){e.preventDefault();p.focus();}}});
+g.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(a&&!a.hasAttribute("data-ntf"))fecha(false);});
+})();</script>
+<!--/mnl-->
 <!--ntfcfg-->
 <style>
 #ntfDlg{--nd-bg:var(--bg);--nd-tx:var(--ink);--nd-ln:var(--line);--nd-mu:var(--mute);--nd-cx:var(--tint);--nd-ac:var(--deep);--nd-at:#FFFFFF;--nd-er:#B3261E}
@@ -1068,10 +1120,9 @@ t();setInterval(t,15000);document.addEventListener("visibilitychange",function()
 #ntfDlg button:focus-visible,#ntfDlg input:focus-visible{outline:3px solid #2f7bf5;outline-offset:2px}
 html.nd-trava{overflow:hidden}
 @media(prefers-reduced-motion:reduce){#ntfDlg[open]{animation:none}#ntfDlg .nd-op input,#ntfDlg .nd-op input::after{transition:none}}
-
 </style>
 <script>/* Notificações: entrada no menu ou sino no topo, e painel para ligar, escolher os tipos e desligar, neste aparelho */(function(){
-var SITE="folhinha",APP="Folhinha do Brasil",OPC=[["novidade", "O que mudou", "datas, votações e promessas que mudaram"]],URL_AV="https://script.google.com/macros/s/AKfycbwTXmlf5700IKkkn9KEol27qTDa4AaQzSnj7fDVmZSCJBTBgXOPOsgkc29HC7PqpWewgQ/exec",CHAVE="BP3mwAw_Cx5-83M1JYOlnMAJ0fv8g3hyv7MVThqGEl4BeL98MdwdPLU9Um1q1laZitIfcnqsvvOGoZaqeN5eSPw",ENTRADA={"antes": ".tools #bt-atualizar", "classe": "", "id": "bt-ntf", "html": "<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8\"/><path d=\"M10 20a2 2 0 0 0 4 0\"/><\/svg>"},SYNC=true,CH="ntf-off-"+SITE,SAI="ntf-sai-"+SITE;
+var SITE="folhinha",APP="Folhinha do Brasil",OPC=[["novidade", "O que mudou", "datas, votações e promessas que mudaram"]],URL_AV="https://script.google.com/macros/s/AKfycbwTXmlf5700IKkkn9KEol27qTDa4AaQzSnj7fDVmZSCJBTBgXOPOsgkc29HC7PqpWewgQ/exec",CHAVE="BP3mwAw_Cx5-83M1JYOlnMAJ0fv8g3hyv7MVThqGEl4BeL98MdwdPLU9Um1q1laZitIfcnqsvvOGoZaqeN5eSPw",ENTRADA="menu",SYNC=true,CH="ntf-off-"+SITE,SAI="ntf-sai-"+SITE;
 var D=document,H=D.documentElement,T=null;
 var SINO='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>';
 var XIS='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';

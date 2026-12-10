@@ -143,6 +143,14 @@ def trocas(h):
     for antigo in ('const t=new Date(),T=DN(', 'const t=new Date();\n  h+=`<div class="mo"', 'const t=new Date(),y0=',
                    'const t=new Date();\n  for(let k=1', 'const t=new Date(),dT=', 'const check=()=>{const t=new Date();'):
         add(antigo, antigo.replace('new Date()', 'agoraBR()'), antigo.replace('new Date()', 'agoraBR()'))
+    # 14) menu ☰ igual ao da Lotérica (10/12/2026); bloco em tools/menu.html (gerado pelo menu_lateral.py). Vem antes das notificações:
+    #     o item "Notificações" entra na gaveta quando o painel monta
+    try:
+        mn = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'menu.html'), encoding='utf-8').read()
+        anc = '<!--ntfcfg-->' if '<!--ntfcfg-->' in h else '</body>'
+        add(anc, mn + anc, '<!--mnl-->')
+    except OSError:
+        AVISOS.append('tools/menu.html não achado')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
