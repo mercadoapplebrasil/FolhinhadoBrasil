@@ -49,6 +49,7 @@ bt.addEventListener("click",()=>{{const d=rz.getAttribute("data-theme")==="dark"
 rotulo()}}'''
 
 
+CREDITO = 'Site feito pela <a href="https://jcledmidia.com.br/" rel="noopener">JC Mídia</a> · '
 AVISOS = []   # trechos que não foram achados: o resto do padrão é aplicado mesmo assim
 
 
@@ -107,6 +108,8 @@ def trocas(h):
             out.append((m.group(0), JS_NOVO))
     # 7) seções que abrem e fecham (09/12/2026)
     add(SECOES_ANCORA, SECOES_ANCORA + '\n' + secoes_tag(), 'data-secoes=')
+    # 9) crédito "Site feito pela JC Mídia" no rodapé (10/12/2026)
+    add('partidos.&nbsp;· Versão 1.0', 'partidos.&nbsp;· %sVersão 1.0' % CREDITO, 'jcledmidia.com.br')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
