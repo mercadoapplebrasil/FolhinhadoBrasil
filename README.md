@@ -65,3 +65,6 @@ O `tools/espelhar.py` chama esse script depois de copiar a página, então o pad
 
 ## Dólar agora (10/12/2026)
 O card "Dólar" de "Números de agora" (`id="dolarAgora"`) busca sozinho a PTAX do Banco Central (API oficial Olinda) a cada 5 minutos e mostra o último boletim do dia (10h, 11h, 12h e fechamento às 13h). O valor escrito no HTML é só o reserva, se a API falhar. Não apagar o bloco `<!--dolar-agora-->` do fim da página.
+
+## Faixa "Agora" no topo (10/12/2026)
+Faixa rolando acima do cabeçalho (bloco `<!--faixa-->` no fim da página). Monta sozinha a partir do dólar ao vivo, de "Números de agora", das 4 últimas de "O que mudou" e dos próximos 7 dias. Não precisa editar: atualizar essas seções já atualiza a faixa. Tem botão de pausa e fica parada para quem pede menos movimento.

@@ -1223,6 +1223,65 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
 })();</script>
 <!--/ntfcfg-->
 <!--xtr--><script src="/extras.js?v=5" defer></script>
+<!--faixa--><style>
+#faixa{display:flex;align-items:stretch;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;padding-top:env(safe-area-inset-top,0px);position:relative;z-index:2}
+#faixa .fx-tag{flex:none;display:flex;align-items:center;gap:6px;background:#C8102E;color:#fff;font-weight:800;letter-spacing:.06em;font-size:12px;padding:0 12px;text-transform:uppercase}
+#faixa .fx-tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:fxp 1.4s ease-in-out infinite}
+@keyframes fxp{50%{opacity:.2}}
+#faixa .fx-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+#faixa .fx-tr{display:flex;width:max-content;animation:fxr var(--fx-t,60s) linear infinite}
+#faixa .fx-tr ul{display:flex;list-style:none;margin:0;padding:0}
+#faixa li{display:flex;align-items:center;white-space:nowrap;padding:0 18px;min-height:36px}
+#faixa li+li:before,#faixa ul+ul li:first-child:before{content:"";width:5px;height:5px;border-radius:50%;background:#F7C948;margin:0 18px 0 -18px}
+#faixa a{color:#fff;text-decoration:none}#faixa a:hover{text-decoration:underline}
+#faixa b{color:#F7C948;margin-right:6px}#faixa .up{color:#FF8A80}#faixa .dn{color:#7EE2A8}
+#faixa.pausa .fx-tr,#faixa:hover .fx-tr,#faixa:focus-within .fx-tr{animation-play-state:paused}
+#faixa .fx-pp{flex:none;width:40px;border:0;background:#0B2E1A;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(255,255,255,.15)}
+#faixa .fx-pp svg{width:16px;height:16px}
+@keyframes fxr{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){#faixa .fx-tr{animation:none}#faixa .fx-vp{overflow-x:auto}#faixa .fx-tr ul+ul{display:none}#faixa .fx-pp,#faixa .fx-tag i{display:none}}
+</style>
+<script>
+/* Faixa rolando no topo, como nos canais de notícia (10/12/2026). Monta sozinha com o que já está na página:
+   dólar ao vivo (#dolarAgora), Selic (Números de agora), as últimas de "O que mudou" (#log) e os próximos 7 dias (#semana). */
+(function(){
+  var D=document, hd=D.querySelector("header.sky"); if(!hd) return;
+  var f=D.createElement("div"); f.id="faixa"; f.setAttribute("role","region"); f.setAttribute("aria-label","Últimas da Folhinha");
+  f.innerHTML='<span class="fx-tag"><i></i>Agora</span><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button>';
+  hd.parentNode.insertBefore(f,hd);
+  var tr=f.querySelector(".fx-tr"), pp=f.querySelector(".fx-pp");
+  var P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
+  var T='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+  var pausado=false; try{ pausado=localStorage.getItem("fx-pausa")==="1"; }catch(e){}
+  var pinta=function(){ f.classList.toggle("pausa",pausado); pp.innerHTML=pausado?T:P; pp.setAttribute("aria-label",pausado?"Continuar a faixa":"Pausar a faixa"); };
+  pp.addEventListener("click",function(){ pausado=!pausado; try{ localStorage.setItem("fx-pausa",pausado?"1":"0"); }catch(e){} pinta(); });
+  pinta();
+  var esc=function(t){ return String(t).replace(/[&<>"]/g,function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
+  var txt=function(e){ return e?e.textContent.replace(/\s+/g," ").trim():""; };
+  var monta=function(){
+    var it=[];
+    var d=D.getElementById("dolarAgora");
+    if(d){ var v=txt(d.querySelector("b")), sm=d.querySelector("small"), up=sm&&sm.querySelector(".sobe,.desce");
+      var q=sm?txt(sm).split("·")[0].replace(/Fonte:.*/,"").replace("Hoje, boletim das","").trim():"";
+      it.push('<a href="#mercado"><b>Dólar</b>'+esc(v)+(up?' <span class="'+(up.className==="sobe"?"up":"dn")+'">'+esc(txt(up))+"</span>":"")+(q?" · "+esc(q):"")+"</a>"); }
+    var n=D.querySelectorAll("#numeros .nums > div");
+    Array.prototype.forEach.call(n,function(x){ if(x.id==="dolarAgora") return; var k=txt(x.querySelector("span")), val=txt(x.querySelector("b"));
+      if(k&&val) it.push('<a href="#numeros"><b>'+esc(k)+"</b>"+esc(val)+"</a>"); });
+    Array.prototype.slice.call(D.querySelectorAll("#log li"),0,4).forEach(function(li){ var t=txt(li.querySelector("time")), c=txt(li).replace(t,"").trim();
+      if(c) it.push('<a href="#novidades"><b>'+esc(t)+"</b>"+esc(c)+"</a>"); });
+    Array.prototype.slice.call(D.querySelectorAll("#semana li"),0,3).forEach(function(li){ var w=txt(li.querySelector(".swd")), b=txt(li.querySelector("b")), s=txt(li.querySelector("small"));
+      if(b) it.push('<a href="#caminho"><b>'+esc(s||w)+"</b>"+esc(b)+"</a>"); });
+    if(!it.length) return;
+    var ul="<ul>"+it.map(function(h){ return "<li>"+h+"</li>"; }).join("")+"</ul>";
+    if(tr._h===ul) return; tr._h=ul; /* só refaz quando muda, para a faixa não pular */
+    tr.innerHTML=ul+ul.replace("<ul>",'<ul aria-hidden="true">').replace(/<a /g,'<a tabindex="-1" ');
+    var w=tr.scrollWidth/2; tr.style.setProperty("--fx-t",Math.max(25,Math.round(w/70))+"s");
+  };
+  var vez=0, espera=function(){ monta(); if(++vez<6) setTimeout(espera,1500); };
+  if(D.readyState==="loading") D.addEventListener("DOMContentLoaded",espera); else espera();
+  var dol=D.getElementById("dolarAgora"); if(dol&&window.MutationObserver) new MutationObserver(function(){ monta(); }).observe(dol,{childList:true,subtree:true});
+})();
+</script><!--/faixa-->
 <!--dolar-agora--><style>#dolarAgora .vivo{display:inline-flex;align-items:center;gap:5px;font-size:.78em;font-weight:700;color:var(--green);margin-left:6px;vertical-align:middle}#dolarAgora .vivo i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:dvivo 1.6s ease-in-out infinite}@keyframes dvivo{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){#dolarAgora .vivo i{animation:none}}#dolarAgora .sobe{color:#B42318}#dolarAgora .desce{color:#067647}html[data-theme="dark"] #dolarAgora .sobe,html[data-tema="escuro"] #dolarAgora .sobe{color:#F97066}html[data-theme="dark"] #dolarAgora .desce,html[data-tema="escuro"] #dolarAgora .desce{color:#47CD89}</style>
 <script>
 /* Dólar agora (10/12/2026): PTAX do Banco Central (API oficial Olinda), boletins das 10h, 11h, 12h e 13h. Atualiza sozinho a cada 5 minutos. */
