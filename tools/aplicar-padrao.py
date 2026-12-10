@@ -154,9 +154,11 @@ def trocas(h):
     # 15) frase de missão logo no topo (10/12/2026): quem abre o site entende para que ele serve. Texto em tools/missao.html (gerado pelo missao.py)
     try:
         mi = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'missao.html'), encoding='utf-8').read()
-        add('</header>\n', '</header>\n' + mi, '<!--missao-->')
+        add('<main id="conteudo">\n', '<main id="conteudo">\n' + mi, '<!--missao-->')
     except OSError:
         AVISOS.append('tools/missao.html não achado')
+    # 16) extras.js (10/12/2026): sons curtos, "Compartilhar o site" no menu e página sempre nova no web app
+    add('</body>', '<!--xtr--><script src="/extras.js?v=1" defer></script>' + '\n</body>', '/extras.js')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
