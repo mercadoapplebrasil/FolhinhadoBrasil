@@ -14,6 +14,8 @@ Atualizado em 09/12/2026.
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador, sem violação
 - [x] Search Console verificado pelo arquivo HTML e sitemap processado (09/12)
 - [x] HTTPS obrigatório ligado no GitHub Pages (09/12)
+- [x] Identidade visual (09/12): símbolo novo (a folhinha com o sol nascendo atrás do morro) no topo do site e em todos os ícones; logo, guia em PDF e arquivos no Drive › DESENVOLVEDOR › SITES › Folhinha do Brasil
+- [x] Rodapé menor (09/12): duas linhas, letra 13px, mesmo aviso de independência
 
 ## Próximos (em ordem)
 - [ ] Conferir, nas próximas atualizações automáticas, que o padrão continua no ar (o espelhar.py devolve sozinho)
