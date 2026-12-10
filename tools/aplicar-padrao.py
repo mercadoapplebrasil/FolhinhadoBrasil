@@ -52,6 +52,16 @@ rotulo()}}'''
 AVISOS = []   # trechos que não foram achados: o resto do padrão é aplicado mesmo assim
 
 
+SECOES_CFG = '#novidades,#caminho,#promessas,#congresso:fechada,#governo:fechada,#mercado:fechada,#juros:fechada,#outros'
+SECOES_ANCORA = 'Privacidade</a></p></div></footer>'
+
+
+def secoes_tag():
+    js = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'secoes.js'), encoding='utf-8').read()
+    js = js[js.index('(function'):].strip()
+    return '<script data-chave="inicio" data-secoes="%s">\n%s\n</script>' % (SECOES_CFG, js)
+
+
 def trocas(h):
     """Lista de (antigo, novo) que faltam em h; cada antigo aparece uma vez."""
     out = []
@@ -95,6 +105,8 @@ def trocas(h):
             AVISOS.append('script do botão de tema não achado')
         else:
             out.append((m.group(0), JS_NOVO))
+    # 7) seções que abrem e fecham (09/12/2026)
+    add(SECOES_ANCORA, SECOES_ANCORA + '\n' + secoes_tag(), 'data-secoes=')
     return out
 
 
