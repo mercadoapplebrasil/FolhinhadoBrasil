@@ -53,7 +53,7 @@ CREDITO = 'Site feito pela <a href="https://jcledmidia.com.br/" rel="noopener">J
 AVISOS = []   # trechos que não foram achados: o resto do padrão é aplicado mesmo assim
 
 
-SECOES_CFG = '#novidades,#congresso,#numeros,#mercado:fechada,#juros:fechada,#promessas,#governo:fechada,#caminho,#outros'
+SECOES_CFG = '#novidades,#governo,#congresso,#stf,#numeros,#mercado:fechada,#juros:fechada,#promessas,#caminho,#outros'
 SECOES_ANCORA = 'Privacidade</a></p></div></footer>'
 
 
