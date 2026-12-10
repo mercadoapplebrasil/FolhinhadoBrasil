@@ -158,7 +158,7 @@ def trocas(h):
     except OSError:
         AVISOS.append('tools/missao.html não achado')
     # 16) extras.js (10/12/2026): sons curtos, "Compartilhar o site" no menu e página sempre nova no web app
-    add('</body>', '<!--xtr--><script src="/extras.js?v=2" defer></script>' + '\n</body>', '/extras.js')
+    add('</body>', '<!--xtr--><script src="/extras.js?v=4" defer></script>' + '\n</body>', '/extras.js')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
