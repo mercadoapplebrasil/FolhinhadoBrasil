@@ -2,7 +2,7 @@
 """Gera as páginas de apoio da Folhinha do Brasil: 404.html e privacidade/index.html (mesmo visual do index.html).
 Uso: python3 tools/paginas.py     (rode na raiz do repositório)
 O index.html NÃO é gerado aqui: ele vem da página original no Claude (ver README.md e tools/aplicar-padrao.py)."""
-import os
+import json, os
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 SITE = 'https://folhinhadobrasil.com.br/'
@@ -54,6 +54,8 @@ def pagina(titulo, descricao, canonico, corpo):
                '<meta property="og:image:alt" content="Folhinha do Brasil: as próximas datas do Brasil, contadas dia a dia">\n<meta name="twitter:card" content="summary_large_image">\n'
                '<meta name="twitter:title" content="%s">\n<meta name="twitter:description" content="%s">\n<meta name="twitter:image" content="%sog.png">'
                % (canonico, titulo, descricao, canonico, SITE, titulo, descricao, SITE)) if canonico else '<meta name="robots" content="noindex">'
+    if canonico:
+        indexar += '\n<script type="application/ld+json">%s</script>' % json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': titulo, 'description': descricao, 'url': canonico, 'inLanguage': 'pt-BR', 'isPartOf': {'@type': 'WebSite', 'name': 'Folhinha do Brasil', 'url': SITE}}, ensure_ascii=False, separators=(',', ':'))
     return f'''<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
