@@ -363,7 +363,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Aria
 <section class="wrap" id="numeros"><div class="prom">
 <h3 class="disp">Números de agora</h3>
 <p class="sub">Situação em 10 de dezembro de 2026</p>
-<div id="dolarVivo" hidden><div class="dv-top"><div><span class="dv-nome">Dólar comercial <em class="dv-vivo"><i></i>ao vivo</em></span><b class="dv-v" aria-live="off">—</b><span class="dv-var">—</span></div><svg class="dv-g" viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="Gráfico do dólar hoje"></svg></div><div class="dv-pe"><span class="dv-mm">—</span><span class="dv-h">—</span></div></div>
+<div id="dolarVivo" hidden><div class="dv-top"><div><span class="dv-nome">Dólar comercial <em class="dv-vivo"><i></i>ao vivo</em></span><b class="dv-v" aria-live="off">—</b><span class="dv-var">—</span></div><div class="dv-tabs" role="tablist" aria-label="Período do gráfico"><button role="tab" data-p="1D" aria-selected="true">1D</button><button role="tab" data-p="5D">5D</button><button role="tab" data-p="1M">1M</button><button role="tab" data-p="6M">6M</button><button role="tab" data-p="1A">1A</button></div></div><div class="dv-gw"><svg class="dv-g" role="img" aria-label="Gráfico do dólar"></svg><div class="dv-tip" hidden></div></div><div class="dv-pe"><span class="dv-mm">—</span><span class="dv-h">—</span></div></div>
 <div class="nums">
 <div><b>13,75%</b><span>Selic</span><small>Mantida em 9 de dezembro</small></div>
 <div id="dolarAgora"><b>R$ 5,68</b><span>Dólar</span><small>Fechamento de 9 de dezembro</small></div>
@@ -1226,14 +1226,7 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
 <!--xtr--><script src="/extras.js?v=5" defer></script>
 <!--dolar-vivo--><style>
 #dolarVivo{background:var(--tint);border-radius:18px;padding:14px 16px 10px;margin:4px 0 14px}
-#dolarVivo .dv-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
-#dolarVivo .dv-nome{display:block;font-weight:700;font-size:15px;color:var(--ink)}
-#dolarVivo .dv-v{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink);transition:color .6s}
-#dolarVivo .dv-v.flash-up{color:#B42318;transition:none}#dolarVivo .dv-v.flash-dn{color:#067647;transition:none}
-#dolarVivo .dv-var{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
-#dolarVivo .up{color:#B42318}#dolarVivo .dn{color:#067647}
-#dolarVivo .dv-g{width:100%;height:78px;display:block}
-#dolarVivo .dv-pe{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute,#5b6b62);margin-top:6px}
+#dolarVivo .dv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}#dolarVivo .dv-nome{display:block;font-weight:700;font-size:15px;color:var(--ink)}#dolarVivo .dv-v{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink);transition:color .6s}#dolarVivo .dv-v.flash-up{color:#B42318;transition:none}#dolarVivo .dv-v.flash-dn{color:#067647;transition:none}#dolarVivo .dv-var{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}#dolarVivo .up{color:#B42318}#dolarVivo .dn{color:#067647}#dolarVivo .dv-tabs{display:flex;gap:2px;background:rgba(0,0,0,.06);border-radius:10px;padding:3px}#dolarVivo .dv-tabs button{border:0;background:transparent;font:700 13px/1 inherit;font-family:inherit;color:var(--ink);padding:8px 11px;border-radius:8px;cursor:pointer;min-width:40px;min-height:34px}#dolarVivo .dv-tabs button[aria-selected="true"]{background:#fff;color:#14261b;box-shadow:0 1px 3px rgba(0,0,0,.15)}html[data-theme="dark"] #dolarVivo .dv-tabs{background:rgba(255,255,255,.08)}html[data-theme="dark"] #dolarVivo .dv-tabs button[aria-selected="true"]{background:rgba(255,255,255,.2);color:#fff}#dolarVivo .dv-gw{position:relative;margin-top:10px;touch-action:pan-y}#dolarVivo .dv-g{width:100%;height:170px;display:block;overflow:visible;color:var(--ink)}#dolarVivo .dv-g text{font:600 11px system-ui,-apple-system,sans-serif;fill:currentColor;opacity:.6}#dolarVivo .dv-tip{position:absolute;top:-4px;transform:translateX(-50%);background:#14261b;color:#fff;font:700 12.5px/1.25 system-ui,-apple-system,sans-serif;padding:5px 8px;border-radius:8px;white-space:nowrap;pointer-events:none;text-align:center;font-variant-numeric:tabular-nums}#dolarVivo .dv-tip small{display:block;font-weight:600;opacity:.8}html[data-theme="dark"] #dolarVivo .dv-tip{background:#f2f5f3;color:#14261b}@media(max-width:500px){#dolarVivo .dv-g{height:150px}#dolarVivo .dv-tabs{width:100%}#dolarVivo .dv-tabs button{flex:1}}#dolarVivo .dv-pe{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute,#5b6b62);margin-top:6px}
 #dolarVivo .dv-vivo{display:inline-flex;align-items:center;gap:4px;font-style:normal;font-size:12px;color:var(--green);margin-left:6px}
 #dolarVivo .dv-vivo i{width:7px;height:7px;border-radius:50%;background:currentColor;animation:dvivo 1.6s ease-in-out infinite}
 #dolarVivo.parado .dv-vivo{display:none}
@@ -1250,18 +1243,53 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   var br=function(n,c){ return Number(n).toLocaleString("pt-BR",{minimumFractionDigits:c,maximumFractionDigits:c}); };
   var ultimo=null, serie=[];
   var hojeBR=function(ts){ return new Date(ts*1000).toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"}); };
-  var grafico=function(ant){
-    if(serie.length<2){ g.innerHTML=""; return; }
-    var xs=serie.map(function(p){return p.t;}), ys=serie.map(function(p){return p.v;}).concat(ant?[ant]:[]);
-    var x0=Math.min.apply(null,xs), x1=Math.max.apply(null,xs), y0=Math.min.apply(null,ys), y1=Math.max.apply(null,ys), pad=(y1-y0)*.12||.001;
-    y0-=pad; y1+=pad;
-    var X=function(t){ return (x1===x0?0:(t-x0)/(x1-x0))*300; }, Y=function(y){ return 88-(y-y0)/(y1-y0)*86; };
-    var up=serie[serie.length-1].v>=(ant||serie[0].v), cor=up?"#D92D20":"#12B76A";
-    var d=serie.map(function(p,i){ return (i?"L":"M")+X(p.t).toFixed(1)+" "+Y(p.v).toFixed(1); }).join(" ");
-    g.innerHTML='<defs><linearGradient id="dvgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+cor+'" stop-opacity=".28"/><stop offset="1" stop-color="'+cor+'" stop-opacity="0"/></linearGradient></defs>'+
-      (ant?'<line x1="0" x2="300" y1="'+Y(ant).toFixed(1)+'" y2="'+Y(ant).toFixed(1)+'" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>':"")+
-      '<path d="'+d+' L300 90 L0 90Z" fill="url(#dvgr)"/><path d="'+d+'" fill="none" stroke="'+cor+'" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>';
+  var periodo="1D", ant0=null, hist={};
+  var W=function(){ return Math.max(200,g.getBoundingClientRect().width||300); }, H=function(){ return g.getBoundingClientRect().height||160; };
+  var fmtH=function(t){ return new Date(t*1000).toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"}).replace(":","h"); };
+  var fmtD=function(t){ return new Date(t*1000).toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",day:"numeric",month:"short"}).replace(".",""); };
+  var pts=function(){ return periodo==="1D"?serie:(hist[periodo]||[]); };
+  var grafico=function(){
+    var ps=pts(), w=W(), h=H(); g.setAttribute("viewBox","0 0 "+w+" "+h);
+    if(ps.length<2){ g.innerHTML='<text x="'+(w/2)+'" y="'+(h/2)+'" text-anchor="middle">Carregando…</text>'; return; }
+    var base=periodo==="1D"?ant0:ps[0].v, R=46, T=10, B=22, cw=w-R, ch=h-T-B;
+    var xs=ps.map(function(p){return p.t;}), ys=ps.map(function(p){return p.v;}).concat(base?[base]:[]);
+    var x0=xs[0], x1=xs[xs.length-1], y0=Math.min.apply(null,ys), y1=Math.max.apply(null,ys), pad=(y1-y0)*.08||.002; y0-=pad; y1+=pad;
+    if(periodo==="1D"){ var d0=new Date(x0*1000); var abre=Date.parse(new Date(x0*1000).toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"})+"T09:00:00-03:00")/1000, fecha=abre+9*3600; x0=Math.min(x0,abre); x1=Math.max(x1,fecha); }
+    var X=function(t){ return (t-x0)/(x1-x0)*cw; }, Y=function(y){ return T+(1-(y-y0)/(y1-y0))*ch; };
+    var up=ps[ps.length-1].v>=(base||ps[0].v), cor=up?"#D92D20":"#12B76A";
+    var d=ps.map(function(p,i){ return (i?"L":"M")+X(p.t).toFixed(1)+" "+Y(p.v).toFixed(1); }).join("");
+    var lx=X(ps[ps.length-1].t), ly=Y(ps[ps.length-1].v), out=[];
+    out.push('<defs><linearGradient id="dvgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+cor+'" stop-opacity=".25"/><stop offset="1" stop-color="'+cor+'" stop-opacity="0"/></linearGradient></defs>');
+    for(var k=0;k<=3;k++){ var yv=y0+(y1-y0)*k/3, yy=Y(yv); out.push('<line x1="0" x2="'+cw+'" y1="'+yy+'" y2="'+yy+'" stroke="currentColor" stroke-opacity=".08"/><text x="'+(w-2)+'" y="'+(yy+4)+'" text-anchor="end">'+br(yv,periodo==="1D"?3:2)+'</text>'); }
+    var marcas=[];
+    if(periodo==="1D"){ for(var hh=9;hh<=18;hh+=3){ var tt=Date.parse(new Date(ps[0].t*1000).toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"})+"T"+(hh<10?"0":"")+hh+":00:00-03:00")/1000; marcas.push([tt,hh+"h"]); } }
+    else { var n=4; for(var k2=0;k2<=n;k2++){ var tt2=x0+(x1-x0)*k2/n; marcas.push([tt2,fmtD(tt2)]); } }
+    marcas.forEach(function(m,i){ var mx=X(m[0]); if(mx<-1||mx>cw+1) return; out.push('<text x="'+Math.min(Math.max(mx,14),cw-14)+'" y="'+(h-4)+'" text-anchor="middle">'+m[1]+'</text>'); });
+    if(base){ var by=Y(base); out.push('<line x1="0" x2="'+cw+'" y1="'+by+'" y2="'+by+'" stroke="currentColor" stroke-opacity=".45" stroke-dasharray="3 4"/>'); }
+    out.push('<path d="'+d+'L'+lx+' '+(T+ch)+'L'+X(ps[0].t)+' '+(T+ch)+'Z" fill="url(#dvgr)"/><path d="'+d+'" fill="none" stroke="'+cor+'" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>');
+    out.push('<circle cx="'+lx+'" cy="'+ly+'" r="4" fill="'+cor+'"/>'+(periodo==="1D"&&!box.classList.contains("parado")?'<circle cx="'+lx+'" cy="'+ly+'" r="4" fill="'+cor+'" opacity=".5"><animate attributeName="r" values="4;11;4" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="1.8s" repeatCount="indefinite"/></circle>':""));
+    out.push('<g class="dv-cur" style="display:none"><line y1="'+T+'" y2="'+(T+ch)+'" stroke="currentColor" stroke-opacity=".5"/><circle r="5" fill="'+cor+'" stroke="#fff" stroke-width="2"/></g>');
+    g.innerHTML=out.join(""); g._m={X:X,Y:Y,ps:ps,cw:cw};
   };
+  var tip=box.querySelector(".dv-tip");
+  var mostra=function(ev){ var m=g._m; if(!m) return; var r=g.getBoundingClientRect(), cx=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;
+    var best=m.ps[0], bd=1e9; m.ps.forEach(function(p){ var dd=Math.abs(m.X(p.t)-cx); if(dd<bd){bd=dd;best=p;} });
+    var x=m.X(best.t), y=m.Y(best.v), c=g.querySelector(".dv-cur"); c.style.display=""; c.querySelector("line").setAttribute("x1",x); c.querySelector("line").setAttribute("x2",x); c.querySelector("circle").setAttribute("cx",x); c.querySelector("circle").setAttribute("cy",y);
+    tip.hidden=false; tip.style.left=Math.min(Math.max(x,48),m.cw-48)+"px"; tip.innerHTML="R$ "+br(best.v,4)+"<small>"+(periodo==="1D"?fmtH(best.t):new Date(best.t*1000).toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",day:"numeric",month:"short",year:periodo==="1A"||periodo==="6M"?"numeric":undefined}))+"</small>"; };
+  var esconde=function(){ tip.hidden=true; var c=g.querySelector(".dv-cur"); if(c) c.style.display="none"; };
+  ["mousemove","touchstart","touchmove"].forEach(function(e){ g.addEventListener(e,mostra,{passive:true}); });
+  ["mouseleave","touchend","touchcancel"].forEach(function(e){ g.addEventListener(e,esconde); });
+  var DIAS={"5D":7,"1M":31,"6M":183,"1A":366};
+  box.querySelectorAll(".dv-tabs button").forEach(function(bt){ bt.addEventListener("click",function(){
+    periodo=bt.getAttribute("data-p"); box.querySelectorAll(".dv-tabs button").forEach(function(o){ o.setAttribute("aria-selected",o===bt?"true":"false"); });
+    if(periodo!=="1D"&&!hist[periodo]){ grafico(); fetch("https://economia.awesomeapi.com.br/json/daily/USD-BRL/"+DIAS[periodo]+"?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
+        var lim=Date.now()/1000-DIAS[periodo]*86400, mapa={};
+        a.forEach(function(p){ var t=+p.timestamp, dia=new Date(t*1000).toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"}); if(t>=lim&&(!mapa[dia]||mapa[dia].t<t)) mapa[dia]={t:t,v:+p.bid}; });
+        hist[periodo]=Object.keys(mapa).sort().map(function(k){return mapa[k];});
+        if(ultimo&&hist[periodo].length) hist[periodo].push({t:Date.now()/1000,v:ultimo});
+        grafico(); }).catch(function(){}); }
+    else grafico(); }); });
+  if(window.ResizeObserver) new ResizeObserver(function(){ grafico(); }).observe(g);
   var pinta=function(q){
     var bid=+q.bid, ant=+q.bid-(+q.varBid), pct=+q.pctChange, cls=pct>0?"up":pct<0?"dn":"";
     if(ultimo!==null&&bid!==ultimo){ v.classList.remove("flash-up","flash-dn"); void v.offsetWidth; v.classList.add(bid>ultimo?"flash-up":"flash-dn"); setTimeout(function(){ v.classList.remove("flash-up","flash-dn"); },900); }
@@ -1273,12 +1301,12 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
     var vivo=(Date.now()/1000-q.timestamp)<600; box.classList.toggle("parado",!vivo);
     hh.textContent=(vivo?"Atualizado às ":"Última cotação às ")+t+" · mercado (AwesomeAPI)";
     if(!serie.length||serie[serie.length-1].t<+q.timestamp) serie.push({t:+q.timestamp,v:bid});
-    grafico(ant);
+    ant0=ant; grafico();
     window.DOLAR_VIVO={bid:bid,pct:pct}; D.dispatchEvent(new Event("dolarvivo"));
     box.hidden=false;
   };
   var inicio=function(){
-    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/400?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
+    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/1000?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
       if(!a||!a.length) return;
       var dia=hojeBR(+a[0].timestamp);
       serie=a.filter(function(p){ return hojeBR(+p.timestamp)===dia; }).map(function(p){ return {t:+p.timestamp,v:+p.bid}; }).sort(function(x,y){return x.t-y.t;});
