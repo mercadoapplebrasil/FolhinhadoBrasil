@@ -122,6 +122,12 @@ def trocas(h):
                 AVISOS.append('cartões de Acompanhe também não achados')
         except OSError:
             AVISOS.append('tools/cartoes.html não achado')
+    # 11) hora de Brasília no topo (10/12/2026); bloco em tools/hora.html (gerado pelo hora_br.py)
+    try:
+        hb = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hora.html'), encoding='utf-8').read()
+        add('</body>', hb + '</body>', '<!--hora-->')
+    except OSError:
+        AVISOS.append('tools/hora.html não achado')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
