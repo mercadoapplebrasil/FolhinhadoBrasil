@@ -151,6 +151,12 @@ def trocas(h):
         add(anc, mn + anc, '<!--mnl-->')
     except OSError:
         AVISOS.append('tools/menu.html não achado')
+    # 15) frase de missão logo no topo (10/12/2026): quem abre o site entende para que ele serve. Texto em tools/missao.html (gerado pelo missao.py)
+    try:
+        mi = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'missao.html'), encoding='utf-8').read()
+        add('</header>\n', '</header>\n' + mi, '<!--missao-->')
+    except OSError:
+        AVISOS.append('tools/missao.html não achado')
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
