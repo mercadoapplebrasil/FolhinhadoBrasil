@@ -12,10 +12,10 @@ Atualizado em 09/12/2026.
 - [x] Modo claro como padrão e escuro por botão; botão de atualizar
 - [x] Padrão dos sites (09/12): ícones completos (ico, svg, png e Tela de Início), manifest, link de pular para o conteúdo, cor da barra do navegador por tema, 404, Privacidade, robots e sitemap
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador, sem violação
+- [x] Search Console verificado pelo arquivo HTML e sitemap processado (09/12)
 
 ## Próximos (em ordem)
-- [ ] Domínio folhinhadobrasil.com.br: conferir o DNS e ligar o Enforce HTTPS no GitHub Pages (depende do Vila)
-- [ ] Cadastrar no Search Console e enviar o sitemap, depois que o domínio responder (o arquivo de verificação já está na raiz)
+- [ ] Ligar o Enforce HTTPS no GitHub Pages (depende do Vila); o domínio já responde desde 09/12
 - [ ] Conferir, nas próximas atualizações automáticas, que o padrão continua no ar (o espelhar.py devolve sozinho)
 - [ ] Hospedar as fontes no próprio site (hoje vêm do Google Fonts): mais rápido e sem enviar o IP do visitante ao Google
 
