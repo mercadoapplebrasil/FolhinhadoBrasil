@@ -1298,7 +1298,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 })();
 </script><!--/dolar-vivo-->
 <!--faixa--><style>
-#faixa{display:flex;align-items:stretch;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;padding-top:env(safe-area-inset-top,0px);position:relative;z-index:2}
+#faixa{display:flex;align-items:stretch;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:2}
 #faixa .fx-tag{flex:none;display:flex;align-items:center;gap:6px;background:#C8102E;color:#fff;font-weight:800;letter-spacing:.06em;font-size:12px;padding:0 12px;text-transform:uppercase}
 #faixa .fx-tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:fxp 1.4s ease-in-out infinite}
 @keyframes fxp{50%{opacity:.2}}
@@ -1322,7 +1322,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   var D=document, hd=D.querySelector("header.sky"); if(!hd) return;
   var f=D.createElement("div"); f.id="faixa"; f.setAttribute("role","region"); f.setAttribute("aria-label","Últimas da Folhinha");
   f.innerHTML='<span class="fx-tag"><i></i>Agora</span><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button>';
-  hd.parentNode.insertBefore(f,hd);
+  hd.parentNode.insertBefore(f,hd.nextSibling); /* logo abaixo da paisagem, antes do texto */
   var tr=f.querySelector(".fx-tr"), pp=f.querySelector(".fx-pp");
   var P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
   var T='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
