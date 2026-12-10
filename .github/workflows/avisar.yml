@@ -1,0 +1,38 @@
+name: Notificar novidades
+
+# Quando o index.html muda (rotina de atualização) e de hora em hora, confere se entrou novidade em "O que mudou".
+# Se entrou, grava um aviso.json novo; o script de notificações manda para quem ligou as notificações (8h às 22h).
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avisar
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Conferir novidade
+        run: node tools/aviso-log.mjs --app "Folhinha do Brasil" --url "/#novidades"
+      - name: Publicar o aviso
+        run: |
+          git config user.name "robo-avisos"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aviso.json
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "Aviso: novidade em O que mudou"
+          for t in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done; exit 1

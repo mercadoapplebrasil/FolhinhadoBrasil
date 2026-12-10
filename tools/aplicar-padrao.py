@@ -107,6 +107,12 @@ def trocas(h):
             out.append((m.group(0), JS_NOVO))
     # 7) seções que abrem e fecham (09/12/2026)
     add(SECOES_ANCORA, SECOES_ANCORA + '\n' + secoes_tag(), 'data-secoes=')
+    # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
+    try:
+        bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
+        add('</body>', bloco + '</body>', '<!--ntfcfg-->')
+    except OSError:
+        AVISOS.append('tools/notificacoes.html não achado')
     return out
 
 

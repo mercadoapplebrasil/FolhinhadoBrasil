@@ -5,6 +5,7 @@ Contagem de dias até as próximas datas do governo, do Congresso e da economia,
 Atualizado em 09/12/2026.
 
 ## Feito
+- [x] Notificações (10/12): sino no topo; nova linha em "O que mudou" vira notificação sozinha (ação "Notificar novidades", 8h às 22h)
 - [x] Contagem para as próximas datas, com a folhinha da data mais próxima e a linha do tempo
 - [x] Novidades, placar das promessas de campanha, andamento no Congresso e quem vai estar no governo
 - [x] Dólar, bolsa, Selic e inflação desde a eleição de 2026
