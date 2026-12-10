@@ -627,8 +627,9 @@ function calc(){
   return{t,L};
 }
 function greet(){
-  const h=new Date().getHours();
-  document.getElementById("ola").textContent=h>=5&&h<12?"Bom dia!":h>=12&&h<18?"Boa tarde!":"Boa noite!";
+  let h=new Date().getHours();
+  try{h=+new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",hourCycle:"h23"}).format(new Date());}catch(e){}
+  document.getElementById("ola").textContent=h<12?"Bom dia!":h<18?"Boa tarde!":"Boa noite!";
 }
 function heroHTML(up){
   if(!up.length)return'<p class="det">Nenhuma data pela frente neste filtro.</p>';
