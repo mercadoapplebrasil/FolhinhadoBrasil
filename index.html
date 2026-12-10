@@ -620,12 +620,13 @@ function chip(x){
   return `<div class="cal"><div class="w">${w}</div><div class="dd num${x.e?" two":""}">${dayTxt(x)}</div><div class="mm">${MO[s.m-1]}</div></div>`;
 }
 function calc(){
-  const t=new Date(),T=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
+  const t=agoraBR(),T=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
   TY=t.getFullYear();TT=T;
   const L=EV.map((e,i)=>{const s=P(e.d),f=e.e?P(e.e):s,a=DN(s.y,s.m,s.d)-T,b=DN(f.y,f.m,f.d)-T;
     return Object.assign({},e,{i,s,a,b,n:Math.max(a,0),live:a<0&&b>=0,past:b<0})});
   return{t,L};
 }
+const agoraBR=()=>{try{const d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));if(!isNaN(d))return d;}catch(e){}return new Date();};
 function greet(){
   let h=new Date().getHours();
   try{h=+new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",hourCycle:"h23"}).format(new Date());}catch(e){}
@@ -666,7 +667,7 @@ function band(){
     if(g&&g.n===x.n)g.l.push(x.l);else groups.push({n:x.n,d:x.live?"Agora":x.n===0?"Hoje":String(x.s.d),l:[x.l]});
   }
   let h=`<div class="ax" style="left:${X0}px;top:${AX}px;width:${span*PX}px"></div>`,maxR=X(span);
-  const t=new Date();
+  const t=agoraBR();
   h+=`<div class="mo" style="left:0;top:162px">${MO[t.getMonth()]}</div>`;
   for(let k=1;k<=12;k++){
     const md=new Date(t.getFullYear(),t.getMonth()+k,1),n=DN(md.getFullYear(),md.getMonth()+1,1)-TT;
@@ -703,7 +704,7 @@ function band(){
 }
 function bandMonths(){
   const el=document.getElementById("tl"),inR=UP.filter(x=>x.n<=120);
-  const t=new Date(),y0=t.getFullYear(),m0=t.getMonth();
+  const t=agoraBR(),y0=t.getFullYear(),m0=t.getMonth();
   const last=inR.length?inR[inR.length-1]:null;
   const months=last?Math.max(0,(last.s.y-y0)*12+(last.s.m-1-m0)):0;
   document.getElementById("tlh").textContent="O caminho pela frente, dia a dia";
@@ -731,7 +732,7 @@ function bandOld(){
   document.getElementById("tlh").textContent=`O caminho dos próximos ${span} dias`;
   const X=n=>Math.round(14+(W-28)*n/span);
   let h='<div class="axis"></div><div class="tk" style="left:0">hoje</div>';
-  const t=new Date();
+  const t=agoraBR();
   for(let k=1;k<=12;k++){
     const md=new Date(t.getFullYear(),t.getMonth()+k,1),n=DN(md.getFullYear(),md.getMonth()+1,1)-TT;
     if(n>span)break;
@@ -875,7 +876,7 @@ function jurDraw(){
   const W=s.clientWidth,H=s.clientHeight;
   if(!W||!H)return;
   const L=40,R=16,T=20,B=28,top=16;
-  const t=new Date(),dT=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
+  const t=agoraBR(),dT=DN(t.getFullYear(),t.getMonth()+1,t.getDate());
   const d0=dn(IPCA12[0][0]),d1=Math.max(dT,dn(SELIC[SELIC.length-1][0]),dn(IPCA12[IPCA12.length-1][0]));
   const X=d=>L+(W-L-R)*(Math.max(d,d0)-d0)/Math.max(1,d1-d0),Y=v=>T+(H-T-B)*(1-v/top);
   let g="";
@@ -1004,7 +1005,7 @@ chips.addEventListener("click",ev=>{
   try{localStorage.setItem("contagem-filtro",filt)}catch(_){}
   render();
 });
-const check=()=>{const t=new Date();greet();if(DN(t.getFullYear(),t.getMonth()+1,t.getDate())!==TT)render()};
+const check=()=>{const t=agoraBR();greet();if(DN(t.getFullYear(),t.getMonth()+1,t.getDate())!==TT)render()};
 render();
 setInterval(check,60000);
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)check()});

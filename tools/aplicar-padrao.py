@@ -67,6 +67,9 @@ SAUDACAO = ('try{h=+new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo
             '  document.getElementById("ola").textContent=h<12?"Bom dia!":h<18?"Boa tarde!":"Boa noite!";')
 
 
+AGORA_BR = ('const agoraBR=()=>{try{const d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Sao_Paulo"}));if(!isNaN(d))return d;}catch(e){}return new Date();};\n')
+
+
 def trocas(h):
     """Lista de (antigo, novo) que faltam em h; cada antigo aparece uma vez."""
     out = []
@@ -135,6 +138,11 @@ def trocas(h):
     # 12) saudação pela hora de Brasília, com "Bom dia" desde a meia-noite, junto com a data (10/12/2026)
     add('function greet(){\n  const h=new Date().getHours();\n  document.getElementById("ola").textContent=h>=5&&h<12?"Bom dia!":h>=12&&h<18?"Boa tarde!":"Boa noite!";',
         'function greet(){\n  let h=new Date().getHours();\n  ' + SAUDACAO, 'hourCycle:"h23"')
+    # 13) "hoje" pelo calendário de Brasília (10/12/2026): a data, as contagens e a virada do dia não dependem do fuso do aparelho
+    add('function greet(){', AGORA_BR + 'function greet(){', 'const agoraBR=')
+    for antigo in ('const t=new Date(),T=DN(', 'const t=new Date();\n  h+=`<div class="mo"', 'const t=new Date(),y0=',
+                   'const t=new Date();\n  for(let k=1', 'const t=new Date(),dT=', 'const check=()=>{const t=new Date();'):
+        add(antigo, antigo.replace('new Date()', 'agoraBR()'), antigo.replace('new Date()', 'agoraBR()'))
     # 8) notificações (10/12/2026): sino no topo e painel; o bloco fica em tools/notificacoes.html (gerado pelo ntfcfg.py)
     try:
         bloco = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'notificacoes.html'), encoding='utf-8').read()
