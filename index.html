@@ -1302,7 +1302,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 #faixa .fx-tag{flex:none;display:flex;align-items:center;gap:6px;background:#C8102E;color:#fff;font-weight:800;letter-spacing:.06em;font-size:12px;padding:0 12px;text-transform:uppercase}
 #faixa .fx-tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:fxp 1.4s ease-in-out infinite}
 @keyframes fxp{50%{opacity:.2}}
-#faixa .fx-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+#faixa .fx-usdfix{flex:none;display:flex;align-items:center;gap:4px;padding:0 12px;background:#123F25;white-space:nowrap;font-variant-numeric:tabular-nums;border-right:1px solid rgba(255,255,255,.15)}#faixa .fx-usdfix[hidden]{display:none}#faixa .fx-usdfix b{margin-right:2px}#faixa .fx-usdp{font-size:12.5px}@media(max-width:430px){#faixa .fx-tag{padding:0 11px;font-size:0;gap:0}#faixa .fx-tag i{width:9px;height:9px}#faixa .fx-usdfix{padding:0 10px;font-size:13.5px}#faixa .fx-usdfix b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}#faixa .fx-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
 #faixa .fx-tr{display:flex;width:max-content;animation:fxr var(--fx-t,60s) linear infinite}
 #faixa .fx-tr ul{display:flex;list-style:none;margin:0;padding:0}
 #faixa li{display:flex;align-items:center;white-space:nowrap;padding:0 18px;min-height:36px}
@@ -1321,7 +1321,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 (function(){
   var D=document, hd=D.querySelector("header.sky"); if(!hd) return;
   var f=D.createElement("div"); f.id="faixa"; f.setAttribute("role","region"); f.setAttribute("aria-label","Últimas da Folhinha");
-  f.innerHTML='<span class="fx-tag"><i></i>Agora</span><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button>';
+  f.innerHTML='<span class="fx-tag"><i></i>Agora</span><a class="fx-usdfix" href="#numeros" hidden><b>Dólar</b> <span class="fx-usd"></span> <span class="fx-usdp"></span></a><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button>';
   hd.parentNode.insertBefore(f,hd.nextSibling); /* logo abaixo da paisagem, antes do texto */
   var tr=f.querySelector(".fx-tr"), pp=f.querySelector(".fx-pp");
   var P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
@@ -1335,7 +1335,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   var monta=function(){
     var it=[];
     var d=D.getElementById("dolarAgora"), dv=window.DOLAR_VIVO;
-    if(dv){ it.push('<a href="#numeros"><b>Dólar agora</b><span class="fx-usd">R$ '+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4})+'</span> <span class="fx-usdp '+(dv.pct>0?"up":dv.pct<0?"dn":"")+'">'+(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+'%</span></a>'); d=null; }
+    if(dv){ d=null; } else if(false){ it.push('<a href="#numeros"><b>Dólar agora</b><span class="fx-usd">R$ '+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4})+'</span> <span class="fx-usdp '+(dv.pct>0?"up":dv.pct<0?"dn":"")+'">'+(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+'%</span></a>'); d=null; }
     if(d){ var v=txt(d.querySelector("b")), sm=d.querySelector("small"), up=sm&&sm.querySelector(".sobe,.desce");
       var q=sm?txt(sm).split("·")[0].replace(/Fonte:.*/,"").replace("Hoje, boletim das","").trim():"";
       it.push('<a href="#mercado"><b>Dólar</b>'+esc(v)+(up?' <span class="'+(up.className==="sobe"?"up":"dn")+'">'+esc(txt(up))+"</span>":"")+(q?" · "+esc(q):"")+"</a>"); }
@@ -1355,9 +1355,10 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   var vez=0, espera=function(){ monta(); if(++vez<6) setTimeout(espera,1500); };
   if(D.readyState==="loading") D.addEventListener("DOMContentLoaded",espera); else espera();
   var primeiro=true;
-  D.addEventListener("dolarvivo",function(){ var dv=window.DOLAR_VIVO; if(primeiro||!tr.querySelector(".fx-usd")){ primeiro=false; tr._h=null; monta(); return; }
-    Array.prototype.forEach.call(tr.querySelectorAll(".fx-usd"),function(e){ e.textContent="R$ "+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4}); });
-    Array.prototype.forEach.call(tr.querySelectorAll(".fx-usdp"),function(e){ e.className="fx-usdp "+(dv.pct>0?"up":dv.pct<0?"dn":""); e.textContent=(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%"; }); });
+  D.addEventListener("dolarvivo",function(){ var dv=window.DOLAR_VIVO; var fx=f.querySelector(".fx-usdfix"); fx.hidden=false;
+    if(primeiro){ primeiro=false; tr._h=null; monta(); }
+    Array.prototype.forEach.call(f.querySelectorAll(".fx-usd"),function(e){ e.textContent="R$ "+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4}); });
+    Array.prototype.forEach.call(f.querySelectorAll(".fx-usdp"),function(e){ e.className="fx-usdp "+(dv.pct>0?"up":dv.pct<0?"dn":""); e.textContent=(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%"; }); });
   var dol=D.getElementById("dolarAgora"); if(dol&&window.MutationObserver) new MutationObserver(function(){ monta(); }).observe(dol,{childList:true,subtree:true});
 })();
 </script><!--/faixa-->
