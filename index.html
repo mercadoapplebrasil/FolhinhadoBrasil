@@ -365,7 +365,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Aria
 <p class="sub">Situação em 10 de dezembro de 2026</p>
 <div class="nums">
 <div><b>13,75%</b><span>Selic</span><small>Mantida em 9 de dezembro</small></div>
-<div><b>R$ 5,68</b><span>Dólar</span><small>Fechamento de 9 de dezembro</small></div>
+<div id="dolarAgora"><b>R$ 5,68</b><span>Dólar</span><small>Fechamento de 9 de dezembro</small></div>
 <div><b>R$ 1.741</b><span>Salário mínimo de 2027</span><small>Previsto no Orçamento</small></div>
 <div><b>R$ 161 bi</b><span>Ajuste fiscal em 2027</span><small>Soma dos dois pacotes</small></div>
 </div>
@@ -1223,5 +1223,32 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
 })();</script>
 <!--/ntfcfg-->
 <!--xtr--><script src="/extras.js?v=5" defer></script>
+<!--dolar-agora--><style>#dolarAgora .vivo{display:inline-flex;align-items:center;gap:5px;font-size:.78em;font-weight:700;color:var(--green);margin-left:6px;vertical-align:middle}#dolarAgora .vivo i{width:8px;height:8px;border-radius:50%;background:currentColor;animation:dvivo 1.6s ease-in-out infinite}@keyframes dvivo{50%{opacity:.25}}@media(prefers-reduced-motion:reduce){#dolarAgora .vivo i{animation:none}}#dolarAgora .sobe{color:#B42318}#dolarAgora .desce{color:#067647}html[data-theme="dark"] #dolarAgora .sobe,html[data-tema="escuro"] #dolarAgora .sobe{color:#F97066}html[data-theme="dark"] #dolarAgora .desce,html[data-tema="escuro"] #dolarAgora .desce{color:#47CD89}</style>
+<script>
+/* Dólar agora (10/12/2026): PTAX do Banco Central (API oficial Olinda), boletins das 10h, 11h, 12h e 13h. Atualiza sozinho a cada 5 minutos. */
+(function(){
+  var box=document.getElementById("dolarAgora"); if(!box) return;
+  var br=function(n,c){ return n.toLocaleString("pt-BR",{minimumFractionDigits:c,maximumFractionDigits:c}); };
+  var dt=function(d){ return ("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)+"-"+d.getFullYear(); };
+  var busca=function(){
+    var fim=new Date(), ini=new Date(Date.now()-10*864e5);
+    var u="https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='USD'&@dataInicial='"+dt(ini)+"'&@dataFinalCotacao='"+dt(fim)+"'&$format=json&$select=cotacaoVenda,dataHoraCotacao,tipoBoletim";
+    fetch(u,{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(j){
+      var v=(j&&j.value)||[]; if(!v.length) return;
+      var ult=v[v.length-1], dia=ult.dataHoraCotacao.slice(0,10);
+      var ant=v.filter(function(x){ return x.tipoBoletim==="Fechamento"&&x.dataHoraCotacao.slice(0,10)<dia; }).pop();
+      var hm=ult.dataHoraCotacao.slice(11,16).replace(":","h");
+      var d=new Date(dia+"T12:00:00"), hoje=new Date().toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"})===dia;
+      var quando=hoje?(ult.tipoBoletim==="Fechamento"?"Fechamento de hoje":"Hoje, boletim das "+hm):(ult.tipoBoletim==="Fechamento"?"Fechamento de ":"Boletim de ")+d.toLocaleDateString("pt-BR",{day:"numeric",month:"long"});
+      var varr="";
+      if(ant){ var p=(ult.cotacaoVenda/ant.cotacaoVenda-1)*100; varr=' · <span class="'+(p>0?"sobe":p<0?"desce":"")+'">'+(p>0?"▲ +":p<0?"▼ ":"")+br(p,2).replace("-","−")+"%</span>"; }
+      box.innerHTML="<b>R$ "+br(ult.cotacaoVenda,2)+"</b><span>Dólar"+(hoje&&ult.tipoBoletim!=="Fechamento"?' <em class="vivo"><i></i>ao vivo</em>':"")+"</span><small>"+quando+varr+'. PTAX do <a href="https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes" target="_blank" rel="noopener">Banco Central</a></small>';
+      box.title="Cotação PTAX de venda: R$ "+br(ult.cotacaoVenda,4);
+    }).catch(function(){});
+  };
+  busca(); setInterval(function(){ if(!document.hidden) busca(); },300000);
+  document.addEventListener("visibilitychange",function(){ if(!document.hidden) busca(); });
+})();
+</script><!--/dolar-agora-->
 </body>
 </html>

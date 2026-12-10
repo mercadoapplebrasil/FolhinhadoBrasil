@@ -62,3 +62,6 @@ imprensa não entra; ministro só entra com anúncio oficial do Planalto.
 
 `tools/aplicar-padrao.py` mantém no `index.html` o que todos os sites do Vila têm: ícones completos, tema claro por padrão com a cor da barra do navegador por tema, link de pular para o conteúdo, `<main>`, JSON-LD, contraste do verde e link de Privacidade.
 O `tools/espelhar.py` chama esse script depois de copiar a página, então o padrão volta sozinho mesmo que a página do artefato seja regravada. As mesmas trocas (`python3 tools/aplicar-padrao.py --json`) valem na página original.
+
+## Dólar agora (10/12/2026)
+O card "Dólar" de "Números de agora" (`id="dolarAgora"`) busca sozinho a PTAX do Banco Central (API oficial Olinda) a cada 5 minutos e mostra o último boletim do dia (10h, 11h, 12h e fechamento às 13h). O valor escrito no HTML é só o reserva, se a API falhar. Não apagar o bloco `<!--dolar-agora-->` do fim da página.
