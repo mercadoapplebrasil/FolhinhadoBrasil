@@ -1278,7 +1278,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
     box.hidden=false;
   };
   var inicio=function(){
-    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/400",{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
+    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/400?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
       if(!a||!a.length) return;
       var dia=hojeBR(+a[0].timestamp);
       serie=a.filter(function(p){ return hojeBR(+p.timestamp)===dia; }).map(function(p){ return {t:+p.timestamp,v:+p.bid}; }).sort(function(x,y){return x.t-y.t;});
@@ -1288,7 +1288,10 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   };
   var atual=function(){
     if(D.hidden) return;
-    fetch("https://economia.awesomeapi.com.br/json/last/USD-BRL",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){ if(j&&j.USDBRL) pinta(j.USDBRL); }).catch(function(){});
+    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/2?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
+      if(!a||!a.length) return; var q=a[0]; for(var k in a[1]) if(!(k in q)) q[k]=a[1][k];
+      if(serie.length&&+q.timestamp<serie[serie.length-1].t) return; /* nunca volta para uma cotação mais antiga */
+      pinta(q); }).catch(function(){});
   };
   inicio(); setInterval(atual,20000);
   D.addEventListener("visibilitychange",function(){ if(!D.hidden) atual(); });
