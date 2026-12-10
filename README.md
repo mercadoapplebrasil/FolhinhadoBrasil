@@ -68,3 +68,6 @@ O card "Dólar" de "Números de agora" (`id="dolarAgora"`) busca sozinho a PTAX 
 
 ## Faixa "Agora" no topo (10/12/2026)
 Faixa rolando acima do cabeçalho (bloco `<!--faixa-->` no fim da página). Monta sozinha a partir do dólar ao vivo, de "Números de agora", das 4 últimas de "O que mudou" e dos próximos 7 dias. Não precisa editar: atualizar essas seções já atualiza a faixa. Tem botão de pausa e fica parada para quem pede menos movimento.
+
+## Dólar comercial ao vivo (10/12/2026)
+Bloco `id="dolarVivo"` no topo de "Números de agora", no estilo do app Bolsa: cotação de mercado da AwesomeAPI (não oficial, pedido do Vila), atualiza a cada 20 s, com gráfico do dia, máxima, mínima e fechamento anterior. A faixa do topo usa esse valor. O card PTAX ao lado continua como a referência oficial do Banco Central. Código no bloco `<!--dolar-vivo-->`.

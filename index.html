@@ -363,6 +363,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,"Segoe UI",Aria
 <section class="wrap" id="numeros"><div class="prom">
 <h3 class="disp">Números de agora</h3>
 <p class="sub">Situação em 10 de dezembro de 2026</p>
+<div id="dolarVivo" hidden><div class="dv-top"><div><span class="dv-nome">Dólar comercial <em class="dv-vivo"><i></i>ao vivo</em></span><b class="dv-v" aria-live="off">—</b><span class="dv-var">—</span></div><svg class="dv-g" viewBox="0 0 300 90" preserveAspectRatio="none" role="img" aria-label="Gráfico do dólar hoje"></svg></div><div class="dv-pe"><span class="dv-mm">—</span><span class="dv-h">—</span></div></div>
 <div class="nums">
 <div><b>13,75%</b><span>Selic</span><small>Mantida em 9 de dezembro</small></div>
 <div id="dolarAgora"><b>R$ 5,68</b><span>Dólar</span><small>Fechamento de 9 de dezembro</small></div>
@@ -1223,6 +1224,76 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
 })();</script>
 <!--/ntfcfg-->
 <!--xtr--><script src="/extras.js?v=5" defer></script>
+<!--dolar-vivo--><style>
+#dolarVivo{background:var(--tint);border-radius:18px;padding:14px 16px 10px;margin:4px 0 14px}
+#dolarVivo .dv-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+#dolarVivo .dv-nome{display:block;font-weight:700;font-size:15px;color:var(--ink)}
+#dolarVivo .dv-v{display:block;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--ink);transition:color .6s}
+#dolarVivo .dv-v.flash-up{color:#B42318;transition:none}#dolarVivo .dv-v.flash-dn{color:#067647;transition:none}
+#dolarVivo .dv-var{font-weight:800;font-size:15px;font-variant-numeric:tabular-nums}
+#dolarVivo .up{color:#B42318}#dolarVivo .dn{color:#067647}
+#dolarVivo .dv-g{width:100%;height:78px;display:block}
+#dolarVivo .dv-pe{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mute,#5b6b62);margin-top:6px}
+#dolarVivo .dv-vivo{display:inline-flex;align-items:center;gap:4px;font-style:normal;font-size:12px;color:var(--green);margin-left:6px}
+#dolarVivo .dv-vivo i{width:7px;height:7px;border-radius:50%;background:currentColor;animation:dvivo 1.6s ease-in-out infinite}
+#dolarVivo.parado .dv-vivo{display:none}
+html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.flash-up{color:#F97066}html[data-theme="dark"] #dolarVivo .dn,html[data-theme="dark"] #dolarVivo .dv-v.flash-dn{color:#47CD89}
+@media(prefers-reduced-motion:reduce){#dolarVivo .dv-vivo i{animation:none}}
+</style>
+<script>
+/* Dólar comercial ao vivo, no estilo do app Bolsa (10/12/2026, pedido do Vila).
+   Cotação de mercado da AwesomeAPI (não é dado oficial; a referência oficial é a PTAX do card ao lado).
+   Atualiza a cada 20 segundos com a página aberta; gráfico do dia com a linha do fechamento anterior. */
+(function(){
+  var box=document.getElementById("dolarVivo"); if(!box) return;
+  var D=document, v=box.querySelector(".dv-v"), vr=box.querySelector(".dv-var"), g=box.querySelector(".dv-g"), mm=box.querySelector(".dv-mm"), hh=box.querySelector(".dv-h");
+  var br=function(n,c){ return Number(n).toLocaleString("pt-BR",{minimumFractionDigits:c,maximumFractionDigits:c}); };
+  var ultimo=null, serie=[];
+  var hojeBR=function(ts){ return new Date(ts*1000).toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"}); };
+  var grafico=function(ant){
+    if(serie.length<2){ g.innerHTML=""; return; }
+    var xs=serie.map(function(p){return p.t;}), ys=serie.map(function(p){return p.v;}).concat(ant?[ant]:[]);
+    var x0=Math.min.apply(null,xs), x1=Math.max.apply(null,xs), y0=Math.min.apply(null,ys), y1=Math.max.apply(null,ys), pad=(y1-y0)*.12||.001;
+    y0-=pad; y1+=pad;
+    var X=function(t){ return (x1===x0?0:(t-x0)/(x1-x0))*300; }, Y=function(y){ return 88-(y-y0)/(y1-y0)*86; };
+    var up=serie[serie.length-1].v>=(ant||serie[0].v), cor=up?"#D92D20":"#12B76A";
+    var d=serie.map(function(p,i){ return (i?"L":"M")+X(p.t).toFixed(1)+" "+Y(p.v).toFixed(1); }).join(" ");
+    g.innerHTML='<defs><linearGradient id="dvgr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="'+cor+'" stop-opacity=".28"/><stop offset="1" stop-color="'+cor+'" stop-opacity="0"/></linearGradient></defs>'+
+      (ant?'<line x1="0" x2="300" y1="'+Y(ant).toFixed(1)+'" y2="'+Y(ant).toFixed(1)+'" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>':"")+
+      '<path d="'+d+' L300 90 L0 90Z" fill="url(#dvgr)"/><path d="'+d+'" fill="none" stroke="'+cor+'" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>';
+  };
+  var pinta=function(q){
+    var bid=+q.bid, ant=+q.bid-(+q.varBid), pct=+q.pctChange, cls=pct>0?"up":pct<0?"dn":"";
+    if(ultimo!==null&&bid!==ultimo){ v.classList.remove("flash-up","flash-dn"); void v.offsetWidth; v.classList.add(bid>ultimo?"flash-up":"flash-dn"); setTimeout(function(){ v.classList.remove("flash-up","flash-dn"); },900); }
+    ultimo=bid;
+    v.textContent="R$ "+br(bid,4);
+    vr.className="dv-var "+cls; vr.textContent=(pct>0?"▲ +":pct<0?"▼ −":"")+br(Math.abs(+q.varBid),4)+" ("+(pct>0?"+":pct<0?"−":"")+br(Math.abs(pct),2)+"%)";
+    mm.textContent="Máx. R$ "+br(q.high,4)+" · Mín. R$ "+br(q.low,4)+" · fech. anterior R$ "+br(ant,4);
+    var t=new Date(q.timestamp*1000).toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit",second:"2-digit"});
+    var vivo=(Date.now()/1000-q.timestamp)<600; box.classList.toggle("parado",!vivo);
+    hh.textContent=(vivo?"Atualizado às ":"Última cotação às ")+t+" · mercado (AwesomeAPI)";
+    if(!serie.length||serie[serie.length-1].t<+q.timestamp) serie.push({t:+q.timestamp,v:bid});
+    grafico(ant);
+    window.DOLAR_VIVO={bid:bid,pct:pct}; D.dispatchEvent(new Event("dolarvivo"));
+    box.hidden=false;
+  };
+  var inicio=function(){
+    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/400",{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
+      if(!a||!a.length) return;
+      var dia=hojeBR(+a[0].timestamp);
+      serie=a.filter(function(p){ return hojeBR(+p.timestamp)===dia; }).map(function(p){ return {t:+p.timestamp,v:+p.bid}; }).sort(function(x,y){return x.t-y.t;});
+      var q=a[0]; for(var k in a[1]) if(!(k in q)) q[k]=a[1][k];
+      pinta(q);
+    }).catch(function(){}).then(function(){ setTimeout(atual,1000); });
+  };
+  var atual=function(){
+    if(D.hidden) return;
+    fetch("https://economia.awesomeapi.com.br/json/last/USD-BRL",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){ if(j&&j.USDBRL) pinta(j.USDBRL); }).catch(function(){});
+  };
+  inicio(); setInterval(atual,20000);
+  D.addEventListener("visibilitychange",function(){ if(!D.hidden) atual(); });
+})();
+</script><!--/dolar-vivo-->
 <!--faixa--><style>
 #faixa{display:flex;align-items:stretch;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;padding-top:env(safe-area-inset-top,0px);position:relative;z-index:2}
 #faixa .fx-tag{flex:none;display:flex;align-items:center;gap:6px;background:#C8102E;color:#fff;font-weight:800;letter-spacing:.06em;font-size:12px;padding:0 12px;text-transform:uppercase}
@@ -1260,7 +1331,8 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
   var txt=function(e){ return e?e.textContent.replace(/\s+/g," ").trim():""; };
   var monta=function(){
     var it=[];
-    var d=D.getElementById("dolarAgora");
+    var d=D.getElementById("dolarAgora"), dv=window.DOLAR_VIVO;
+    if(dv){ it.push('<a href="#numeros"><b>Dólar agora</b><span class="fx-usd">R$ '+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4})+'</span> <span class="fx-usdp '+(dv.pct>0?"up":dv.pct<0?"dn":"")+'">'+(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+'%</span></a>'); d=null; }
     if(d){ var v=txt(d.querySelector("b")), sm=d.querySelector("small"), up=sm&&sm.querySelector(".sobe,.desce");
       var q=sm?txt(sm).split("·")[0].replace(/Fonte:.*/,"").replace("Hoje, boletim das","").trim():"";
       it.push('<a href="#mercado"><b>Dólar</b>'+esc(v)+(up?' <span class="'+(up.className==="sobe"?"up":"dn")+'">'+esc(txt(up))+"</span>":"")+(q?" · "+esc(q):"")+"</a>"); }
@@ -1279,6 +1351,10 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
   };
   var vez=0, espera=function(){ monta(); if(++vez<6) setTimeout(espera,1500); };
   if(D.readyState==="loading") D.addEventListener("DOMContentLoaded",espera); else espera();
+  var primeiro=true;
+  D.addEventListener("dolarvivo",function(){ var dv=window.DOLAR_VIVO; if(primeiro||!tr.querySelector(".fx-usd")){ primeiro=false; tr._h=null; monta(); return; }
+    Array.prototype.forEach.call(tr.querySelectorAll(".fx-usd"),function(e){ e.textContent="R$ "+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4}); });
+    Array.prototype.forEach.call(tr.querySelectorAll(".fx-usdp"),function(e){ e.className="fx-usdp "+(dv.pct>0?"up":dv.pct<0?"dn":""); e.textContent=(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%"; }); });
   var dol=D.getElementById("dolarAgora"); if(dol&&window.MutationObserver) new MutationObserver(function(){ monta(); }).observe(dol,{childList:true,subtree:true});
 })();
 </script><!--/faixa-->
@@ -1301,7 +1377,7 @@ if(SYNC&&pode&&!(ios&&!app)&&Notification.permission==="granted"&&!ls(SAI))
       var quando=hoje?(ult.tipoBoletim==="Fechamento"?"Fechamento de hoje":"Hoje, boletim das "+hm):(ult.tipoBoletim==="Fechamento"?"Fechamento de ":"Boletim de ")+d.toLocaleDateString("pt-BR",{day:"numeric",month:"long"});
       var varr="";
       if(ant){ var p=(ult.cotacaoVenda/ant.cotacaoVenda-1)*100; varr=' · <span class="'+(p>0?"sobe":p<0?"desce":"")+'">'+(p>0?"▲ +":p<0?"▼ ":"")+br(p,2).replace("-","−")+"%</span>"; }
-      box.innerHTML="<b>R$ "+br(ult.cotacaoVenda,2)+"</b><span>Dólar"+(hoje&&ult.tipoBoletim!=="Fechamento"?' <em class="vivo"><i></i>ao vivo</em>':"")+"</span><small>"+quando+varr+'<br>Fonte: <a href="https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes" target="_blank" rel="noopener">Banco Central</a> (PTAX)</small>';
+      box.innerHTML="<b>R$ "+br(ult.cotacaoVenda,2)+"</b><span>Dólar oficial (PTAX)</span><small>"+quando+varr+'<br>Fonte: <a href="https://www.bcb.gov.br/estabilidadefinanceira/historicocotacoes" target="_blank" rel="noopener">Banco Central</a> (PTAX)</small>';
       box.title="Cotação PTAX de venda: R$ "+br(ult.cotacaoVenda,4);
     }).catch(function(){});
   };
