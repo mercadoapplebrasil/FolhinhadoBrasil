@@ -51,9 +51,12 @@ O botão "Compartilhar no WhatsApp" fica escondido fora de `folhinhadobrasil.com
 ## Atualização automática
 
 A tarefa agendada "Atualizar Folhinha do Brasil" (dias úteis, por volta das 6h, 13h e 19h)
-atualiza a página no artefato do Claude e depois copia o `index.html` para cá com
-`python3 -I tools/espelhar.py <arquivo baixado do artefato>`. O script tira as cascas de
-visualização, confere a página e só grava se estiver inteira.
+edita o `index.html` deste repositório direto e publica. Desde 10/12/2026 o repositório é a fonte
+do site; a página antiga no artefato do Claude não é mais usada e o `tools/espelhar.py` fica só como histórico.
+
+Fontes: só oficiais (regra do Vila, 10/12/2026): Planalto e gov.br, Agência Brasil, Diário Oficial,
+Câmara, Senado, Congresso, STF, TSE, Banco Central (API do SGS), IBGE e B3. Notícia que só saiu na
+imprensa não entra; ministro só entra com anúncio oficial do Planalto.
 
 ## Padrão dos sites (09/12/2026)
 
