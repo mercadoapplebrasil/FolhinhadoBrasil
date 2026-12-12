@@ -7,6 +7,7 @@ Regras conferidas:
 - a situação da pessoa é o degrau mais grave entre os processos ativos ("Encerrado" não conta); sem processo ativo = "Nada encontrado";
 - datas em AAAA-MM-DD; histórico com degraus válidos; "mudou" e "agenda" com data e texto.
 """
+import datetime
 import json, re, sys, os
 from urllib.parse import urlparse
 
@@ -15,7 +16,20 @@ CASAS = ["STF", "Ministros", "Senado", "Câmara"]
 AREAS = ["Criminal", "Improbidade", "Eleitoral"]
 # só fonte oficial: tribunais, Ministério Público, Congresso e governo
 DOMINIOS = (".jus.br", ".mp.br", ".leg.br", ".gov.br", ".def.br")
-DATA = re.compile(r"^\d{4}-\d{2}-\d{2}")
+class _Data:
+    """Data ISO que existe no calendário (2026-02-31 e 2026-13-45 não passam)."""
+    @staticmethod
+    def match(s):
+        s = str(s or "")
+        if not re.match(r"^\d{4}-\d{2}-\d{2}($|T)", s):
+            return None
+        try:
+            return datetime.date.fromisoformat(s[:10])
+        except ValueError:
+            return None
+
+
+DATA = _Data
 
 
 def peso(g):

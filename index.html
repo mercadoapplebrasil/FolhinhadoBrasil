@@ -386,7 +386,7 @@ nav#gaveta>a:hover::before,nav#gaveta>a:focus-visible::before{width:12px}
 <div id="dolarVivo" hidden><div class="dv-top"><div><span class="dv-nome">Dólar comercial <em class="dv-vivo"><i></i>ao vivo</em></span><b class="dv-v" aria-live="off">—</b><span class="dv-var">—</span></div><div class="dv-tabs" role="tablist" aria-label="Período do gráfico"><button role="tab" data-p="1D" aria-selected="true">1D</button><button role="tab" data-p="5D">5D</button><button role="tab" data-p="1M">1M</button><button role="tab" data-p="6M">6M</button><button role="tab" data-p="1A">1A</button></div></div><div class="dv-gw"><svg class="dv-g" role="img" aria-label="Gráfico do dólar"></svg><div class="dv-tip" hidden></div></div><div class="dv-pe"><span class="dv-mm">—</span><span class="dv-h">—</span></div></div>
 <div class="nums">
 <div><b>13,75%</b><span>Selic</span><small>Mantida em 9 de dezembro</small></div>
-<div id="dolarAgora"><b>R$ 5,78</b><span>Dólar</span><small>Fechamento de 10 de dezembro</small></div>
+<div id="dolarAgora"><b>R$ 5,74</b><span>Dólar</span><small>Fechamento de 11 de dezembro</small></div>
 <div><b>R$ 1.741</b><span>Salário mínimo de 2027</span><small>Previsto no Orçamento</small></div>
 <div><b>R$ 161 bi</b><span>Ajuste fiscal em 2027</span><small>Soma dos dois pacotes</small></div>
 </div>
@@ -436,7 +436,7 @@ nav#gaveta>a:hover::before,nav#gaveta>a:focus-visible::before{width:12px}
 <li><time>17 dez 2026</time><div><b>Salário mínimo</b>Depende da votação do Orçamento de 2027, que prevê R$ 1.741.<br><a class="of" href="https://www.camara.leg.br/noticias/1315797-orcamento-de-2027-deve-ser-votado-ate-o-dia-17-de-dezembro">Fonte oficial: calendário na Câmara</a></div></li>
 <li><time>1º jan 2027</time><div><b>Perdão das dívidas e novo teto do MEI</b>O perdão entra em vigor e o teto sobe para R$ 110 mil.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei/perdao-de-divida">Fonte oficial: perguntas e respostas do governo</a></div></li>
 <li><time>Em 2027</time><div><b>Pix MEI</b>Início previsto, ainda sem edital nem data.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei">Fonte oficial: Prospera MEI</a></div></li>
-<li><time>5 mar 2027</time><div><b>Proibição das bets</b>Prazo para o Congresso votar a medida provisória.<br><a class="of" href="https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871">Fonte oficial: MP 1.394 no Congresso</a></div></li>
+<li><time>4 mar 2027</time><div><b>Proibição das bets</b>Prazo para o Congresso votar a medida provisória.<br><a class="of" href="https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871">Fonte oficial: MP 1.394 no Congresso</a></div></li>
 <li><time>16 dez 2027</time><div><b>Jornada de 40 horas</b>Segunda etapa da redução da jornada.<br><a class="of" href="https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm">Fonte oficial: Emenda 141 no Planalto</a></div></li>
 <li><time>1º jan 2028</time><div><b>Teto do MEI em R$ 140 mil</b>Valor cheio prometido na campanha.<br><a class="of" href="https://www.gov.br/memp/pt-br/prospera-mei">Fonte oficial: Prospera MEI</a></div></li>
 </ul>
@@ -612,7 +612,7 @@ const EV=[
  {d:"2027-01-20",t:"1º DAS do semestre do perdão",l:"DAS",c:"MEI",x:"Pagar o DAS em dia de janeiro a junho para manter o perdão."},
  {d:"2027-01-27",h:"18:30",t:"Primeiro Copom de 2027",l:"Copom",c:"Economia",x:"Reunião nos dias 26 e 27, com decisão no dia 27. Os EUA decidem os juros nas mesmas datas.",m:1},
  {d:"2027-02-01",t:"Posse do novo Congresso",l:"Congresso",c:"Congresso",x:"Deputados e senadores eleitos assumem e escolhem os presidentes da Câmara e do Senado.",m:1},
- {d:"2027-03-05",t:"Prazo da MP das bets",l:"Bets",c:"Congresso",x:"Se não for votada até aqui, a proibição das apostas online perde a validade.",m:1},
+ {d:"2027-03-04",t:"Prazo da MP das bets",l:"Bets",c:"Congresso",x:"Se não for votada até aqui, a proibição das apostas online perde a validade.",m:1},
  {d:"2027-12-16",t:"Jornada máxima cai para 40h",l:"40h",c:"Trabalho",x:"Segunda etapa da emenda que acabou com a escala 6x1."}
 ];
 const WD=["dom","seg","ter","qua","qui","sex","sáb"];
@@ -804,16 +804,16 @@ function render(){
   document.getElementById("pastsum").textContent=`Já passou (${PA.length})`;
   document.getElementById("pastlist").innerHTML=rowsHTML(PA,true);
 }
-const USD=[["2026-10-23",5.0377],["2026-10-26",5.5007],["2026-10-27",5.3346],["2026-10-28",5.3420],["2026-10-29",5.3744],["2026-10-30",5.4212],["2026-11-03",5.4935],["2026-11-04",5.4778],["2026-11-05",5.4621],["2026-11-06",5.5013],["2026-11-09",5.5146],["2026-11-10",5.5840],["2026-11-11",5.5606],["2026-11-12",5.6143],["2026-11-13",5.6518],["2026-11-16",5.7324],["2026-11-17",5.7851],["2026-11-18",5.8102],["2026-11-19",5.8889],["2026-11-23",5.9708],["2026-11-24",5.8573],["2026-11-25",5.8825],["2026-11-26",5.7446],["2026-11-27",5.5430],["2026-11-30",5.5501],["2026-12-01",5.5686],["2026-12-02",5.5912],["2026-12-03",5.6065],["2026-12-04",5.6934],["2026-12-07",5.6706],["2026-12-08",5.7726],["2026-12-09",5.6853]];
+const USD=[["2026-10-23",5.0377],["2026-10-26",5.5007],["2026-10-27",5.3346],["2026-10-28",5.3420],["2026-10-29",5.3744],["2026-10-30",5.4212],["2026-11-03",5.4935],["2026-11-04",5.4778],["2026-11-05",5.4621],["2026-11-06",5.5013],["2026-11-09",5.5146],["2026-11-10",5.5840],["2026-11-11",5.5606],["2026-11-12",5.6143],["2026-11-13",5.6518],["2026-11-16",5.7324],["2026-11-17",5.7851],["2026-11-18",5.8102],["2026-11-19",5.8889],["2026-11-23",5.9708],["2026-11-24",5.8573],["2026-11-25",5.8825],["2026-11-26",5.7446],["2026-11-27",5.5430],["2026-11-30",5.5501],["2026-12-01",5.5686],["2026-12-02",5.5912],["2026-12-03",5.6065],["2026-12-04",5.6934],["2026-12-07",5.6706],["2026-12-08",5.7726],["2026-12-09",5.6853],["2026-12-10",5.7344],["2026-12-11",5.7407]];
 const IBOV=[["2026-10-23",205083],["2026-10-26",176608],["2026-10-27",175707],["2026-10-28",170998],["2026-10-29",169186],["2026-10-30",167922],["2026-11-05",166191],["2026-11-06",168498],["2026-11-09",172239],["2026-11-10",171344],["2026-11-11",172063],["2026-11-12",171324],["2026-11-13",172458],["2026-11-18",167538],["2026-11-19",166376],["2026-11-23",164796],["2026-11-24",164087],["2026-11-25",166682],["2026-11-26",176800],["2026-11-27",176573],["2026-12-03",170703],["2026-12-04",170284],["2026-12-07",168867],["2026-12-08",167726],["2026-12-09",168112],["2026-12-10",165566]];
 const SELIC=[["2026-01-01",15],["2026-03-19",14.75],["2026-04-30",14.5],["2026-06-18",14.25],["2026-08-06",14],["2026-09-17",13.75]];
-const IPCA12=[["2025-12-31",4.26],["2026-01-31",4.44],["2026-02-28",3.81],["2026-03-31",4.14],["2026-04-30",4.39],["2026-05-31",4.72],["2026-06-30",4.64],["2026-07-31",4.44],["2026-08-31",4.22],["2026-09-30",4.58],["2026-10-31",4.63]];
+const IPCA12=[["2025-12-31",4.26],["2026-01-31",4.44],["2026-02-28",3.81],["2026-03-31",4.14],["2026-04-30",4.39],["2026-05-31",4.72],["2026-06-30",4.64],["2026-07-31",4.44],["2026-08-31",4.22],["2026-09-30",4.58],["2026-10-31",4.63],["2026-11-30",4.82]];
 const CONG=[
  {n:"PEC do ajuste fiscal",o:"Limita o crescimento dos gastos e corta até 30% das emendas se a dívida subir",steps:["Senado","Câmara","Promulgação"],at:2,s:"Promulgada em 11 de dezembro como Emenda Constitucional 143. O Senado aprovou a PEC 26/2026 em 10 de dezembro. A Câmara aprovou o texto em dois turnos: 356 votos a 116 no primeiro e 362 a 121 no segundo, em 11 de dezembro. Os deputados tiraram três trechos: o limite aos repasses para estados, municípios e Fundeb, o teto para doações de empresas a campanhas e uma regra sobre precatórios. Se a dívida subir, os gastos federais só podem crescer menos de 1,8% acima da inflação ao ano."},
  {n:"Projeto de lei do ajuste fiscal",o:"Aumenta a arrecadação, com imposto maior para bancos e cobrança sobre grandes plataformas",steps:["Câmara","Senado","Volta à Câmara","Sanção"],at:3,s:"A Câmara aprovou o PL 6.155/2026 em 9 de dezembro, por 361 votos a 122. O Senado aprovou o texto em 10 de dezembro, por 47 votos a 25, com mudanças: a cobrança sobre grandes empresas de tecnologia pode cair até 75% para quem emprega muito com carteira assinada. Por isso o projeto voltou à Câmara, que concluiu a votação na madrugada de 11 de dezembro e aceitou a mudança do Senado sobre fundos de investimento. O texto vai à sanção do presidente."},
  {n:"Maioridade penal aos 16 anos",o:"PEC 32/2015",steps:["Comissão","Plenário da Câmara","Senado","Promulgação"],at:1,s:"Aprovada na comissão especial por 22 votos a 7 em 8 de dezembro. A votação no plenário foi adiada, e a definição ficou para a semana de 14 de dezembro."},
  {n:"Orçamento de 2027",o:"Prevê salário mínimo de R$ 1.741",steps:["Comissão","Congresso","Sanção"],at:0,s:"Os relatórios por área foram aprovados em 3 de dezembro. O relatório final vai a voto na comissão em 16 de dezembro e no Congresso no dia 17."},
- {n:"Proibição das bets",o:"Medida provisória 1.394",steps:["Em vigor","Comissão mista","Câmara","Senado","Lei"],at:1,s:"Vale desde setembro. Perde a validade se o Congresso não votar até 5 de março de 2027."},
+ {n:"Proibição das bets",o:"Medida provisória 1.394",steps:["Em vigor","Comissão mista","Câmara","Senado","Lei"],at:1,s:"Vale desde setembro. Perde a validade se o Congresso não votar até 4 de março de 2027."},
  {n:"Tarifa zero no transporte",o:"PEC 18/2026",steps:["Comissão","Plenário da Câmara","Senado","Promulgação"],at:0,s:"Chegou à Câmara em 21 de outubro e ainda aguarda a comissão especial que vai analisar o texto."}
 ];
 const LOG=[
@@ -962,7 +962,7 @@ const PROM=[
  {"a": "MEI e crédito", "p": "Teto do MEI para R$ 140 mil", "st": "Aprovada", "s": "Sancionado em 21/10/2026; R$ 110 mil em 2027 e R$ 140 mil em 2028"},
  {"a": "MEI e crédito", "p": "Pix MEI", "st": "Em andamento", "s": "Começa em 2027; ainda sem edital, cadastro ou data do 1º depósito"},
  {"a": "MEI e crédito", "p": "Desenrola 3.0", "st": "Em andamento", "s": "Edital lançado"},
- {"a": "Economia", "p": "Proibição de cassinos online / bets", "st": "Depende do Congresso", "s": "MP 1.394 prorrogada em 11/11; perde a validade se não for votada até 5/3/2027"},
+ {"a": "Economia", "p": "Proibição de cassinos online / bets", "st": "Depende do Congresso", "s": "MP 1.394 prorrogada em 11/11; perde a validade se não for votada até 4/3/2027"},
  {"a": "Economia", "p": "Salário mínimo de R$ 1.717 em 2027", "st": "Depende do Congresso", "s": "Orçamento de 2027 prevê R$ 1.741; votação no Congresso prevista para 17/12"},
  {"a": "Economia", "p": "Isenção de IR até R$ 5 mil", "st": "Cumprida", "s": "Já em vigor; plano promete manter"},
  {"a": "Economia", "p": "Ampliar o Bolsa Família", "st": "Em andamento", "s": "Reajuste anunciado na campanha"},

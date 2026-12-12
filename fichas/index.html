@@ -149,7 +149,7 @@ var CASAS=["STF","Ministros","Senado","Câmara"],ROTCASA={"STF":"STF","Ministros
 function g(s){var i=GRAUS.indexOf(s);return i<0?0:i}
 function peso(s){var i=g(s);return i===6?0:i}                       /* Encerrado não conta */
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function dt(s){if(!s)return "";var p=String(s).slice(0,10).split("-");return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:s}
+function dt(s){if(!s)return "";var p=String(s).slice(0,10).split("-");return p.length===3?esc(p[2]+"/"+p[1]+"/"+p[0]):esc(s)}
 function nrm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
 function url(u){return /^https:\/\//.test(u||"")?u:""}
 var DADOS={pessoas:[]},lim=40,casa="";

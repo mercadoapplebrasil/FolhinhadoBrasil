@@ -43,6 +43,11 @@ def aplicar_padrao(h):
 
 
 def main():
+    if "--forcar" not in sys.argv:
+        falha("desativado desde 10/12/2026: o index.html do repositório é a fonte do site e a página do artefato "
+              "não tem os blocos que entraram depois (dólar ao vivo, faixa de cotações, semana). "
+              "Só rode com --forcar se souber que a página do artefato está completa.")
+    sys.argv.remove("--forcar")
     if len(sys.argv) != 2:
         falha("informe o caminho do index.html baixado do artefato")
     h = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
