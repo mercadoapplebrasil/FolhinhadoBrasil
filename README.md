@@ -74,3 +74,7 @@ Bloco `id="dolarVivo"` no topo de "Números de agora", no estilo do app Bolsa: c
 
 ## Cenário em 4 (11/12/2026)
 A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 araras-azuis, 4 nuvens, 4 morros e 4 palmeiras. Estilos no bloco `<style id="cena4">`. Não redesenhar nas atualizações.
+
+### Cenário em 4, versão de 12/12/2026 (pedido do Vila)
+- Sol: voltou o disco limpo (sem raios em triângulo), agora animado: o disco pulsa de leve, o halo respira e 4 ondas de luz saem dele (`.ondas`, 4 círculos).
+- Araras: saíram do SVG e ficam na camada `<!--voo-->` (`div.voo`, 4 `span.av`) dentro do `header.sky`. Cruzam o topo de ponta a ponta, da esquerda para a direita, por cima do texto, cada uma com altura, tamanho e velocidade próprios. Não recebem toque (`pointer-events:none`). Com "reduzir movimento" ligado ficam paradas no céu.
