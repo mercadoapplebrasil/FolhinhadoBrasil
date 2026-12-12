@@ -71,3 +71,6 @@ Faixa em duas linhas logo abaixo da paisagem do cabeçalho (em cima, dólar e eu
 
 ## Dólar comercial ao vivo (10/12/2026)
 Bloco `id="dolarVivo"` no topo de "Números de agora", no estilo do app Bolsa: cotação de mercado da AwesomeAPI (não oficial, pedido do Vila), atualiza a cada 20 s, com gráfico do dia, máxima, mínima e fechamento anterior. A faixa do topo usa esse valor. O card PTAX ao lado continua como a referência oficial do Banco Central. Código no bloco `<!--dolar-vivo-->`.
+
+## Cenário em 4 (11/12/2026)
+A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 araras-azuis, 4 nuvens, 4 morros e 4 palmeiras. Estilos no bloco `<style id="cena4">`. Não redesenhar nas atualizações.
