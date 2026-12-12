@@ -1,0 +1,8 @@
+{
+ "_leia": "Dados da Ficha dos Eleitos. Só entra pessoa e processo conferidos em fonte oficial (ver FICHAS.md). Antes de publicar, rodar: python3 tools/fichas_valida.py",
+ "conferido": "",
+ "cobertura": {},
+ "mudou": [],
+ "agenda": [],
+ "pessoas": []
+}

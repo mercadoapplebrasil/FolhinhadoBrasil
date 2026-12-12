@@ -81,3 +81,7 @@ A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 ar
 
 ### Menu com as cores da bandeira (12/12/2026, pedido do Vila)
 - Bloco `<style id="menu-bandeira">` do `index.html` (fora do `tools/menu.html`, que é igual em todos os sites): fita de 4 cores embaixo do nome e uma faixa por item do menu, na ordem verde, amarelo, azul e branco; o item tocado ganha o fundo da cor dele.
+
+### Ficha dos Eleitos (12/12/2026)
+- Página nova em `/fichas/` (ver `FICHAS.md`): fechada até 02/01/2027 0h de Brasília, abre sozinha na virada. Prévia em `/fichas/?previa=1`. Dados em `fichas/dados.json`, sempre conferidos com `python3 tools/fichas_valida.py` antes de publicar.
+- A rotina da Folhinha não mexe em `fichas/`.
