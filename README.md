@@ -78,3 +78,6 @@ A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 ar
 ### Cenário em 4, versão de 12/12/2026 (pedido do Vila)
 - Sol: voltou o disco limpo (sem raios em triângulo), agora animado: o disco pulsa de leve, o halo respira e 4 ondas de luz saem dele (`.ondas`, 4 círculos).
 - Araras: saíram do SVG e ficam na camada `<!--voo-->` (`div.voo`, 4 `span.av`) dentro do `header.sky`. Cruzam o topo de ponta a ponta, da esquerda para a direita, por cima do texto, cada uma com altura, tamanho e velocidade próprios. Não recebem toque (`pointer-events:none`). Com "reduzir movimento" ligado ficam paradas no céu.
+
+### Menu com as cores da bandeira (12/12/2026, pedido do Vila)
+- Bloco `<style id="menu-bandeira">` do `index.html` (fora do `tools/menu.html`, que é igual em todos os sites): fita de 4 cores embaixo do nome e uma faixa por item do menu, na ordem verde, amarelo, azul e branco; o item tocado ganha o fundo da cor dele.
