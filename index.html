@@ -1331,11 +1331,11 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 })();
 </script><!--/dolar-vivo-->
 <!--faixa--><style>
-#faixa{display:flex;align-items:stretch;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:2}
+#faixa{display:block;background:#0B2E1A;color:#fff;font:600 14px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;position:relative;z-index:2}
 #faixa .fx-tag{flex:none;display:flex;align-items:center;gap:6px;background:#C8102E;color:#fff;font-weight:800;letter-spacing:.06em;font-size:12px;padding:0 12px;text-transform:uppercase}
 #faixa .fx-tag i{width:7px;height:7px;border-radius:50%;background:#fff;animation:fxp 1.4s ease-in-out infinite}
 @keyframes fxp{50%{opacity:.2}}
-#faixa .fx-usdfix{flex:none;display:flex;align-items:center;gap:4px;padding:0 12px;background:#123F25;white-space:nowrap;font-variant-numeric:tabular-nums;border-right:1px solid rgba(255,255,255,.15)}#faixa .fx-usdfix[hidden]{display:none}#faixa .fx-usdfix b{margin-right:2px}#faixa .fx-usdp{font-size:12.5px}@media(max-width:430px){#faixa .fx-tag{padding:0 11px;font-size:0;gap:0}#faixa .fx-tag i{width:9px;height:9px}#faixa .fx-usdfix{padding:0 10px;font-size:13.5px}#faixa .fx-usdfix b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}#faixa .fx-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
+#faixa .fx-top,#faixa .fx-bot{display:flex;align-items:stretch}#faixa .fx-top{min-height:38px;border-bottom:1px solid rgba(255,255,255,.15)}#faixa .fx-usdfix{flex:1 1 0;min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;padding:0 10px;background:#123F25;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:15px}#faixa .fx-usdfix[hidden]{display:none}#faixa .fx-usdfix b{margin-right:1px}#faixa .fx-usdp,#faixa .fx-eurp{font-size:12.5px}#faixa .fx-eurfix{background:#0F3620;border-left:1px solid rgba(255,255,255,.15)}@media(max-width:430px){#faixa .fx-tag{padding:0 11px;font-size:0;gap:0}#faixa .fx-tag i{width:9px;height:9px}#faixa .fx-usdfix{padding:0 6px;font-size:13.5px;gap:4px}#faixa .fx-usdfix b{font-size:12.5px}#faixa .fx-rs{display:none}#faixa .fx-usdp,#faixa .fx-eurp{font-size:12px}}#faixa .fx-vp{flex:1;min-width:0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 18px),transparent)}
 #faixa .fx-tr{display:flex;width:max-content;animation:fxr var(--fx-t,60s) linear infinite}
 #faixa .fx-tr ul{display:flex;list-style:none;margin:0;padding:0}
 #faixa li{display:flex;align-items:center;white-space:nowrap;padding:0 18px;min-height:36px}
@@ -1346,7 +1346,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 #faixa .fx-pp{flex:none;width:40px;border:0;background:#0B2E1A;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;border-left:1px solid rgba(255,255,255,.15)}
 #faixa .fx-pp svg{width:16px;height:16px}
 @keyframes fxr{to{transform:translateX(-50%)}}
-@media(prefers-reduced-motion:reduce){#faixa .fx-tr{animation:none}#faixa .fx-vp{overflow-x:auto}#faixa .fx-tr ul+ul{display:none}#faixa .fx-pp,#faixa .fx-tag i{display:none}}
+#faixa .fx-bot .fx-vp li{min-height:34px}@media(prefers-reduced-motion:reduce){#faixa .fx-tr{animation:none}#faixa .fx-vp{overflow-x:auto}#faixa .fx-tr ul+ul{display:none}#faixa .fx-pp,#faixa .fx-tag i{display:none}}
 </style>
 <script>
 /* Faixa rolando no topo, como nos canais de notícia (10/12/2026). Monta sozinha com o que já está na página:
@@ -1354,7 +1354,7 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
 (function(){
   var D=document, hd=D.querySelector("header.sky"); if(!hd) return;
   var f=D.createElement("div"); f.id="faixa"; f.setAttribute("role","region"); f.setAttribute("aria-label","Últimas da Folhinha");
-  f.innerHTML='<span class="fx-tag"><i></i>Agora</span><a class="fx-usdfix" href="#numeros" hidden><b>Dólar</b> <span class="fx-usd"></span> <span class="fx-usdp"></span></a><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button>';
+  f.innerHTML='<div class="fx-top"><span class="fx-tag"><i></i>Agora</span><a class="fx-usdfix" href="#numeros" hidden><b>Dólar</b><span class="fx-rs">R$ </span><span class="fx-usd"></span> <span class="fx-usdp"></span></a><a class="fx-usdfix fx-eurfix" href="#numeros" hidden><b>Euro</b><span class="fx-rs">R$ </span><span class="fx-eur"></span> <span class="fx-eurp"></span></a></div><div class="fx-bot"><div class="fx-vp"><div class="fx-tr"></div></div><button class="fx-pp" type="button" aria-label="Pausar a faixa"></button></div>';
   hd.parentNode.insertBefore(f,hd.nextSibling); /* logo abaixo da paisagem, antes do texto */
   var tr=f.querySelector(".fx-tr"), pp=f.querySelector(".fx-pp");
   var P='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>';
@@ -1390,8 +1390,16 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   var primeiro=true;
   D.addEventListener("dolarvivo",function(){ var dv=window.DOLAR_VIVO; var fx=f.querySelector(".fx-usdfix"); fx.hidden=false;
     if(primeiro){ primeiro=false; tr._h=null; monta(); }
-    Array.prototype.forEach.call(f.querySelectorAll(".fx-usd"),function(e){ e.textContent="R$ "+dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4}); });
+    Array.prototype.forEach.call(f.querySelectorAll(".fx-usd"),function(e){ e.textContent=dv.bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4}); });
     Array.prototype.forEach.call(f.querySelectorAll(".fx-usdp"),function(e){ e.className="fx-usdp "+(dv.pct>0?"up":dv.pct<0?"dn":""); e.textContent=(dv.pct>0?"▲ +":dv.pct<0?"▼ −":"")+Math.abs(dv.pct).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%"; }); });
+  /* Euro comercial ao vivo (11/12/2026), mesma fonte do dólar: AwesomeAPI, a cada 20 segundos */
+  var euro=function(){ if(D.hidden) return;
+    fetch("https://economia.awesomeapi.com.br/json/last/EUR-BRL?t="+Date.now(),{cache:"no-store"}).then(function(r){ return r.json(); }).then(function(j){ var q=j&&j.EURBRL; if(!q) return;
+      var bid=+q.bid, pc=+q.pctChange, e=f.querySelector(".fx-eur"), pe=f.querySelector(".fx-eurp");
+      e.textContent=bid.toLocaleString("pt-BR",{minimumFractionDigits:4,maximumFractionDigits:4});
+      pe.className="fx-eurp "+(pc>0?"up":pc<0?"dn":""); pe.textContent=(pc>0?"▲ +":pc<0?"▼ −":"")+Math.abs(pc).toLocaleString("pt-BR",{minimumFractionDigits:2,maximumFractionDigits:2})+"%";
+      f.querySelector(".fx-eurfix").hidden=false; f.querySelector(".fx-eurfix").title="Euro comercial, cotação de mercado (AwesomeAPI)"; }).catch(function(){}); };
+  euro(); setInterval(euro,20000); D.addEventListener("visibilitychange",function(){ if(!D.hidden) euro(); });
   var dol=D.getElementById("dolarAgora"); if(dol&&window.MutationObserver) new MutationObserver(function(){ monta(); }).observe(dol,{childList:true,subtree:true});
 })();
 </script><!--/faixa-->
