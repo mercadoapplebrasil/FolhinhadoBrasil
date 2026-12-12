@@ -2,6 +2,8 @@ name: Notificar novidades
 
 # Quando o index.html muda (rotina de atualização) e de hora em hora, confere se entrou novidade em "O que mudou".
 # Se entrou, grava um aviso.json novo; o script de notificações manda para quem ligou as notificações (8h às 22h).
+# Publicação feita antes das 8h: esta rotina espera dar 8h (horário de Brasília) e avisa em seguida,
+# sem depender da conferência de hora em hora, que o GitHub atrasa ou pula.
 on:
   push:
     branches: [main]
@@ -20,12 +22,22 @@ concurrency:
 jobs:
   avisar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Esperar as 8h (publicação de madrugada)
+        if: github.event_name == 'push'
+        run: |
+          h=$(TZ=America/Sao_Paulo date +%-H); m=$(TZ=America/Sao_Paulo date +%-M)
+          if [ "$h" -lt 8 ]; then
+            s=$(( (8 - h) * 3600 - m * 60 + 45 ))
+            echo "Publicado antes das 8h: esperando $s segundos."
+            sleep "$s"
+            git pull --rebase -q
+          fi
       - name: Conferir novidade
         run: node tools/aviso-log.mjs --app "Folhinha do Brasil" --url "/#novidades"
       - name: Publicar o aviso

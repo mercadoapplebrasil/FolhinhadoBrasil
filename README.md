@@ -56,7 +56,15 @@ do site; a página antiga no artefato do Claude não é mais usada e o `tools/es
 
 Fontes: só oficiais (regra do Vila, 10/12/2026): Planalto e gov.br, Agência Brasil, Diário Oficial,
 Câmara, Senado, Congresso, STF, TSE, Banco Central (API do SGS), IBGE e B3. Notícia que só saiu na
-imprensa não entra; ministro só entra com anúncio oficial do Planalto.
+imprensa não entra; ministro só entra como "Anunciado" com anúncio oficial do Planalto.
+Os nomes que a página já trazia antes da regra continuam marcados como "Escolhido" ou "Cotado" (nunca como
+anunciados) até o Planalto confirmar ou descartar; nome novo que só saiu na imprensa não entra nessas listas.
+
+Fim de semana: a tarefa só roda em dia útil. Evento oficial marcado para sábado ou domingo entra na rodada
+das 6h de segunda, ou numa rodada extra pedida na hora (rodar a tarefa manualmente).
+
+Notificação: o `.github/workflows/avisar.yml` avisa das 8h às 22h. Rodada publicada antes das 8h fica
+esperando e o aviso sai às 8h.
 
 ## Padrão dos sites (09/12/2026)
 
