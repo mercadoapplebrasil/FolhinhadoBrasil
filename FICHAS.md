@@ -44,4 +44,8 @@ Projeto do Lucas de 12/12/2026 (PDF "Projeto Ficha dos Eleitos", no Drive em Cla
 - Nome final (Ficha dos Eleitos, Placar da Justiça ou De Olho na Ficha).
 - Canal do "Como corrigir" (um e-mail próprio para isso). Enquanto não houver, a página diz que o canal abre junto com o site. Fica na constante `CONTATO` do `fichas/index.html`.
 - Revisão jurídica do texto da metodologia e da página de correções antes de abrir.
-- Tarefas automáticas para o levantamento e para a rotina semanal (só são criadas quando ele pedir, com o nome de cada uma).
+- Rotina semanal de atualização depois da abertura (só é criada quando ele pedir).
+
+## Tarefa automática do levantamento
+
+- "Fichas: levantamento" (criada em 12/12/2026, a pedido do Lucas): roda todo dia às 3h17 de Brasília até 01/01/2027, na ordem STF e ministros, senadores, deputados. Só mexe em `fichas/dados.json`, `fichas/andamento.json` (o caderno dela) e nas caixinhas do calendário acima. Quem ela não conseguir conferir em fonte oficial fica de fora, anotado no andamento.
