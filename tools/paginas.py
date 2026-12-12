@@ -100,7 +100,7 @@ def pagina(titulo, descricao, canonico, corpo):
 
 
 PRIV = '''<h1 class="disp">Privacidade</h1>
-<p class="lead">A Folhinha do Brasil não pede cadastro, não tem formulário, não usa cookies de rastreamento nem ferramentas de análise ou de anúncios. O site não guarda dados pessoais de ninguém.</p>
+<p class="lead">A Folhinha do Brasil não pede cadastro, não tem formulário, não usa cookies de rastreamento nem anúncios. O site não guarda dados pessoais de ninguém.</p>
 <div class="card">
 <h2>O que fica no seu navegador</h2>
 <p>Duas preferências, guardadas só no seu aparelho: o tema (claro ou escuro) e o assunto que você escolheu no filtro da lista de datas. Elas não são enviadas para ninguém. Para apagar, limpe os dados do site nas configurações do navegador.</p>
@@ -113,7 +113,7 @@ PRIV = '''<h1 class="disp">Privacidade</h1>
 <div class="card">
 <h2>Serviços de terceiros</h2>
 <ul>
-<li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li>
+<li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso (a página pedida e o navegador).</li><li><b>Contagem de visitas:</b> o site usa o Cloudflare Web Analytics para contar visitas, páginas abertas e de onde o acesso veio. Ele não usa cookies e não identifica quem você é; a Cloudflare recebe seu endereço IP e dados técnicos do acesso.</li>
 <li><b>Fontes de letra:</b> vêm do Google Fonts, então o Google recebe seu endereço IP quando a fonte é carregada.</li>
 <li><b>WhatsApp:</b> o botão "Compartilhar no WhatsApp" só abre o aplicativo com o link do site quando você toca nele. O que acontece depois segue as regras do WhatsApp.</li>
 <li><b>Links:</b> as notícias e as fontes oficiais citadas levam a outros sites, que têm regras próprias.</li>
