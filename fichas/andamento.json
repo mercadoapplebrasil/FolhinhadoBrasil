@@ -1,0 +1,257 @@
+{
+ "atualizado": "2026-12-13T03:37",
+ "fase": 1,
+ "listas": {
+  "STF": {
+   "fonte": "https://cms.stf.jus.br/post-sobreostf/composicao-atual/",
+   "fechada": true,
+   "obs": "10 ministros na página oficial (atualizada em 14/09/2026). 11ª cadeira vaga: indicação MSF 7/2026 rejeitada pelo Senado em 29/04/2026 (https://www25.senado.leg.br/web/atividade/materias/-/materia/173452). Reconferir se houver nova indicação e posse."
+  },
+  "Ministros": {
+   "fonte": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica",
+   "fechada": false,
+   "fontes_extra": [
+    "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-ministerio-da-fazenda",
+    "https://agenciagov.ebc.com.br/noticias/202611/geraldo-alckmin-vai-comandar-o-novo-ministerio-da-seguranca-publica"
+   ],
+   "obs": "Só 2 anunciados oficialmente até 13/12/2026 (Fazenda em 26/11, Segurança Pública em 30/11). As notas do Planalto em gov.br/planalto pedem captcha e não foram lidas. Lista fica aberta: novos anúncios previstos para a semana de 14/12. Nomes só 'cotados' na imprensa não entram."
+  }
+ },
+ "pendencias_gerais": [
+  "Em 13/12/2026 nenhuma ficha foi publicada: a consulta processual por parte do STF, exigida para todos, não abriu. O acesso direto do ambiente a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br e divulgacandcontas.tse.jus.br é recusado pela rede da sessão (HTTP 403), e o leitor de páginas recusa URLs de consulta montadas com o nome. Enquanto isso não for liberado, as fases 2 e 3 também ficam travadas (DivulgaCandContas é exigido para os eleitos)."
+ ],
+ "pessoas": [
+  {
+   "id": "stf-edson-fachin",
+   "nome": "Edson Fachin",
+   "nome_completo": "Luiz Edson Fachin",
+   "casa": "STF",
+   "cargo": "Ministro do STF (presidente)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/edson-fachin-curriculo-e-biografia/ (nome, cópia de 22/10/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
+  },
+  {
+   "id": "stf-alexandre-de-moraes",
+   "nome": "Alexandre de Moraes",
+   "nome_completo": "Alexandre de Moraes",
+   "casa": "STF",
+   "cargo": "Ministro do STF (vice-presidente)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/alexandre-de-moraes-dados-e-datas/ (nome, cópia de 15/11/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa. Abrir no STF: notícia 'Ministro Toffoli rejeita notícia-crime de Bolsonaro contra o ministro Alexandre de Moraes' (2022) para confirmar classe, número e desfecho; se confirmada, entra como Encerrado."
+  },
+  {
+   "id": "stf-gilmar-mendes",
+   "nome": "Gilmar Mendes",
+   "nome_completo": "Gilmar Ferreira Mendes",
+   "casa": "STF",
+   "cargo": "Ministro do STF (decano)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=GilmarMendesDadosDatas (nome, cópia de 28/10/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir no STF: https://noticias.stf.jus.br/postsnoticias/mantida-decisao-que-arquivou-denuncia-de-improbidade-contra-gilmar-mendes/ (não abriu) para confirmar classe, número e datas; se confirmada, entra como Encerrado."
+  },
+  {
+   "id": "stf-carmen-lucia",
+   "nome": "Cármen Lúcia",
+   "nome_completo": "Cármen Lúcia Antunes Rocha",
+   "casa": "STF",
+   "cargo": "Ministra do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=CarmenLuciaDadosDatas (nome, cópia de 23/11/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
+  },
+  {
+   "id": "stf-dias-toffoli",
+   "nome": "Dias Toffoli",
+   "nome_completo": "José Antonio Dias Toffoli",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=DiasToffoliDadosDatas (nome, cópia de 15/11/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa. Conferir no STF se houve petição de 2021 com pedido de abertura de inquérito indeferido (número não confirmado em fonte oficial)."
+  },
+  {
+   "id": "stf-luiz-fux",
+   "nome": "Luiz Fux",
+   "nome_completo": "Luiz Fux",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/luiz-fux-dados-e-datas/ (nome, cópia de 28/10/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
+  },
+  {
+   "id": "stf-nunes-marques",
+   "nome": "Nunes Marques",
+   "nome_completo": "Kassio Nunes Marques",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/nunes-marques-dados-e-datas/ (nome, cópia de 15/11/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa."
+  },
+  {
+   "id": "stf-andre-mendonca",
+   "nome": "André Mendonça",
+   "nome_completo": "André Luiz de Almeida Mendonça",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=AndreMendoncaCurriculoBiografia (nome, cópia de 22/10/2026)",
+    "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-pede-novas-manifestacoes-em-procedimento-que-apura-condutas-em-investigacoes-da-pf/ (aberta, cópia de 24/11/2026)",
+    "https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-devolve-operacao-sem-desconto-a-relator-e-mantem-provisoriamente-compliance-zero/ (aberta, cópia de 04/12/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. STF Pet 16704 (aberta em 03/09/2026): as duas notícias oficiais abertas dizem que o procedimento apura 'supostas irregularidades na condução de investigações da Polícia Federal' e não chamam o ministro de investigado; a de 29/10/2026 registra que a PGR não identificou elementos de crime de abuso de autoridade; desfecho não consta. NÃO publicado: papel dele e estágio atual dependem do andamento oficial (https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920, não abriu). Período anterior ao STF (STJ, TRF1) ainda não pesquisado."
+  },
+  {
+   "id": "stf-cristiano-zanin",
+   "nome": "Cristiano Zanin",
+   "nome_completo": "Cristiano Zanin Martins",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/cristiano-zanin-dados-e-datas/ (nome, cópia de 15/11/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir em fonte oficial (caso Sistema S, em que ele figurou como denunciado quando advogado): https://noticias.stf.jus.br/postsnoticias/2a-turma-anula-denuncia-do-mpf-sobre-supostos-desvios-no-sistema-s/ (não abriu) e a consulta do TJRJ, para confirmar número e a sentença de 2022 que arquivou o caso; se confirmado, entra como Encerrado."
+  },
+  {
+   "id": "stf-flavio-dino",
+   "nome": "Flávio Dino",
+   "nome_completo": "Flávio Dino de Castro e Costa",
+   "casa": "STF",
+   "cargo": "Ministro do STF",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://cms.stf.jus.br/post-biblioteca/flavio-dino-dados-e-datas/ (nome, cópia de 15/11/2026)",
+    "https://noticias.stf.jus.br/postsnoticias/supremo-rejeita-pedido-de-investigacao-contra-flavio-dino/ (aberta, cópia de 28/10/2026)",
+    "https://www.tse.jus.br/comunicacao/noticias/2023/Agosto/mantida-a-rejeicao-as-acusacoes-de-abuso-de-poder-contra-flavio-dino-durante-as-eleicoes-2018 (aberta)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br (só trechos do buscador)",
+    "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Prontos para entrar como Encerrado quando o item (b) for feito: (1) STF Pet 10829, pedido de investigação de 01/2023 arquivado sem abertura de inquérito (notícia do STF de 16/01/2023, aberta); (2) TSE RO 0602279-92.2018.6.10.0000 e RO 0601963-79.2018.6.10.0000, AIJEs de 2018 julgadas improcedentes, recursos negados em 01/08/2023 (notícia do TSE, aberta). Falta pesquisar STJ, TRF1, TJMA e TRE-MA do período de governador; páginas do TRE-MA e do MPF-MA não abriram."
+  },
+  {
+   "id": "ministros-luiz-carlos-trabuco",
+   "nome": "Luiz Carlos Trabuco",
+   "nome_completo": "Luiz Carlos Trabuco Cappi",
+   "casa": "Ministros",
+   "cargo": "Ministro da Fazenda (anunciado)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-ministerio-da-fazenda (aberta)",
+    "STF listarPartes: não abriu",
+    "Busca em stf.jus.br, mpf.mp.br, stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir em fonte oficial: https://portal.trf1.jus.br/portaltrf1/comunicacao-social/imprensa/noticias/decisao-trf1-determina-trancamento-da-acao-penal-em-relacao-a-luiz-carlos-trabuco-cappi.htm (não abriu em 3 tentativas), para confirmar número da ação penal, datas e se houve recurso ao STJ; se confirmado, entra como Encerrado. Sem partido nas fontes."
+  },
+  {
+   "id": "ministros-geraldo-alckmin",
+   "nome": "Geraldo Alckmin",
+   "nome_completo": "",
+   "casa": "Ministros",
+   "cargo": "Ministro da Segurança Pública (anunciado); vice-presidente da República",
+   "uf": "",
+   "partido": "PSB",
+   "estado": "falta conferir",
+   "desde": "2026-12-13",
+   "fontes_consultadas": [
+    "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica (aberta, cópia de 05/12/2026)",
+    "https://noticias.stf.jus.br/postsnoticias/ministro-lewandowski-encerra-acao-contra-geraldo-alckmin-na-justica-eleitoral/ (aberta, cópia de 19/10/2026)",
+    "https://noticias.stf.jus.br/postsnoticias/stf-anula-acao-de-improbidade-administrativa-contra-vice-presidente-geraldo-alckmin/ (aberta, cópia de 27/10/2026)",
+    "STF listarPartes: não abriu",
+    "Busca em mpf.mp.br, mpsp.mp.br, stj.jus.br (só trechos do buscador)",
+    "Busca de imprensa (pista)"
+   ],
+   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nome civil completo não confirmado em página aberta (gov.br/planalto pede captcha). Dois processos com notícia oficial do STF aberta, ambos encerrados, mas sem o número da ação de origem: (1) ação penal na Justiça Eleitoral de São Paulo, trancada por decisão na Rcl 43007 (notícia do STF de 19/12/2022); (2) ação de improbidade do MP-SP, trancada por decisão na Rcl 71505 (notícia do STF de 21/10/2024). Falta: número das ações de origem, andamento das duas reclamações no STF (se houve recurso e resultado) e a notícia do TRE-SP de 07/2020 (veio vazia)."
+  }
+ ]
+}

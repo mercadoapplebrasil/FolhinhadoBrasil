@@ -1,7 +1,10 @@
 {
  "_leia": "Dados da Ficha dos Eleitos. Só entra pessoa e processo conferidos em fonte oficial (ver FICHAS.md). Antes de publicar, rodar: python3 tools/fichas_valida.py",
- "conferido": "",
- "cobertura": {},
+ "conferido": "2026-12-13T03:37",
+ "cobertura": {
+  "STF": "em andamento (0 de 10)",
+  "Ministros": "em andamento (0 de 2)"
+ },
  "mudou": [],
  "agenda": [],
  "pessoas": []
