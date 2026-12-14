@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T03:35",
+ "atualizado": "2026-12-14T08:20",
  "fase": 1,
  "listas": {
   "STF": {
@@ -20,7 +20,8 @@
  },
  "pendencias_gerais": [
   "Em 13/12/2026 nenhuma ficha foi publicada: a consulta processual por parte do STF, exigida para todos, não abriu. O acesso direto do ambiente a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br e divulgacandcontas.tse.jus.br é recusado pela rede da sessão (HTTP 403), e o leitor de páginas recusa URLs de consulta montadas com o nome. Enquanto isso não for liberado, as fases 2 e 3 também ficam travadas (DivulgaCandContas é exigido para os eleitos).",
-  "Em 14/12/2026 o bloqueio continuou e nenhuma ficha foi publicada: o acesso direto a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br, divulgacandcontas.tse.jus.br, www.gov.br e portal.trf1.jus.br segue recusado pela rede da sessão (HTTP 403, domínio fora da lista permitida), e o leitor de páginas recusou as URLs do STF anotadas neste caderno (andamento da Pet 16704 e notícia sobre Gilmar Mendes). As 12 pessoas da fase 1 seguem em 'falta conferir' desde 13/12 (nova tentativa a partir de 16/12, ou antes se o acesso for liberado). Para destravar: liberar esses domínios nas configurações de rede do Claude (Configurações > Recursos, domínios permitidos)."
+  "Em 14/12/2026 o bloqueio continuou e nenhuma ficha foi publicada: o acesso direto a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br, divulgacandcontas.tse.jus.br, www.gov.br e portal.trf1.jus.br segue recusado pela rede da sessão (HTTP 403, domínio fora da lista permitida), e o leitor de páginas recusou as URLs do STF anotadas neste caderno (andamento da Pet 16704 e notícia sobre Gilmar Mendes). As 12 pessoas da fase 1 seguem em 'falta conferir' desde 13/12 (nova tentativa a partir de 16/12, ou antes se o acesso for liberado). Para destravar: liberar esses domínios nas configurações de rede do Claude (Configurações > Recursos, domínios permitidos).",
+  "Em 14/12/2026 (sessão do chat, pelo navegador do computador do Lucas) a consulta do STF por parte FUNCIONOU para as 12 pessoas. Caminho: https://digital.stf.jus.br/integracoes-processos/api/public/partes/processos (API pública que alimenta portal.stf.jus.br/processos/listarPartes.asp); detalhes em portal.stf.jus.br/processos/abaPartes.asp, abaAndamentos.asp e abaInformacoes.asp?incidente=<id>. Da rede da tarefa agendada segue bloqueado. Nenhuma ficha publicada ainda: falta o Lucas decidir como tratar (a) Pet de terceiro arquivada, (b) Pet de terceiro em trâmite sem inquérito aberto, que não cabe em nenhum degrau, e (c) processos em que a pessoa é vítima ou autora (fora). Classes consideradas no escopo: Inq, AP, Pet, PPE; HC, MS, Rcl, AS, AImp, AO e EI contra atos de ministro ficam fora."
  ],
  "pessoas": [
   {
@@ -31,14 +32,15 @@
    "cargo": "Ministro do STF (presidente)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/edson-fachin-curriculo-e-biografia/ (nome, cópia de 22/10/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em 5 Pet apresentadas por terceiros: 10276, 10711, 10727, 10960 arquivadas; Pet 14578 em trâmite (conclusa ao relator desde 30/10/2025). Nenhum Inq ou AP como investigado ou réu."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
   },
@@ -50,14 +52,15 @@
    "cargo": "Ministro do STF (vice-presidente)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/alexandre-de-moraes-dados-e-datas/ (nome, cópia de 15/11/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em cerca de 24 Pet de terceiros, arquivadas (8848, 9052, 9113, 9916, 10144, 10368, 10481, 10605, 10617, 10619, 10657, 10662, 10711, 10718, 10727, 10791, 10828, 10887, 10960, 12186, 14272, 15768); em trâmite: Pet 15644 (requerido) e Pet 16291 (papel a conferir; julgamento pautado para 15/12/2026). Inq 4940: consta como assistente (vítima), fora do escopo. Pet 11933: interessado. Pet 4571 (2009, cível, origem Campo Grande): possível homônimo, não usar. Muitos homônimos no nome; conferir papel processo a processo."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa. Abrir no STF: notícia 'Ministro Toffoli rejeita notícia-crime de Bolsonaro contra o ministro Alexandre de Moraes' (2022) para confirmar classe, número e desfecho; se confirmada, entra como Encerrado."
   },
@@ -69,14 +72,15 @@
    "cargo": "Ministro do STF (decano)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=GilmarMendesDadosDatas (nome, cópia de 28/10/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): investigado em Inq 380 (1988), Inq 1660 e Inq 1665 (2000), todos arquivados; Inq 364: vítima. Requerido em cerca de 19 Pet arquivadas (2084, 2168, 2304, 3053, 3211, 4502, 5120, 5143, 5151, 5159, 8491, 8504, 9150, 10608, 10711, 10727, 10791, 10960, 16355). 12 AO de 2005 (1133 a 1141, 1145 a 1147): autoridade impetrada como ministro do TSE, fora do escopo."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir no STF: https://noticias.stf.jus.br/postsnoticias/mantida-decisao-que-arquivou-denuncia-de-improbidade-contra-gilmar-mendes/ (não abriu) para confirmar classe, número e datas; se confirmada, entra como Encerrado."
   },
@@ -88,14 +92,15 @@
    "cargo": "Ministra do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=CarmenLuciaDadosDatas (nome, cópia de 23/11/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerida na Pet 10960 (arquivada); Pet 9462 (arquivada, papel a conferir). Nenhum Inq ou AP."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
   },
@@ -107,14 +112,15 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=DiasToffoliDadosDatas (nome, cópia de 15/11/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em Pet 9150, 10047, 10711, 10960 (arquivadas) e Pet 15671 (administrativo, findo); Pet 8905 (papel a conferir). Nenhum Inq ou AP."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa. Conferir no STF se houve petição de 2021 com pedido de abertura de inquérito indeferido (número não confirmado em fonte oficial)."
   },
@@ -126,14 +132,15 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/luiz-fux-dados-e-datas/ (nome, cópia de 28/10/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em Pet 5079, 8848, 10711, 10960 (arquivadas); Pet 16799 em trâmite (conclusa à Presidência em 25/09/2026). Nenhum Inq ou AP."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nenhum processo achado em fonte oficial."
   },
@@ -145,14 +152,15 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/nunes-marques-dados-e-datas/ (nome, cópia de 15/11/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em Pet 9286 (arquivada); em trâmite: Pet 14578, 16800, 16806 e 16912 (conclusas). Nenhum Inq ou AP."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Reconferir STF e PGR antes de publicar: até 13/12/2026 não achei, em fonte oficial, número de inquérito ou petição contra a pessoa."
   },
@@ -164,7 +172,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=AndreMendoncaCurriculoBiografia (nome, cópia de 22/10/2026)",
@@ -173,7 +181,8 @@
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): requerido em Pet 9041 e 9542 (arquivadas); Pet 9541 e 9555 (arquivadas, papel a conferir); em trâmite: Pet 16798 e 16806 (conclusas à Presidência). Nenhum Inq ou AP."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. STF Pet 16704 (aberta em 03/09/2026): as duas notícias oficiais abertas dizem que o procedimento apura 'supostas irregularidades na condução de investigações da Polícia Federal' e não chamam o ministro de investigado; a de 29/10/2026 registra que a PGR não identificou elementos de crime de abuso de autoridade; desfecho não consta. NÃO publicado: papel dele e estágio atual dependem do andamento oficial (https://portal.stf.jus.br/processos/detalhe.asp?incidente=7687920, não abriu). Período anterior ao STF (STJ, TRF1) ainda não pesquisado."
   },
@@ -185,14 +194,15 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/cristiano-zanin-dados-e-datas/ (nome, cópia de 15/11/2026)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): só EI 29 (exceção de impedimento, finda), fora do escopo; os demais são HC, Rcl, MS, AS e AImp contra atos como ministro ou como advogado. Nenhum Inq, AP ou Pet criminal contra ele."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir em fonte oficial (caso Sistema S, em que ele figurou como denunciado quando advogado): https://noticias.stf.jus.br/postsnoticias/2a-turma-anula-denuncia-do-mpf-sobre-supostos-desvios-no-sistema-s/ (não abriu) e a consulta do TJRJ, para confirmar número e a sentença de 2022 que arquivou o caso; se confirmado, entra como Encerrado."
   },
@@ -204,7 +214,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/flavio-dino-dados-e-datas/ (nome, cópia de 15/11/2026)",
@@ -213,7 +223,8 @@
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br (só trechos do buscador)",
     "Busca em mpf.mp.br e stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): na maioria é requerente ou autor (crimes contra a honra em que é a vítima: Inq 3855, Pet 8495, 8738, 8774, 8973, 9239, 9401, 9471, 9505, 10541, 11154; AP 2843 em trâmite como autor). Requerido em Pet 10829, 11349, 11806 (arquivadas) e 14607 (autuação cancelada); Pet 11597 (papel a conferir). EI 28: fora do escopo."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Prontos para entrar como Encerrado quando o item (b) for feito: (1) STF Pet 10829, pedido de investigação de 01/2023 arquivado sem abertura de inquérito (notícia do STF de 16/01/2023, aberta); (2) TSE RO 0602279-92.2018.6.10.0000 e RO 0601963-79.2018.6.10.0000, AIJEs de 2018 julgadas improcedentes, recursos negados em 01/08/2023 (notícia do TSE, aberta). Falta pesquisar STJ, TRF1, TJMA e TRE-MA do período de governador; páginas do TRE-MA e do MPF-MA não abriram."
   },
@@ -225,25 +236,26 @@
    "cargo": "Ministro da Fazenda (anunciado)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-ministerio-da-fazenda (aberta)",
     "STF listarPartes: não abriu",
     "Busca em stf.jus.br, mpf.mp.br, stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): nenhum processo no nome completo nem em 'Luiz Carlos Trabuco'. ATENÇÃO: antes da posse não tem foro no STF; falta consultar a Justiça Federal (TRF1/JFDF) antes de qualquer 'Nada encontrado'."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir em fonte oficial: https://portal.trf1.jus.br/portaltrf1/comunicacao-social/imprensa/noticias/decisao-trf1-determina-trancamento-da-acao-penal-em-relacao-a-luiz-carlos-trabuco-cappi.htm (não abriu em 3 tentativas), para confirmar número da ação penal, datas e se houve recurso ao STJ; se confirmado, entra como Encerrado. Sem partido nas fontes."
   },
   {
    "id": "ministros-geraldo-alckmin",
    "nome": "Geraldo Alckmin",
-   "nome_completo": "",
+   "nome_completo": "Geraldo José Rodrigues Alckmin Filho",
    "casa": "Ministros",
    "cargo": "Ministro da Segurança Pública (anunciado); vice-presidente da República",
    "uf": "",
    "partido": "PSB",
-   "estado": "falta conferir",
+   "estado": "consultado no STF; falta decidir a regra de classificação",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica (aberta, cópia de 05/12/2026)",
@@ -251,7 +263,8 @@
     "https://noticias.stf.jus.br/postsnoticias/stf-anula-acao-de-improbidade-administrativa-contra-vice-presidente-geraldo-alckmin/ (aberta, cópia de 27/10/2026)",
     "STF listarPartes: não abriu",
     "Busca em mpf.mp.br, mpsp.mp.br, stj.jus.br (só trechos do buscador)",
-    "Busca de imprensa (pista)"
+    "Busca de imprensa (pista)",
+    "STF por parte (14/12): Inq 2518 (2007), investigado, arquivado em 17/05/2010; RE e ARE fora do escopo. Faltam STJ e Justiça Eleitoral de SP antes de fechar a ficha. Nome completo no STF: Geraldo José Rodrigues Alckmin Filho."
    ],
    "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nome civil completo não confirmado em página aberta (gov.br/planalto pede captcha). Dois processos com notícia oficial do STF aberta, ambos encerrados, mas sem o número da ação de origem: (1) ação penal na Justiça Eleitoral de São Paulo, trancada por decisão na Rcl 43007 (notícia do STF de 19/12/2022); (2) ação de improbidade do MP-SP, trancada por decisão na Rcl 71505 (notícia do STF de 21/10/2024). Falta: número das ações de origem, andamento das duas reclamações no STF (se houve recurso e resultado) e a notícia do TRE-SP de 07/2020 (veio vazia)."
   }
