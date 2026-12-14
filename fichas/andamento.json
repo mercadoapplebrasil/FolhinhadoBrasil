@@ -1,24 +1,26 @@
 {
- "atualizado": "2026-12-13T03:37",
+ "atualizado": "2026-12-14T03:35",
  "fase": 1,
  "listas": {
   "STF": {
    "fonte": "https://cms.stf.jus.br/post-sobreostf/composicao-atual/",
    "fechada": true,
-   "obs": "10 ministros na página oficial (atualizada em 14/09/2026). 11ª cadeira vaga: indicação MSF 7/2026 rejeitada pelo Senado em 29/04/2026 (https://www25.senado.leg.br/web/atividade/materias/-/materia/173452). Reconferir se houver nova indicação e posse."
+   "obs": "10 ministros na página oficial (atualizada em 14/09/2026). 11ª cadeira vaga: indicação MSF 7/2026 rejeitada pelo Senado em 29/04/2026 (https://www25.senado.leg.br/web/atividade/materias/-/materia/173452). Reconferir se houver nova indicação e posse. Em 14/12: Senado Notícias (03/12/2026) registra que a nova indicação ficará para 2027 (https://www12.senado.leg.br/noticias/videos/2026/12/indicacao-para-ministro-do-stf-ficara-para-2027-anuncia-davi)."
   },
   "Ministros": {
    "fonte": "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica",
    "fechada": false,
    "fontes_extra": [
     "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-ministerio-da-fazenda",
-    "https://agenciagov.ebc.com.br/noticias/202611/geraldo-alckmin-vai-comandar-o-novo-ministerio-da-seguranca-publica"
+    "https://agenciagov.ebc.com.br/noticias/202611/geraldo-alckmin-vai-comandar-o-novo-ministerio-da-seguranca-publica",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-promete-divulgar-novos-ministros-nessa-semana-e-critica-mercosul"
    ],
-   "obs": "Só 2 anunciados oficialmente até 13/12/2026 (Fazenda em 26/11, Segurança Pública em 30/11). As notas do Planalto em gov.br/planalto pedem captcha e não foram lidas. Lista fica aberta: novos anúncios previstos para a semana de 14/12. Nomes só 'cotados' na imprensa não entram."
+   "obs": "Só 2 anunciados oficialmente até 14/12/2026 (Fazenda em 26/11, Segurança Pública em 30/11). Reconferido em 14/12: a Radioagência Nacional (06/12) registra só esses dois como confirmados pelo Planalto e o anúncio dos demais ficou para depois da viagem ao G20 (14 e 15/12). As notas do Planalto em gov.br/planalto pedem captcha e não foram lidas. Lista fica aberta. Nomes só 'cotados' ou 'indicados' na imprensa não entram."
   }
  },
  "pendencias_gerais": [
-  "Em 13/12/2026 nenhuma ficha foi publicada: a consulta processual por parte do STF, exigida para todos, não abriu. O acesso direto do ambiente a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br e divulgacandcontas.tse.jus.br é recusado pela rede da sessão (HTTP 403), e o leitor de páginas recusa URLs de consulta montadas com o nome. Enquanto isso não for liberado, as fases 2 e 3 também ficam travadas (DivulgaCandContas é exigido para os eleitos)."
+  "Em 13/12/2026 nenhuma ficha foi publicada: a consulta processual por parte do STF, exigida para todos, não abriu. O acesso direto do ambiente a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br e divulgacandcontas.tse.jus.br é recusado pela rede da sessão (HTTP 403), e o leitor de páginas recusa URLs de consulta montadas com o nome. Enquanto isso não for liberado, as fases 2 e 3 também ficam travadas (DivulgaCandContas é exigido para os eleitos).",
+  "Em 14/12/2026 o bloqueio continuou e nenhuma ficha foi publicada: o acesso direto a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br, divulgacandcontas.tse.jus.br, www.gov.br e portal.trf1.jus.br segue recusado pela rede da sessão (HTTP 403, domínio fora da lista permitida), e o leitor de páginas recusou as URLs do STF anotadas neste caderno (andamento da Pet 16704 e notícia sobre Gilmar Mendes). As 12 pessoas da fase 1 seguem em 'falta conferir' desde 13/12 (nova tentativa a partir de 16/12, ou antes se o acesso for liberado). Para destravar: liberar esses domínios nas configurações de rede do Claude (Configurações > Recursos, domínios permitidos)."
  ],
  "pessoas": [
   {
