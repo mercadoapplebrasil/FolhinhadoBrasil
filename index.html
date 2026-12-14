@@ -1322,7 +1322,8 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
     mm.textContent="Máx. R$ "+br(q.high,4)+" · Mín. R$ "+br(q.low,4)+" · fech. anterior R$ "+br(ant,4);
     var t=new Date(q.timestamp*1000).toLocaleTimeString("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit",second:"2-digit"});
     var vivo=(Date.now()/1000-q.timestamp)<600; box.classList.toggle("parado",!vivo);
-    hh.textContent=(vivo?"Atualizado às ":"Última cotação às ")+t+" · mercado (AwesomeAPI)";
+    var dq=new Date(q.timestamp*1000).toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit"}), dh=new Date().toLocaleDateString("pt-BR",{timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit"});
+    hh.textContent=(vivo?"Atualizado às ":"Última cotação "+(dq!==dh?"em "+dq+" às ":"às "))+t+" · mercado (AwesomeAPI)";
     if(!serie.length||serie[serie.length-1].t<+q.timestamp){ serie.push({t:+q.timestamp,v:bid}); guarda(); }
     ant0=ant; grafico();
     window.DOLAR_VIVO={bid:bid,pct:pct}; D.dispatchEvent(new Event("dolarvivo"));
@@ -1340,12 +1341,15 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
       pinta(q);
     }).catch(function(){}).then(function(){ setTimeout(atual,1000); });
   };
+  var falhas=0;
   var atual=function(){
     if(D.hidden) return;
-    fetch("https://economia.awesomeapi.com.br/json/USD-BRL/2?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json();}).then(function(a){
-      if(!a||!a.length) return; var q=a[0]; for(var k in a[1]) if(!(k in q)) q[k]=a[1][k];
-      if(serie.length&&+q.timestamp<serie[serie.length-1].t) return; /* nunca volta para uma cotação mais antiga */
-      pinta(q); }).catch(function(){});
+    /* 14/12/2026: a cotação mais nova vem de /last (o /USD-BRL/2 chega a atrasar 10 min); se falhar, cai no /2; se os dois falharem, avisa em vez de ficar parado calado */
+    var usa=function(q){ if(!q||!q.bid) throw 0; falhas=0; if(serie.length&&+q.timestamp<serie[serie.length-1].t) return; /* nunca volta para uma cotação mais antiga */ pinta(q); };
+    fetch("https://economia.awesomeapi.com.br/json/last/USD-BRL?t="+Date.now(),{cache:"no-store"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(j){ usa(j&&j.USDBRL); })
+    .catch(function(){ return fetch("https://economia.awesomeapi.com.br/json/USD-BRL/2?t="+Date.now(),{cache:"no-store"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(a){
+      if(!a||!a.length) throw 0; var q=a[0]; for(var k in a[1]) if(!(k in q)) q[k]=a[1][k]; usa(q); }); })
+    .catch(function(){ falhas++; if(falhas>=2){ box.classList.add("parado"); var el=box.querySelector(".dv-hora")||hh; if(el&&!/sem resposta/.test(el.textContent)) el.textContent=(el.textContent?el.textContent+" · ":"")+"sem resposta da cotação agora, tentando de novo"; } });
   };
   inicio(); setInterval(atual,20000);
   D.addEventListener("visibilitychange",function(){ if(!D.hidden) atual(); });
