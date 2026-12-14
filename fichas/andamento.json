@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T08:20",
+ "atualizado": "2026-12-14T08:25",
  "fase": 1,
  "listas": {
   "STF": {
@@ -21,7 +21,8 @@
  "pendencias_gerais": [
   "Em 13/12/2026 nenhuma ficha foi publicada: a consulta processual por parte do STF, exigida para todos, não abriu. O acesso direto do ambiente a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br e divulgacandcontas.tse.jus.br é recusado pela rede da sessão (HTTP 403), e o leitor de páginas recusa URLs de consulta montadas com o nome. Enquanto isso não for liberado, as fases 2 e 3 também ficam travadas (DivulgaCandContas é exigido para os eleitos).",
   "Em 14/12/2026 o bloqueio continuou e nenhuma ficha foi publicada: o acesso direto a portal.stf.jus.br, noticias.stf.jus.br, www.stj.jus.br, www.mpf.mp.br, divulgacandcontas.tse.jus.br, www.gov.br e portal.trf1.jus.br segue recusado pela rede da sessão (HTTP 403, domínio fora da lista permitida), e o leitor de páginas recusou as URLs do STF anotadas neste caderno (andamento da Pet 16704 e notícia sobre Gilmar Mendes). As 12 pessoas da fase 1 seguem em 'falta conferir' desde 13/12 (nova tentativa a partir de 16/12, ou antes se o acesso for liberado). Para destravar: liberar esses domínios nas configurações de rede do Claude (Configurações > Recursos, domínios permitidos).",
-  "Em 14/12/2026 (sessão do chat, pelo navegador do computador do Lucas) a consulta do STF por parte FUNCIONOU para as 12 pessoas. Caminho: https://digital.stf.jus.br/integracoes-processos/api/public/partes/processos (API pública que alimenta portal.stf.jus.br/processos/listarPartes.asp); detalhes em portal.stf.jus.br/processos/abaPartes.asp, abaAndamentos.asp e abaInformacoes.asp?incidente=<id>. Da rede da tarefa agendada segue bloqueado. Nenhuma ficha publicada ainda: falta o Lucas decidir como tratar (a) Pet de terceiro arquivada, (b) Pet de terceiro em trâmite sem inquérito aberto, que não cabe em nenhum degrau, e (c) processos em que a pessoa é vítima ou autora (fora). Classes consideradas no escopo: Inq, AP, Pet, PPE; HC, MS, Rcl, AS, AImp, AO e EI contra atos de ministro ficam fora."
+  "Em 14/12/2026 (sessão do chat, pelo navegador do computador do Lucas) a consulta do STF por parte FUNCIONOU para as 12 pessoas. Caminho: https://digital.stf.jus.br/integracoes-processos/api/public/partes/processos (API pública que alimenta portal.stf.jus.br/processos/listarPartes.asp); detalhes em portal.stf.jus.br/processos/abaPartes.asp, abaAndamentos.asp e abaInformacoes.asp?incidente=<id>. Da rede da tarefa agendada segue bloqueado. Nenhuma ficha publicada ainda: falta o Lucas decidir como tratar (a) Pet de terceiro arquivada, (b) Pet de terceiro em trâmite sem inquérito aberto, que não cabe em nenhum degrau, e (c) processos em que a pessoa é vítima ou autora (fora). Classes consideradas no escopo: Inq, AP, Pet, PPE; HC, MS, Rcl, AS, AImp, AO e EI contra atos de ministro ficam fora.",
+  "14/12/2026 08h25: Lucas aprovou a regra do pedido de terceiro (ver FICHAS.md). As 10 fichas do STF foram publicadas na prévia: 9 'Nada encontrado' (8 com linha de pedidos) e Gilmar Mendes com 3 inquéritos encerrados (situação continua 'Nada encontrado' porque encerrado não conta). Pet 16291 (Moraes) tem julgamento pautado para 15/12/2026: reconferir depois."
  ],
  "pessoas": [
   {
@@ -32,7 +33,7 @@
    "cargo": "Ministro do STF (presidente)",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/edson-fachin-curriculo-e-biografia/ (nome, cópia de 22/10/2026)",
@@ -52,7 +53,7 @@
    "cargo": "Ministro do STF (vice-presidente)",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/alexandre-de-moraes-dados-e-datas/ (nome, cópia de 15/11/2026)",
@@ -72,7 +73,7 @@
    "cargo": "Ministro do STF (decano)",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=GilmarMendesDadosDatas (nome, cópia de 28/10/2026)",
@@ -92,7 +93,7 @@
    "cargo": "Ministra do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=CarmenLuciaDadosDatas (nome, cópia de 23/11/2026)",
@@ -112,7 +113,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=DiasToffoliDadosDatas (nome, cópia de 15/11/2026)",
@@ -132,7 +133,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/luiz-fux-dados-e-datas/ (nome, cópia de 28/10/2026)",
@@ -152,7 +153,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/nunes-marques-dados-e-datas/ (nome, cópia de 15/11/2026)",
@@ -172,7 +173,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://portal.stf.jus.br/textos/verTexto.asp?servico=bibliotecaConsultaProdutoBibliotecaPastaMinistro&pagina=AndreMendoncaCurriculoBiografia (nome, cópia de 22/10/2026)",
@@ -194,7 +195,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/cristiano-zanin-dados-e-datas/ (nome, cópia de 15/11/2026)",
@@ -214,7 +215,7 @@
    "cargo": "Ministro do STF",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "publicado na prévia em 14/12/2026",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://cms.stf.jus.br/post-biblioteca/flavio-dino-dados-e-datas/ (nome, cópia de 15/11/2026)",
@@ -236,7 +237,7 @@
    "cargo": "Ministro da Fazenda (anunciado)",
    "uf": "",
    "partido": "",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "STF consultado; faltam outras fontes (Trabuco: TRF1/JFDF; Alckmin: STJ e Justiça Eleitoral de SP)",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://www12.senado.leg.br/noticias/materias/2026/11/26/davi-deseja-201cpleno-exito201d-a-luiz-carlos-trabuco-no-ministerio-da-fazenda (aberta)",
@@ -255,7 +256,7 @@
    "cargo": "Ministro da Segurança Pública (anunciado); vice-presidente da República",
    "uf": "",
    "partido": "PSB",
-   "estado": "consultado no STF; falta decidir a regra de classificação",
+   "estado": "STF consultado; faltam outras fontes (Trabuco: TRF1/JFDF; Alckmin: STJ e Justiça Eleitoral de SP)",
    "desde": "2026-12-13",
    "fontes_consultadas": [
     "https://www.gov.br/mj/pt-br/assuntos/noticias/governo-federal-oficializa-criacao-do-ministerio-da-seguranca-publica (aberta, cópia de 05/12/2026)",

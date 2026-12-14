@@ -1,11 +1,262 @@
 {
  "_leia": "Dados da Ficha dos Eleitos. Só entra pessoa e processo conferidos em fonte oficial (ver FICHAS.md). Antes de publicar, rodar: python3 tools/fichas_valida.py",
- "conferido": "2026-12-14T03:35",
+ "conferido": "2026-12-14T08:25",
  "cobertura": {
-  "STF": "em andamento (0 de 10)",
+  "STF": "completo (10 de 10; consulta por nome no STF)",
   "Ministros": "em andamento (0 de 2)"
  },
  "mudou": [],
  "agenda": [],
- "pessoas": []
+ "pessoas": [
+  {
+   "id": "stf-edson-fachin",
+   "nome": "Edson Fachin",
+   "nome_completo": "Luiz Edson Fachin",
+   "cargo": "Ministro do STF (presidente)",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 4,
+    "em_analise": [
+     {
+      "numero": "Pet 14578",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7381278"
+     }
+    ],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=LUIZ%20EDSON%20FACHIN"
+   }
+  },
+  {
+   "id": "stf-alexandre-de-moraes",
+   "nome": "Alexandre de Moraes",
+   "nome_completo": "Alexandre de Moraes",
+   "cargo": "Ministro do STF (vice-presidente)",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 18,
+    "em_analise": [
+     {
+      "numero": "Pet 15644",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7526366"
+     },
+     {
+      "numero": "Pet 16291",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7629120"
+     }
+    ],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=ALEXANDRE%20DE%20MORAES"
+   }
+  },
+  {
+   "id": "stf-gilmar-mendes",
+   "nome": "Gilmar Mendes",
+   "nome_completo": "Gilmar Ferreira Mendes",
+   "cargo": "Ministro do STF (decano)",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [
+    {
+     "tribunal": "STF",
+     "classe": "Inq",
+     "numero": "Inq 1660",
+     "area": "Criminal",
+     "degrau": "Encerrado",
+     "assunto": "Crimes de imprensa e contra a honra (classificação do STF).",
+     "inicio": "2000-08-28",
+     "andamento": "Baixa ao arquivo do STF.",
+     "data_andamento": "2003-07-08",
+     "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=1846615",
+     "historico": []
+    },
+    {
+     "tribunal": "STF",
+     "classe": "Inq",
+     "numero": "Inq 1665",
+     "area": "Criminal",
+     "degrau": "Encerrado",
+     "assunto": "Assunto não informado na consulta pública.",
+     "inicio": "2000-09-19",
+     "andamento": "Decisão de 24/10/2000 transitada em julgado; baixa ao arquivo do STF.",
+     "data_andamento": "2000-11-17",
+     "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=1856545",
+     "historico": []
+    },
+    {
+     "tribunal": "STF",
+     "classe": "Inq",
+     "numero": "Inq 380",
+     "area": "Criminal",
+     "degrau": "Encerrado",
+     "assunto": "Processo antigo, assunto não informado na consulta pública.",
+     "inicio": "1988-03-28",
+     "andamento": "Acórdão publicado em 08/10/1993; baixa ao arquivo do STF.",
+     "data_andamento": "1993-10-26",
+     "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=1474049",
+     "historico": []
+    }
+   ],
+   "pedidos": {
+    "arquivados": 15,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=GILMAR%20FERREIRA%20MENDES"
+   }
+  },
+  {
+   "id": "stf-carmen-lucia",
+   "nome": "Cármen Lúcia",
+   "nome_completo": "Cármen Lúcia Antunes Rocha",
+   "cargo": "Ministra do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 2,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=CARMEN%20LUCIA%20ANTUNES%20ROCHA"
+   }
+  },
+  {
+   "id": "stf-dias-toffoli",
+   "nome": "Dias Toffoli",
+   "nome_completo": "José Antonio Dias Toffoli",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 5,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=JOSE%20ANTONIO%20DIAS%20TOFFOLI"
+   }
+  },
+  {
+   "id": "stf-luiz-fux",
+   "nome": "Luiz Fux",
+   "nome_completo": "Luiz Fux",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 3,
+    "em_analise": [
+     {
+      "numero": "Pet 16799",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7706314"
+     }
+    ],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=LUIZ%20FUX"
+   }
+  },
+  {
+   "id": "stf-nunes-marques",
+   "nome": "Nunes Marques",
+   "nome_completo": "Kassio Nunes Marques",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 1,
+    "em_analise": [
+     {
+      "numero": "Pet 14578",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7381278"
+     },
+     {
+      "numero": "Pet 16800",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7706315"
+     },
+     {
+      "numero": "Pet 16806",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7707499"
+     },
+     {
+      "numero": "Pet 16912",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7724058"
+     }
+    ],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=KASSIO%20NUNES%20MARQUES"
+   }
+  },
+  {
+   "id": "stf-andre-mendonca",
+   "nome": "André Mendonça",
+   "nome_completo": "André Luiz de Almeida Mendonça",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 4,
+    "em_analise": [
+     {
+      "numero": "Pet 16798",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7706313"
+     },
+     {
+      "numero": "Pet 16806",
+      "fonte": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7707499"
+     }
+    ],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=ANDRE%20LUIZ%20DE%20ALMEIDA%20MENDONCA"
+   }
+  },
+  {
+   "id": "stf-cristiano-zanin",
+   "nome": "Cristiano Zanin",
+   "nome_completo": "Cristiano Zanin Martins",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": []
+  },
+  {
+   "id": "stf-flavio-dino",
+   "nome": "Flávio Dino",
+   "nome_completo": "Flávio Dino de Castro e Costa",
+   "cargo": "Ministro do STF",
+   "casa": "STF",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-14T08:25",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 5,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=FLAVIO%20DINO%20DE%20CASTRO%20E%20COSTA"
+   }
+  }
+ ]
 }

@@ -112,6 +112,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
   <p>Cada processo recebe um único degrau. A ficha mostra o degrau mais grave entre os processos ativos da pessoa.</p>
   <ul class="deg">
    <li><span class="selo">Nada encontrado</span><span>Nenhum processo criminal, de improbidade ou eleitoral localizado nas fontes oficiais.</span></li>
+   <li><span class="selo">Pedido de terceiro</span><span>Petição em que outra pessoa pede investigação não é degrau: aparece em linha separada, com a contagem e o link do tribunal, e não muda a situação. Processo em que a pessoa é vítima ou autora fica de fora.</span></li>
    <li><span class="selo g1">Investigado</span><span>Inquérito ou procedimento aberto e público, sem acusação formal.</span></li>
    <li><span class="selo g2">Denunciado</span><span>A PGR ou o Ministério Público apresentou a acusação, e o tribunal ainda não decidiu se aceita.</span></li>
    <li><span class="selo g3">Réu</span><span>O tribunal aceitou a denúncia e abriu a ação.</span></li>
@@ -144,6 +145,9 @@ var qs=new URLSearchParams(location.search);
 try{if(qs.get("previa")==="1")localStorage.setItem("fichas-previa","1");if(qs.get("previa")==="0")localStorage.removeItem("fichas-previa")}catch(e){}
 var previa=false;try{previa=localStorage.getItem("fichas-previa")==="1"}catch(e){}
 function aberto(){return previa||Date.now()>=ABRE}
+function pedidosHTML(q){var n=(q.em_analise||[]).length,t="Petições criminais ou eleitorais de terceiros em que consta como requerido(a) no STF: "+q.arquivados+" encerrada"+(q.arquivados===1?"":"s")+" e "+n+" em análise.";
+  var l=(q.em_analise||[]).map(function(x){return '<a href="'+esc(x.fonte)+'" target="_blank" rel="noopener">'+esc(x.numero)+"</a>"}).join(", ");
+  return '<p class="mute">'+t+(l?" Em análise: "+l+".":"")+' Pedido de terceiro não é investigação e não muda a situação. <a href="'+esc(q.fonte)+'" target="_blank" rel="noopener">Consulta no STF</a></p>'}
 var GRAUS=["Nada encontrado","Investigado","Denunciado","Réu","Condenado, cabe recurso","Condenado definitivo","Encerrado"];
 var CASAS=["STF","Ministros","Senado","Câmara"],ROTCASA={"STF":"STF","Ministros":"Ministros","Senado":"Senado","Câmara":"Câmara"};
 function g(s){var i=GRAUS.indexOf(s);return i<0?0:i}
@@ -185,7 +189,7 @@ function ficha(id){var p=DADOS.pessoas.filter(function(x){return x.id===id})[0],
  if(!p){v.innerHTML='<div class="card"><h2>Ficha não encontrada</h2><p><a href="#/">Voltar para a lista</a></p></div>';return}
  var procs=(p.processos||[]).slice().sort(function(a,b){return peso(b.degrau)-peso(a.degrau)});
  v.innerHTML='<p><a href="#/">← Voltar para a lista</a></p><p class="mute" style="margin:0">'+esc([p.cargo,p.casa,p.uf,p.partido].filter(Boolean).join(" · "))+"</p><h2>"+esc(p.nome)+"</h2>"+(p.nome_completo&&p.nome_completo!==p.nome?'<p class="mute" style="margin:0">'+esc(p.nome_completo)+"</p>":"")+selo(p.situacao)+
-  '<p class="mute">Conferido em '+dt(p.conferido||DADOS.conferido)+"."+(p.situacao==="Condenado definitivo"?"":" Todos são inocentes até o fim do processo.")+"</p>"+(p.aviso?'<p class="mute">'+esc(p.aviso)+"</p>":"")+
+  '<p class="mute">Conferido em '+dt(p.conferido||DADOS.conferido)+"."+(p.situacao==="Condenado definitivo"?"":" Todos são inocentes até o fim do processo.")+"</p>"+(p.aviso?'<p class="mute">'+esc(p.aviso)+"</p>":"")+(p.pedidos?pedidosHTML(p.pedidos):"")+
   (procs.length?procs.map(function(x){var h=(x.historico||[]).map(function(e){return "<li><time>"+dt(e.data)+"</time>"+esc(e.de?e.de+" → "+e.para:e.para)+"</li>"}).join("");
    return '<div class="proc"><h3>'+esc([x.tribunal,x.classe,x.numero].filter(Boolean).join(" "))+"</h3>"+selo(x.degrau).replace('class="selo','style="grid-row:auto;display:inline-block;margin-top:8px" class="selo')+"<dl>"+
    (x.area?"<dt>Área</dt><dd>"+esc(x.area)+"</dd>":"")+(x.assunto?"<dt>Assunto</dt><dd>"+esc(x.assunto)+"</dd>":"")+(x.inicio?"<dt>Início</dt><dd>"+dt(x.inicio)+"</dd>":"")+(x.andamento?"<dt>Último andamento</dt><dd>"+esc(x.andamento)+(x.data_andamento?" ("+dt(x.data_andamento)+")":"")+"</dd>":"")+

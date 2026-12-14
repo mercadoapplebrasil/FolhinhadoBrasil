@@ -19,6 +19,8 @@ Projeto do Lucas de 12/12/2026 (PDF "Projeto Ficha dos Eleitos", no Drive em Cla
 - Degraus fixos: Nada encontrado, Investigado, Denunciado, Réu, Condenado, cabe recurso, Condenado definitivo, Encerrado. Investigado nunca aparece como réu; réu nunca aparece como culpado.
 - Só criminal, improbidade e eleitoral. Nada de família, vida pessoal ou processo em segredo de justiça além do que o tribunal tornou público.
 - Só entra com número de processo ou documento oficial. Imprensa é pista, não fonte.
+- Pedido de terceiro (regra aprovada pelo Lucas em 14/12/2026): só vira processo na ficha o que tem investigação formal (inquérito, denúncia ou ação penal com a pessoa como investigada ou ré). Petição de terceiro (Pet no STF) não vira degrau: entra no campo `pedidos` (`arquivados`, `em_analise` com número e fonte, `fonte` da consulta) e a página mostra em linha neutra. Processo em que a pessoa é vítima, autora ou autoridade impetrada (HC, MS, Rcl, AS, AImp, AO, EI) fica de fora.
+- Consulta do STF: da rede da tarefa agendada está bloqueada; funciona pelo navegador do computador do Lucas (API pública digital.stf.jus.br/integracoes-processos/api/public/partes/processos e abas de portal.stf.jus.br/processos).
 - Homônimo: nome completo, cargo e o próprio processo têm de bater. Na dúvida, não publica.
 - "Nada encontrado" também é afirmação: só vale depois de consultar as fontes (certidões do TSE para eleitos, consulta do STF pelo nome).
 - Toda mudança em `dados.json` passa pelo `fichas_valida.py` e vira um commit com o que mudou e a fonte.

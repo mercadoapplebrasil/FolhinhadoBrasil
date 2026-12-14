@@ -62,6 +62,13 @@ def valida(d):
             continue
         if p.get("conferido") and not DATA.match(p["conferido"]):
             erros.append(f"{quem}: data de conferência inválida")
+        pd = p.get("pedidos")
+        if pd:
+            if not isinstance(pd.get("arquivados"), int) or not oficial(pd.get("fonte", "")):
+                erros.append(f"{quem}: pedidos sem número de arquivados ou sem fonte oficial")
+            for x in pd.get("em_analise", []):
+                if not x.get("numero") or not oficial(x.get("fonte", "")):
+                    erros.append(f"{quem}: pedido em análise sem número ou sem fonte oficial")
         maior = 0
         for x in p.get("processos", []):
             proc = f"{quem} / {x.get('tribunal', '?')} {x.get('numero', '?')}"
