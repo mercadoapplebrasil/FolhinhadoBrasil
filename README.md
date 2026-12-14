@@ -93,3 +93,7 @@ A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 ar
 ### Ficha dos Eleitos (12/12/2026)
 - Página nova em `/fichas/` (ver `FICHAS.md`): fechada até 02/01/2027 0h de Brasília, abre sozinha na virada. Prévia em `/fichas/?previa=1`. Dados em `fichas/dados.json`, sempre conferidos com `python3 tools/fichas_valida.py` antes de publicar.
 - A rotina da Folhinha não mexe em `fichas/`.
+
+## Linha "Situação em ..." (14/12/2026)
+
+As duas linhas "Situação em ..." (Quem vai estar no governo e Números de agora) ficam dentro de `<span class="sit-em">`. O script `<!--sit-em-->` no fim do `index.html` troca o texto por "Conferido em <data>, às <hora>", lendo o rodapé ("Datas conferidas em ..."), que a rotina atualiza em toda conferência. Não precisa mexer nessa linha à mão.

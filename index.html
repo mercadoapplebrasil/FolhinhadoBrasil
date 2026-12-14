@@ -311,7 +311,7 @@ nav#gaveta>a:hover::before,nav#gaveta>a:focus-visible::before{width:12px}
 
 <section class="wrap" id="governo"><div class="prom">
 <h3 class="disp">Ministros e ministérios</h3>
-<p class="sub">Quem vai estar no governo a partir de 5 de janeiro de 2027. Situação em 12 de dezembro de 2026</p>
+<p class="sub">Quem vai estar no governo a partir de 5 de janeiro de 2027. <span class="sit-em">Situação em 14 de dezembro de 2026</span></p>
 <div class="gsum" id="gsum" aria-label="Resumo dos ministérios"></div>
 <p class="gnote">Na transmissão ao vivo de 12 de dezembro, Lula não anunciou ministros. Ele disse que divulga os nomes na semana que vem, depois de voltar do G20.</p>
 <h4 class="disp">Anunciados pelo Planalto</h4>
@@ -382,7 +382,7 @@ nav#gaveta>a:hover::before,nav#gaveta>a:focus-visible::before{width:12px}
 </div></section>
 <section class="wrap" id="numeros"><div class="prom">
 <h3 class="disp">Números de agora</h3>
-<p class="sub">Situação em 12 de dezembro de 2026</p>
+<p class="sub"><span class="sit-em">Situação em 14 de dezembro de 2026</span></p>
 <div id="dolarVivo" hidden><div class="dv-top"><div><span class="dv-nome">Dólar comercial <em class="dv-vivo"><i></i>ao vivo</em></span><b class="dv-v" aria-live="off">—</b><span class="dv-var">—</span></div><div class="dv-tabs" role="tablist" aria-label="Período do gráfico"><button role="tab" data-p="1D" aria-selected="true">1D</button><button role="tab" data-p="5D">5D</button><button role="tab" data-p="1M">1M</button><button role="tab" data-p="6M">6M</button><button role="tab" data-p="1A">1A</button></div></div><div class="dv-gw"><svg class="dv-g" role="img" aria-label="Gráfico do dólar"></svg><div class="dv-tip" hidden></div></div><div class="dv-pe"><span class="dv-mm">—</span><span class="dv-h">—</span></div></div>
 <div class="nums">
 <div><b>13,75%</b><span>Selic</span><small>Mantida em 9 de dezembro</small></div>
@@ -1455,5 +1455,11 @@ html[data-theme="dark"] #dolarVivo .up,html[data-theme="dark"] #dolarVivo .dv-v.
   document.addEventListener("visibilitychange",function(){ if(!document.hidden) busca(); });
 })();
 </script><!--/dolar-agora-->
+<!--sit-em--><script>
+/* 14/12/2026 (pedido do Lucas): a linha "Situação em ..." acompanha a última conferência do rodapé ("Datas conferidas em ..."),
+   que a rotina atualiza toda vez. Assim ela não fica parada numa data antiga quando os números não mudaram. */
+(function(){try{var p=document.querySelector("footer.foot p"),m=p&&p.textContent.match(/conferidas em (\d+ de [a-zç]+ de \d{4})(?:, às (\d+h(?:\d+)?))?/i);if(!m)return;
+[].forEach.call(document.querySelectorAll(".sit-em"),function(e){e.textContent="Conferido em "+m[1]+(m[2]?", às "+m[2]:"")});}catch(e){}})();
+</script><!--/sit-em-->
 </body>
 </html>
