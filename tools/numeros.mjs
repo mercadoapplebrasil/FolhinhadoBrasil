@@ -11,8 +11,10 @@ async function sgs(serie, dias) {
   const u = `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${serie}/dados?formato=json&dataInicial=${br(ini)}&dataFinal=${br(hoje)}`;
   for (let t = 0; t < 3; t++) {
     try {
-      const r = await fetch(u, { headers: { accept: "application/json" } });
-      if (r.ok) { const j = await r.json(); if (Array.isArray(j)) return j.map(x => [iso(x.data), Number(String(x.valor).replace(",", "."))]).filter(x => Number.isFinite(x[1])); }
+      const r = await fetch(u, t === 1 ? { headers: { accept: "application/json", "user-agent": "Mozilla/5.0 (robo-folhinha)" } } : undefined);
+      const tx = await r.text();
+      if (r.ok && tx.trim()[0] !== "[") console.log(`SGS ${serie}: resposta que não é lista: ${tx.slice(0, 300).replace(/\s+/g, " ")}`);
+      else if (r.ok) { const j = JSON.parse(tx); if (Array.isArray(j)) return j.map(x => [iso(x.data), Number(String(x.valor).replace(",", "."))]).filter(x => Number.isFinite(x[1])); }
       else console.log(`SGS ${serie}: HTTP ${r.status}`);
     } catch (e) { console.log(`SGS ${serie}: ${e.message}`); }
     await new Promise(r => setTimeout(r, 4000));
