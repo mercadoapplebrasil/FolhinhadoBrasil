@@ -1,0 +1,41 @@
+name: Números do Banco Central
+
+# Robô sem IA (15/12/2026): acrescenta ao index.html o dólar PTAX, a Selic, o IPCA em 12 meses e o Ibovespa
+# que faltam, direto da API oficial do Banco Central. Assim a tarefa do Claude não precisa rodar três vezes por dia.
+# Horários em UTC: 9h10, 13h40 e 18h40 de Brasília, de segunda a sexta (a PTAX do dia sai depois das 13h).
+on:
+  schedule:
+    - cron: '10 12 * * 1-5'
+    - cron: '40 16 * * 1-5'
+    - cron: '40 21 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: numeros
+  cancel-in-progress: false
+
+jobs:
+  numeros:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Buscar os números
+        id: n
+        run: node tools/numeros.mjs
+      - name: Conferir e publicar
+        if: steps.n.outputs.mudou != ''
+        run: |
+          python3 tools/aplicar-padrao.py
+          git config user.name "robo-folhinha"
+          git config user.email "robo-folhinha@users.noreply.github.com"
+          git add index.html
+          git commit -m "Números ${{ steps.n.outputs.mudou }}"
+          git pull --rebase -q
+          git push

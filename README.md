@@ -97,3 +97,7 @@ A paisagem do topo tem tudo em quatro, pelo quarto mandato: 4 raios de sol, 4 ar
 ## Linha "Situação em ..." (14/12/2026)
 
 As duas linhas "Situação em ..." (Quem vai estar no governo e Números de agora) ficam dentro de `<span class="sit-em">`. O script `<!--sit-em-->` no fim do `index.html` troca o texto por "Conferido em <data>, às <hora>", lendo o rodapé ("Datas conferidas em ..."), que a rotina atualiza em toda conferência. Não precisa mexer nessa linha à mão.
+
+## Robô dos números (15/12/2026)
+
+`tools/numeros.mjs`, rodado por `.github/workflows/numeros.yml` de segunda a sexta (9h10, 13h40 e 18h40 de Brasília), acrescenta às listas `USD`, `SELIC`, `IPCA12` e `IBOV` do `index.html` o que falta, direto da API do Banco Central (SGS 1, 432, 13522 e 7). Não usa IA, não abre conversa no Claude e nunca apaga nem reescreve valores. O Ibovespa só entra se a série 7 do BC bater com os dias que já estão no site; se não bater, fica para a tarefa "Atualizar Folhinha do Brasil", que desde essa data roda uma vez por dia.
