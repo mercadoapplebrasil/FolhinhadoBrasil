@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T03:35",
+ "atualizado": "2026-12-21T03:40",
  "fase": 1,
  "listas": {
   "STF": {
@@ -16,9 +16,11 @@
     "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-promete-divulgar-novos-ministros-nessa-semana-e-critica-mercosul",
     "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-promete-anunciar-ministros-do-novo-governo-quando-voltar-do-g20",
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa",
-    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude"
+    "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude",
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
    ],
-   "obs": "Só 2 anunciados oficialmente até 14/12/2026 (Fazenda em 26/11, Segurança Pública em 30/11). Reconferido em 14/12: a Radioagência Nacional (06/12) registra só esses dois como confirmados pelo Planalto e o anúncio dos demais ficou para depois da viagem ao G20 (14 e 15/12). As notas do Planalto em gov.br/planalto pedem captcha e não foram lidas. Lista fica aberta. Nomes só 'cotados' ou 'indicados' na imprensa não entram. Reconferido em 15/12: a Radioagência Nacional de 12/12/2026 (aberta) registra que os demais ministros serão anunciados depois da volta do G20; a Agência Brasil de 06/12/2026 (aberta) só trata como anunciados Trabuco (Fazenda) e Alckmin (Segurança Pública). Segue em 2 nomes; lista aberta. Reconferido em 16/12: a Agência Brasil (06/12, aberta) e a imprensa de 12 a 14/12 (pista) seguem registrando só Trabuco e Alckmin como anunciados; o anúncio dos demais foi adiado, sem data. As notas do Planalto continuam pedindo captcha. Segue em 2 nomes; lista aberta. Reconferido em 18/12: a Agência Brasil de 17/12/2026 (aberta) registra mais dois anunciados: Márcio Fernando Elias Rosa (Defesa, por nota do Planalto) e Alexandre Padilha (Saúde, anunciado por Lula em cerimônia). Lista passa a 4 nomes; segue aberta (Lula disse que os demais serão anunciados 'no tempo certo'). Nomes só cotados na imprensa (Casa Civil, Integração, Turismo, Minas e Energia, Cidades) não entram. Reconferido em 19/12: busca de hoje e a BBC Brasil/O Povo de 17/12/2026 (pista) seguem com só 4 anunciados (Trabuco, Alckmin, Elias Rosa e Padilha). Lista continua aberta."
+   "obs": "Só 2 anunciados oficialmente até 14/12/2026 (Fazenda em 26/11, Segurança Pública em 30/11). Reconferido em 14/12: a Radioagência Nacional (06/12) registra só esses dois como confirmados pelo Planalto e o anúncio dos demais ficou para depois da viagem ao G20 (14 e 15/12). As notas do Planalto em gov.br/planalto pedem captcha e não foram lidas. Lista fica aberta. Nomes só 'cotados' ou 'indicados' na imprensa não entram. Reconferido em 15/12: a Radioagência Nacional de 12/12/2026 (aberta) registra que os demais ministros serão anunciados depois da volta do G20; a Agência Brasil de 06/12/2026 (aberta) só trata como anunciados Trabuco (Fazenda) e Alckmin (Segurança Pública). Segue em 2 nomes; lista aberta. Reconferido em 16/12: a Agência Brasil (06/12, aberta) e a imprensa de 12 a 14/12 (pista) seguem registrando só Trabuco e Alckmin como anunciados; o anúncio dos demais foi adiado, sem data. As notas do Planalto continuam pedindo captcha. Segue em 2 nomes; lista aberta. Reconferido em 18/12: a Agência Brasil de 17/12/2026 (aberta) registra mais dois anunciados: Márcio Fernando Elias Rosa (Defesa, por nota do Planalto) e Alexandre Padilha (Saúde, anunciado por Lula em cerimônia). Lista passa a 4 nomes; segue aberta (Lula disse que os demais serão anunciados 'no tempo certo'). Nomes só cotados na imprensa (Casa Civil, Integração, Turismo, Minas e Energia, Cidades) não entram. Reconferido em 19/12: busca de hoje e a BBC Brasil/O Povo de 17/12/2026 (pista) seguem com só 4 anunciados (Trabuco, Alckmin, Elias Rosa e Padilha). Lista continua aberta. Reconferido em 21/12: a Agência Brasil e a Radioagência Nacional de 20/12/2026 (abertas) registram, na live de 20/12, o anúncio de Audo Araújo Faleiro (Relações Exteriores) e a confirmação da permanência de Esther Dweck (Gestão e Inovação em Serviços Públicos), Luiz Marinho (Trabalho e Emprego) e Margareth Menezes (Cultura), além de repetir Trabuco, Alckmin, Elias Rosa e Padilha. Lista passa a 8 nomes; segue aberta (Lula disse que divulga os demais a partir de 21/12)."
   },
   "Senado": {
    "fonte": "https://www12.senado.leg.br/noticias/materias/2026/10/04/conheca-os-54-senadores-eleitos-neste-domingo",
@@ -40,7 +42,8 @@
   "16/12/2026 03h17 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) stf.jus.br, stj.jus.br, mpf.mp.br, tse.jus.br, gov.br, trf1.jus.br, senado.leg.br (www25 e dados abertos), camara.leg.br, in.gov.br e ebc. Pelo leitor de páginas NÃO abriram: 3 notícias de noticias.stf.jus.br sobre o caso Master, as páginas das Pet 16662, 16704 e 16291 em portal.stf.jus.br, a pauta do STF de 15/12, a notícia do TRF1 sobre Trabuco (robots.txt sem resposta), as duas notícias do STF sobre Alckmin e o PDF da Rcl 43007; as notas do Planalto pedem captcha. Abriram: www12.senado.leg.br (lista dos senadores, ver listas.Senado), agenciabrasil.ebc.com.br e uma notícia do STF de 12/09/2026 (cópia guardada). RECONFERIR PELO NAVEGADOR DO LUCAS, com prioridade, as fichas já publicadas do STF: (1) Pet 16662 (incidente 7681133) e Pet 16704 (incidente 7687920), do caso Master. A notícia do STF de 12/09/2026 (https://noticias.stf.jus.br/postsnoticias/presidente-do-stf-assume-relatoria-de-peticao-e-determina-envio-de-casos-master-e-inss-a-presidencia/) registra que a Presidência assumiu a relatoria da Pet 16662 e a levou ao Plenário; ela não diz quem são as partes. Pela imprensa (só pista): o julgamento da questão de ordem foi suspenso em 15/09/2026 por pedido de vista, o prazo da vista terminaria em 16/12/2026 e a última sessão presencial do ano seria em 18/12/2026; não há notícia de inquérito aberto contra ministro, e a manifestação da PGR ficaria para 2027. Essas duas petições não estão na linha de 'pedidos' das fichas de Alexandre de Moraes e André Mendonça (a consulta por parte de 14/12 não as trouxe): conferir na aba Partes o papel de cada um e, se constarem como requeridos, incluir em 'em_analise'. Enquanto não houver inquérito formal aberto, a regra de 14/12 mantém a situação 'Nada encontrado'; se o Plenário ou a PGR abrir inquérito, o degrau passa a 'Investigado' com o número do Inq. (2) Pet 16291 (Moraes): resultado do julgamento que estava pautado para 15/12/2026. (3) Uma legenda de foto na imprensa fala em 'inquérito da PF' sobre outros dois ministros do STF, sem número e sem confirmação no texto: não usar; conferir na consulta por parte se surgiu Inq novo para algum dos 10. Fase 1 continua aberta (2 ministros sem ficha e lista do governo incompleta); para não perder o calendário, a lista do Senado foi adiantada em rascunho, mas nenhum senador pode ser conferido daqui sem TSE e STF.",
   "18/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, mpf.mp.br, stj.jus.br, gov.br, www25.senado.leg.br e camara.leg.br. Lista de ministros passou de 2 para 4 anunciados (Agência Brasil, 17/12): Márcio Fernando Elias Rosa (Defesa) e Alexandre Padilha (Saúde) entraram como 'falta conferir'. Trabuco e Alckmin não foram retentados (última tentativa em 16/12, menos de 3 dias). Os 81 senadores seguem 'na fila': sem TSE e sem STF não dá para conferir nenhum daqui. Pet 16291 (Moraes): a busca de hoje não trouxe o resultado do julgamento pautado para 15/12 em fonte oficial; segue para reconferir pelo navegador do Lucas, junto com as Pet 16662 e 16704. Com o calendário: fase 1 (até 15/12) e fase 2 (16 a 20/12) atrasadas; sem a consulta do STF e do TSE pelo navegador do Lucas (ou liberação desses domínios na rede), as fases 2 e 3 não andam pela tarefa agendada.",
   "19/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, www.mpf.mp.br, processo.stj.jus.br, www.gov.br e www12.senado.leg.br. O leitor de páginas não abriu a notícia oficial do STF sobre o pedido de vista nas petições do caso Master (noticias.stf.jus.br, erro permanente). Retentados Trabuco e Alckmin (3 dias desde 16/12): a notícia do TRF1 sobre o trancamento da ação de Trabuco não apareceu em fonte oficial aberta (só PDF do Conjur, que é imprensa); nada novo para Alckmin. Pet 16291 (Moraes): a busca não trouxe resultado oficial do julgamento pautado para 15/12. Lista de ministros segue em 4. Fase 1 continua aberta; fase 2 (16 a 20/12) não começou: os 81 senadores dependem de TSE e STF, que só abrem pelo navegador do Lucas ou com liberação desses domínios na rede.",
-  "20/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, resultados.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br, legis.senado.leg.br, www.camara.leg.br e dadosabertos.camara.leg.br. Lista de ministros segue em 4: busca de hoje não trouxe anúncio oficial novo; imprensa (pista, URB News 19/12) diz que a live de anúncio de ministros foi remarcada para domingo 20/12 — reconferir na próxima execução em fonte oficial (Agência Brasil/Agência Gov/Planalto). Ninguém retentado: Trabuco e Alckmin foram retentados em 19/12 e Elias Rosa e Padilha entraram em 18/12 (menos de 3 dias). Pet 16291 (Moraes): busca não trouxe resultado oficial. Calendário: fase 2 (16 a 20/12) termina hoje sem nenhum senador conferido e fase 3 (deputados) começaria em 21/12; nenhuma das duas anda pela tarefa agendada sem TSE e STF (navegador do Lucas ou liberação desses domínios na rede)."
+  "20/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, resultados.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br, legis.senado.leg.br, www.camara.leg.br e dadosabertos.camara.leg.br. Lista de ministros segue em 4: busca de hoje não trouxe anúncio oficial novo; imprensa (pista, URB News 19/12) diz que a live de anúncio de ministros foi remarcada para domingo 20/12 — reconferir na próxima execução em fonte oficial (Agência Brasil/Agência Gov/Planalto). Ninguém retentado: Trabuco e Alckmin foram retentados em 19/12 e Elias Rosa e Padilha entraram em 18/12 (menos de 3 dias). Pet 16291 (Moraes): busca não trouxe resultado oficial. Calendário: fase 2 (16 a 20/12) termina hoje sem nenhum senador conferido e fase 3 (deputados) começaria em 21/12; nenhuma das duas anda pela tarefa agendada sem TSE e STF (navegador do Lucas ou liberação desses domínios na rede).",
+  "21/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, resultados.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br. Lista de ministros passou de 4 para 8 (Agência Brasil, 20/12): Audo Araújo Faleiro, Esther Dweck, Luiz Marinho e Margareth Menezes entraram como 'falta conferir'. Retentados Elias Rosa e Padilha (3 dias): sem acesso ao STF, seguem 'falta conferir'. Pet 16662, Pet 16704 e Pet 16291: a busca de hoje só trouxe imprensa (pista) dizendo que as decisões ficaram para 2027; nada oficial sobre inquérito aberto contra ministro do STF. Calendário: fase 3 (deputados) começaria hoje; fases 1 e 2 seguem abertas e nenhuma anda pela tarefa agendada sem STF e TSE (navegador do Lucas ou liberação desses domínios na rede)."
  ],
  "pessoas": [
   {
@@ -314,7 +317,7 @@
     "STF por parte: não abriu (rede da tarefa bloqueada)",
     "MPF e STJ: não abriram"
    ],
-   "obs": "Anunciado em 17/12/2026. Hoje ministro do MDIC (desde 04/2026); antes secretário-executivo do MDIC; procurador de carreira do MP-SP. Falta: consulta por parte no STF, STJ e MPF; como não tinha foro antes de 2023, também TJSP e TRF3. Sem partido na fonte."
+   "obs": "Anunciado em 17/12/2026. Hoje ministro do MDIC (desde 04/2026); antes secretário-executivo do MDIC; procurador de carreira do MP-SP. Falta: consulta por parte no STF, STJ e MPF; como não tinha foro antes de 2023, também TJSP e TRF3. Sem partido na fonte. Retentado em 21/12: consulta do STF, MPF e STJ segue bloqueada; busca de pista não trouxe processo com a pessoa como investigada ou ré. Segue 'falta conferir'."
   },
   {
    "casa": "Ministros",
@@ -332,7 +335,67 @@
     "STF por parte: não abriu (rede da tarefa bloqueada)",
     "MPF e STJ: não abriram"
    ],
-   "obs": "Anunciado em 17/12/2026. Já é ministro da Saúde desde 03/2025. Falta: consulta por parte no STF, STJ e MPF; conferir também TRF3 e TJSP (foi secretário municipal em São Paulo)."
+   "obs": "Anunciado em 17/12/2026. Já é ministro da Saúde desde 03/2025. Falta: consulta por parte no STF, STJ e MPF; conferir também TRF3 e TJSP (foi secretário municipal em São Paulo). Retentado em 21/12: consulta do STF, MPF e STJ segue bloqueada. Pista de imprensa (Folha Vitória): inquérito no STF sobre suposta intervenção no Incra arquivado pelo ministro Fux; achar número e decisão em fonte oficial antes de incluir como Encerrado. Segue 'falta conferir'."
+  },
+  {
+   "id": "ministros-audo-araujo-faleiro",
+   "nome": "Audo Faleiro",
+   "nome_completo": "Audo Araújo Faleiro",
+   "casa": "Ministros",
+   "cargo": "Ministro das Relações Exteriores (anunciado para 2027)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "fontes_consultadas": [
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+   ],
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; partido a confirmar em fonte oficial. Sem isso, não publica."
+  },
+  {
+   "id": "ministros-esther-dweck",
+   "nome": "Esther Dweck",
+   "nome_completo": "",
+   "casa": "Ministros",
+   "cargo": "Ministra da Gestão e da Inovação em Serviços Públicos (permanece em 2027)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "fontes_consultadas": [
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+   ],
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica."
+  },
+  {
+   "id": "ministros-luiz-marinho",
+   "nome": "Luiz Marinho",
+   "nome_completo": "",
+   "casa": "Ministros",
+   "cargo": "Ministro do Trabalho e Emprego (permanece em 2027)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "fontes_consultadas": [
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+   ],
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica."
+  },
+  {
+   "id": "ministros-margareth-menezes",
+   "nome": "Margareth Menezes",
+   "nome_completo": "",
+   "casa": "Ministros",
+   "cargo": "Ministra da Cultura (permanece em 2027)",
+   "uf": "",
+   "partido": "",
+   "estado": "falta conferir",
+   "fontes_consultadas": [
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+   ],
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica."
   },
   {
    "id": "senado-ac-marcio-bittar",
