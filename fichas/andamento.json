@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T03:30",
+ "atualizado": "2026-12-27T13:20",
  "fase": 1,
  "listas": {
   "STF": {
@@ -51,7 +51,8 @@
   "24/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json só teve a cobertura de Ministros atualizada (0 de 18). A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br. Lista de ministros passou de 8 para 18 (Agência Brasil, 23/12). Retentados Elias Rosa, Padilha, Faleiro, Dweck, Marinho e Menezes: seguem 'falta conferir'. Camilo Santana e Rui Costa, da lista do Senado, foram anunciados ministros: rever as cadeiras de CE e BA. Faltam 8 dias para a abertura; só as 10 fichas do STF estão publicadas.",
   "25/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br. Retentados Trabuco e Alckmin (3 dias desde 22/12): a notícia do TRF1 e a do STF não abriram; seguem 'falta conferir'. Os outros 16 ministros foram tentados ou entraram em 24/12 (menos de 3 dias). Lista de ministros segue em 18: a busca de hoje não trouxe anúncio oficial novo depois de 23/12. Faltam 7 dias para a abertura; só as 10 fichas do STF estão publicadas.",
   "26/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, resultados.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br. Ninguém retentado: Trabuco e Alckmin em 25/12, os outros 16 ministros em 24/12 (menos de 3 dias). Lista de ministros segue em 18. Faltam 6 dias para a abertura; só as 10 fichas do STF estão publicadas. Fases 1, 2 e 3 não andam pela tarefa agendada sem STF e TSE (navegador do Lucas ou liberação desses domínios na rede).",
-  "27/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br; a busca não devolve link de consulta por parte do STF. Retentados os 16 ministros anunciados entre 17 e 23/12 (3 dias desde 24/12): seguem 'falta conferir'. Trabuco e Alckmin foram tentados em 25/12 (menos de 3 dias). Lista de ministros segue em 18. Faltam 5 dias para a abertura; só as 10 fichas do STF estão publicadas."
+  "27/12/2026 03h21 (tarefa agendada): nenhuma ficha nova; dados.json não foi alterado. A rede da sessão continua recusando (HTTP 403, domínio fora da lista permitida) portal.stf.jus.br, digital.stf.jus.br, divulgacandcontas.tse.jus.br, www.mpf.mp.br, www.stj.jus.br, www.gov.br, www25.senado.leg.br e www.camara.leg.br; a busca não devolve link de consulta por parte do STF. Retentados os 16 ministros anunciados entre 17 e 23/12 (3 dias desde 24/12): seguem 'falta conferir'. Trabuco e Alckmin foram tentados em 25/12 (menos de 3 dias). Lista de ministros segue em 18. Faltam 5 dias para a abertura; só as 10 fichas do STF estão publicadas.",
+  "27/12/2026 13h20 (conversa com o Lucas, pelo navegador do computador dele): consulta por nome no STF feita para os 18 ministros, nas duas listas (processosEmTramitacao=sim e =nao; 'nao' traz só os que NÃO estão em trâmite, é preciso consultar as duas). Publicadas 7 fichas de ministros, todas 'Nada encontrado' com aviso de que a primeira instância não foi consultada: Faleiro, Dweck, Menezes, Reginaldo Lopes, Jack Rocha, Messias e Vinicius Carvalho. As outras 11 seguem 'falta conferir', cada uma com a pendência exata no campo obs. COMO CONSULTAR: a lista por parte só responde por navegação de página (chamada por script devolve zero); as abas abaPartes, abaInformacoes e abaAndamentos aceitam leitura direta. O site passou a recusar pedidos ('The requested URL was rejected') depois de umas 400 leituras em poucos minutos: ir devagar, poucas dezenas por vez. Nos dados abertos da Câmara (dadosabertos.camara.leg.br/api/v2/deputados?nome=...) saem nome civil, partido e UF dos deputados."
  ],
  "pessoas": [
   {
@@ -278,10 +279,11 @@
     "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201903860426&dt_publicacao=08%2F05%2F2026 (STJ Inq 1298/DF, aberto em parte em 15/12: trata do TCE-TO; o nome não está entre os requeridos nem no trecho lido; veio na busca por coincidência, não usar)",
     "16/12: tentativa de abrir as fontes oficiais anotadas (não abriram) e busca por nome nos sites oficiais (só lista de resultados)",
     "19/12: nova busca com o nome; fontes oficiais anotadas seguem sem abrir (rede da tarefa bloqueada)",
-    "25/12: notícia do TRF1 (Trabuco) e notícia do STF sobre a improbidade (Alckmin) não abriram pelo leitor de páginas (TRF1: robots.txt sem resposta; STF: erro do site); consulta por parte do STF, STJ e MPF segue bloqueada (HTTP 403)"
+    "25/12: notícia do TRF1 (Trabuco) e notícia do STF sobre a improbidade (Alckmin) não abriram pelo leitor de páginas (TRF1: robots.txt sem resposta; STF: erro do site); consulta por parte do STF, STJ e MPF segue bloqueada (HTTP 403)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nenhum processo em 'LUIZ CARLOS TRABUCO' (em trâmite e fora). Segue faltando a ação penal do TRF1 (pista já anotada)."
    ],
-   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Abrir em fonte oficial: https://portal.trf1.jus.br/portaltrf1/comunicacao-social/imprensa/noticias/decisao-trf1-determina-trancamento-da-acao-penal-em-relacao-a-luiz-carlos-trabuco-cappi.htm (não abriu em 3 tentativas), para confirmar número da ação penal, datas e se houve recurso ao STJ; se confirmado, entra como Encerrado. Sem partido nas fontes. 15/12/2026: segue sem ficha. Falta abrir a notícia do TRF1 (número do habeas corpus e da ação penal, data e decisão) e consultar TRF1/JFDF e STJ. 16/12/2026: notícia do TRF1 sobre o trancamento não abriu de novo (robots.txt sem resposta); busca com o nome em trf1.jus.br, stj.jus.br, mpf.mp.br, stf.jus.br, trf3.jus.br e tjsp.jus.br (só lista de resultados, nenhum processo novo). Segue sem ficha. 19/12/2026: retentado, sem fonte oficial nova aberta. Segue sem ficha. Retentado em 22/12/2026: consulta por parte do STF, MPF e STJ segue bloqueada na rede da tarefa (HTTP 403); a decisão do TRF1 só apareceu em imprensa (pista). Segue 'falta conferir'. Retentado em 25/12/2026: sem fonte oficial nova aberta. Segue 'falta conferir'.",
-   "tentativa": "2026-12-25"
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Segue faltando a ação penal do TRF1 (pista já anotada).",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-geraldo-alckmin",
@@ -306,17 +308,18 @@
     "15/12: busca em stf.jus.br, stj.jus.br, mpf.mp.br, tre-sp.jus.br, mpsp.mp.br e tse.jus.br com o nome (só lista de resultados). Não abriram: notícia do STF sobre a ação de improbidade (Rcl 71505), PDFs da Rcl 43007 em www.stf.jus.br/arquivo, STJ Inq 1721/DF (veio na busca; conferir se tem relação, não usar sem abrir). Notícia do TRE-SP de 11/2016 (AIJE de abuso de poder político julgada improcedente, com João Doria e Bruno Covas) veio vazia: conferir número e desfecho antes de usar.",
     "16/12: tentativa de abrir as fontes oficiais anotadas (não abriram) e busca por nome nos sites oficiais (só lista de resultados)",
     "19/12: nova busca com o nome; fontes oficiais anotadas seguem sem abrir (rede da tarefa bloqueada)",
-    "25/12: notícia do TRF1 (Trabuco) e notícia do STF sobre a improbidade (Alckmin) não abriram pelo leitor de páginas (TRF1: robots.txt sem resposta; STF: erro do site); consulta por parte do STF, STJ e MPF segue bloqueada (HTTP 403)"
+    "25/12: notícia do TRF1 (Trabuco) e notícia do STF sobre a improbidade (Alckmin) não abriram pelo leitor de páginas (TRF1: robots.txt sem resposta; STF: erro do site); consulta por parte do STF, STJ e MPF segue bloqueada (HTTP 403)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): Inq 2518 (investigado; crimes eleitorais contra a honra; arquivamento em 28/04/2010, trânsito em 11/05/2010; https://portal.stf.jus.br/processos/detalhe.asp?incidente=2507567); RE 551354 (recorrido, MP Eleitoral recorrente; crime eleitoral/propaganda; negado seguimento em 07/04/2010, trânsito; https://portal.stf.jus.br/processos/detalhe.asp?incidente=2526960); ARE 1478954 (só interessado; contas do PSDB; não é processo contra ele); ARE 1407163 (recorrido junto com o Estado de SP; TJSP 1036939-07.2017.8.26.0053; não provido, trânsito em 22/05/2024; natureza a conferir no TJSP; https://portal.stf.jus.br/processos/detalhe.asp?incidente=6500700); Pet 3794 de 2006 (papel não lido). Nenhum em trâmite. Falta o número da ação da Justiça Eleitoral de SP (Rcl 43007)."
    ],
-   "obs": "Consulta por parte do STF (item b) não abriu em 13/12/2026; MPF e STJ só por buscador. Sem isso, não publica. Nome civil completo não confirmado em página aberta (gov.br/planalto pede captcha). Dois processos com notícia oficial do STF aberta, ambos encerrados, mas sem o número da ação de origem: (1) ação penal na Justiça Eleitoral de São Paulo, trancada por decisão na Rcl 43007 (notícia do STF de 19/12/2022); (2) ação de improbidade do MP-SP, trancada por decisão na Rcl 71505 (notícia do STF de 21/10/2024). Falta: número das ações de origem, andamento das duas reclamações no STF (se houve recurso e resultado) e a notícia do TRE-SP de 07/2020 (veio vazia). 15/12/2026: nome civil confirmado na Rádio Senado (10/12/2026). Segue sem ficha: faltam o número das ações de origem (penal eleitoral e improbidade), STJ e Justiça Eleitoral de SP. 16/12/2026: as duas notícias do STF (improbidade e ação penal eleitoral) e o PDF da Rcl 43007 não abriram; busca em stf.jus.br, stj.jus.br, mpf.mp.br, tre-sp.jus.br, tse.jus.br, mpsp.mp.br e tjsp.jus.br (só lista de resultados). Vieram na busca, sem abrir: STF Pet 11403 e Rcl 61387 e Rcl 24506 (PDFs em www.stf.jus.br/arquivo): conferir se têm relação antes de usar. Imprensa (pista) cita recurso da PGR contra o arquivamento da ação de caixa dois de 2014 e julgamento no STF em 2025 e 2026: conferir o andamento da Rcl 43007 e da Rcl 71505 antes de gravar 'Encerrado'. Segue sem ficha. 19/12/2026: retentado, sem fonte oficial nova aberta. Segue sem ficha. Retentado em 22/12/2026: consulta por parte do STF, MPF e STJ segue bloqueada na rede da tarefa (HTTP 403); a decisão do TRF1 só apareceu em imprensa (pista). Segue 'falta conferir'. Retentado em 25/12/2026: sem fonte oficial nova aberta. Segue 'falta conferir'.",
-   "tentativa": "2026-12-25"
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Falta o número da ação da Justiça Eleitoral de SP (Rcl 43007).",
+   "tentativa": "2026-12-27"
   },
   {
    "casa": "Ministros",
    "uf": "",
    "estado": "falta conferir",
    "desde": "2026-12-18",
-   "tentativa": "2026-12-18",
+   "tentativa": "2026-12-27",
    "id": "ministros-marcio-fernando-elias-rosa",
    "nome": "Márcio Elias Rosa",
    "nome_completo": "Márcio Fernando Elias Rosa",
@@ -325,16 +328,17 @@
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-anuncia-marcio-fernando-elias-rosa-para-ministro-da-defesa (aberta em 18/12: anúncio por nota do Planalto em 17/12/2026; nome completo; partido não citado)",
     "STF por parte: não abriu (rede da tarefa bloqueada)",
-    "MPF e STJ: não abriram"
+    "MPF e STJ: não abriram",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): só o AI 326731 (agravado; ITBI, tributário, fora do escopo). Nada criminal, eleitoral ou de improbidade. Falta TJSP e TRF3 (sem foro antes de 2023)."
    ],
-   "obs": "Anunciado em 17/12/2026. Hoje ministro do MDIC (desde 04/2026); antes secretário-executivo do MDIC; procurador de carreira do MP-SP. Falta: consulta por parte no STF, STJ e MPF; como não tinha foro antes de 2023, também TJSP e TRF3. Sem partido na fonte. Retentado em 21/12: consulta do STF, MPF e STJ segue bloqueada; busca de pista não trouxe processo com a pessoa como investigada ou ré. Segue 'falta conferir'. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Falta TJSP e TRF3 (sem foro antes de 2023)."
   },
   {
    "casa": "Ministros",
    "uf": "",
    "estado": "falta conferir",
    "desde": "2026-12-18",
-   "tentativa": "2026-12-18",
+   "tentativa": "2026-12-27",
    "id": "ministros-alexandre-padilha",
    "nome": "Alexandre Padilha",
    "nome_completo": "Alexandre Rocha Santos Padilha",
@@ -343,9 +347,10 @@
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude (aberta em 18/12: Lula anunciou em 17/12/2026 que ele segue na Saúde; nome completo; PT)",
     "STF por parte: não abriu (rede da tarefa bloqueada)",
-    "MPF e STJ: não abriram"
+    "MPF e STJ: não abriram",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nenhum Inq ou AP no nome. Requerido em 2 Pet de terceiros, ambas arquivadas: Pet 5080 (2013, improbidade, não conhecida; https://portal.stf.jus.br/processos/detalhe.asp?incidente=4425169) e Pet 15541 (2026, negado seguimento em 04/03/2026; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7512062). Nas outras 9 Pet ele é requerente. A pista do inquérito do Incra arquivado pelo ministro Fux NÃO apareceu na consulta por nome: resolver antes de publicar."
    ],
-   "obs": "Anunciado em 17/12/2026. Já é ministro da Saúde desde 03/2025. Falta: consulta por parte no STF, STJ e MPF; conferir também TRF3 e TJSP (foi secretário municipal em São Paulo). Retentado em 21/12: consulta do STF, MPF e STJ segue bloqueada. Pista de imprensa (Folha Vitória): inquérito no STF sobre suposta intervenção no Incra arquivado pelo ministro Fux; achar número e decisão em fonte oficial antes de incluir como Encerrado. Segue 'falta conferir'. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: A pista do inquérito do Incra arquivado pelo ministro Fux NÃO apareceu na consulta por nome: resolver antes de publicar."
   },
   {
    "id": "ministros-audo-araujo-faleiro",
@@ -355,27 +360,31 @@
    "cargo": "Ministro das Relações Exteriores (anunciado para 2027)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nenhum processo em 'AUDO ARAUJO FALEIRO' nem 'AUDO FALEIRO'. PUBLICADA como Nada encontrado, com aviso."
    ],
-   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-esther-dweck",
    "nome": "Esther Dweck",
-   "nome_completo": "",
+   "nome_completo": "Esther Dweck",
    "casa": "Ministros",
    "cargo": "Ministra da Gestão e da Inovação em Serviços Públicos (permanece em 2027)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): só a Pet 15539 (requerida; 2026; negado seguimento em 23/09/2026, arquivada; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7512055). PUBLICADA como Nada encontrado, 1 pedido arquivado."
    ],
-   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-luiz-marinho",
@@ -388,9 +397,11 @@
    "estado": "falta conferir",
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): 73 resultados em 'LUIZ MARINHO', 27 com o nome exato, vários de homônimos. Papéis NÃO lidos (o site passou a recusar). A conferir um a um: ARE 1571331 (2025, TJSP, processual penal; inc. 7382102), ARE 1117242 (2018, TJSP, penal; 5378840), ARE 1452134 (2023, TSE/SP, abuso de poder econômico; 6714679), Pet 4314 (2008, improbidade; 2617474), Pet 7702 (2018; 5493521), Pet 3641 (2006; 2377729), Pet 3568 (2005; 2334092) e os recursos eleitorais de 2010 a 2013 (TSE/SP, propaganda). Nenhum em trâmite."
    ],
-   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: ler o papel dele (parte, e se é o ministro ou um homônimo) em cada processo listado, a começar pelos de matéria penal, de improbidade e de abuso de poder econômico.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-margareth-menezes",
@@ -400,12 +411,14 @@
    "cargo": "Ministra da Cultura (permanece em 2027)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
-    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones"
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nenhum processo dela em 'MARGARETH MENEZES' (6 resultados, todos de homônimos com outros sobrenomes). PUBLICADA como Nada encontrado, com aviso. Nome civil segue sem fonte oficial."
    ],
-   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado ou confirmado em 20/12/2026 (Agência Brasil). Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial; partido a confirmar em fonte oficial. Sem isso, não publica. Retentado em 24/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); a busca não trouxe documento oficial com número. Confirmado de novo na lista da Agência Brasil de 23/12/2026. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "senado-ac-marcio-bittar",
@@ -1551,9 +1564,11 @@
    "partido": "PT",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Camilo Sobreira de Santana. Requerido em 2 Pet de 2026, arquivadas: Pet 16353 (queixa rejeitada em 08/10/2026; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7640909) e Pet 15542 (negado seguimento em 25/05/2026; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7512064). Nenhum Inq ou AP. Falta o STJ (foi governador de 2015 a 2022)."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Também está na lista do Senado (ver id senado-*); se tomar posse como ministro, o suplente assume a cadeira: rever a lista do Senado. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Falta o STJ (foi governador de 2015 a 2022).",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-gleisi-hoffmann",
@@ -1565,23 +1580,27 @@
    "partido": "PT",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Gleisi Helena Hoffmann. AP 1003 (ré; julgada improcedente em 19/06/2018, trânsito em 12/12/2018; https://portal.stf.jus.br/processos/detalhe.asp?incidente=5139625), vinda do Inq 3979 (https://portal.stf.jus.br/processos/detalhe.asp?incidente=4727405); Inq 4325 (denúncia rejeitada em 26/06/2023, trânsito em 08/08/2023; https://portal.stf.jus.br/processos/detalhe.asp?incidente=5067185); Inq 4911 (arquivamento quanto a ela em 08/11/2022; https://portal.stf.jus.br/processos/detalhe.asp?incidente=6473309); Inq 4355 (crimes eleitorais; baixado à 150ª Zona Eleitoral de Santa Fé/PR em 02/10/2017: desfecho a conferir no TRE-PR; https://portal.stf.jus.br/processos/detalhe.asp?incidente=5113790). Em trâmite: Pet 13767 e Pet 13619 (ela é requerente), ARE 1636371 (recorrida, dano moral, cível), ARE 1626971 (recorrente, contas do PT). 17 Pet antigas com papel não lido (o site passou a recusar)."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: conferir no TRE-PR o desfecho do Inq 4355 (baixado à 150ª Zona Eleitoral em 2017) e ler o papel dela nas 17 Pet antigas. Todos os inquéritos e a ação penal lidos no STF estão encerrados.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-reginaldo-lopes",
    "nome": "Reginaldo Lopes",
-   "nome_completo": "",
+   "nome_completo": "Reginaldo Lázaro de Oliveira Lopes",
    "casa": "Ministros",
    "cargo": "Ministro-chefe da Secretaria de Comunicação Social da Presidência (a partir de 2027)",
    "uf": "",
    "partido": "PT",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome civil e partido conferidos nos dados abertos da Câmara (https://dadosabertos.camara.leg.br/api/v2/deputados/74161). Nenhum Inq ou AP. Requerido só na Pet 4373 (2008, propaganda eleitoral, arquivamento em 15/09/2008; https://portal.stf.jus.br/processos/detalhe.asp?incidente=2632909); nas outras 26 Pet é requerente (inclusive a Pet 10477, em trâmite). PUBLICADA como Nada encontrado, 1 pedido arquivado."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-benedita-da-silva",
@@ -1593,23 +1612,27 @@
    "partido": "PT",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Benedita Souza da Silva Sampaio. Inq 4846 (investigada; arquivamento em 24/08/2022, trânsito em 31/08/2022; https://portal.stf.jus.br/processos/detalhe.asp?incidente=5961396); ARE 1040747 (interessada; improbidade; TJRJ; agravo não provido, trânsito em 29/06/2017; situação na origem a conferir; https://portal.stf.jus.br/processos/detalhe.asp?incidente=5169837); AI 805867 (agravada; improbidade; TJRJ; trânsito em 07/11/2011; https://portal.stf.jus.br/processos/detalhe.asp?incidente=3911001). Pet 10370 e Pet 3557 com papel não lido. Nenhum em trâmite. Falta o TJRJ."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Falta o TJRJ.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-jack-rocha",
    "nome": "Jack Rocha",
-   "nome_completo": "",
+   "nome_completo": "Jackeline Oliveira Rocha",
    "casa": "Ministros",
    "cargo": "Ministra da Igualdade Racial (a partir de 2027)",
    "uf": "",
    "partido": "PT",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome civil e partido conferidos nos dados abertos da Câmara (https://dadosabertos.camara.leg.br/api/v2/deputados/220527). Nenhum processo em 'JACKELINE OLIVEIRA ROCHA' nem 'JACK ROCHA'. PUBLICADA como Nada encontrado, com aviso."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-miriam-belchior",
@@ -1621,9 +1644,11 @@
    "partido": "",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Miriam Aparecida Belchior. AI 662123 (agravada, MP-SP agravante; crimes da Lei de Licitações; origem Tribunal de Alçada de SP; https://portal.stf.jus.br/processos/detalhe.asp?incidente=2520633) e HC 101710 (paciente; pedido de trancamento de ação penal; negado seguimento em 15/03/2017, trânsito em 28/03/2017; https://portal.stf.jus.br/processos/detalhe.asp?incidente=3801946). Há ação penal na Justiça de SP: desfecho a conferir no TJSP antes de publicar."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido não informado na fonte. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Há ação penal na Justiça de SP: desfecho a conferir no TJSP antes de publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-guilherme-boulos",
@@ -1635,37 +1660,43 @@
    "partido": "PT",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Guilherme Castro Boulos. Em trâmite: Pet 16402 (requerido; requerente Ronaldo Ramos Caiado; crimes contra a honra; distribuída em 14/07/2026; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7645885), que entra como pedido em análise, e Pet 16420 (ele é requerente). Fora de trâmite, com papel NÃO lido (o site passou a recusar): Pet 16148 e RE 1606935 (denúncia/queixa; Colégio Recursal do TJSP), 5 ARE eleitorais de 2026 (TSE/SP, propaganda), HC 248734 (2024), Pet 11456, 11391, 11056, 11036, 9002, 7635 e 7634."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: ler o papel dele nos processos fora de trâmite (Pet 16148, RE 1606935, os 5 ARE eleitorais de 2026, HC 248734 e 7 Pet). A Pet 16402, em trâmite, entra como pedido em análise.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-jorge-messias",
    "nome": "Jorge Messias",
-   "nome_completo": "",
+   "nome_completo": "Jorge Rodrigo Araújo Messias",
    "casa": "Ministros",
    "cargo": "Advogado-Geral da União (a partir de 2027)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome civil no STF (ARE 882175): Jorge Rodrigo Araújo Messias. Nenhum Inq ou AP. Requerido só na Pet 15943 (2026; arquivamento em 26/10/2026; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7571003). PUBLICADA como Nada encontrado, 1 pedido arquivado."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido não informado na fonte. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido não informado na fonte. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-vinicius-carvalho",
    "nome": "Vinicius Carvalho",
-   "nome_completo": "",
+   "nome_completo": "Vinícius Marques de Carvalho",
    "casa": "Ministros",
    "cargo": "Ministro da Controladoria-Geral da União (a partir de 2027)",
    "uf": "",
    "partido": "",
-   "estado": "falta conferir",
+   "estado": "publicada",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): nome no STF: Vinícius Marques de Carvalho. Requerido só na Pet 15531 (2026; negado seguimento em 04/03/2026, arquivada; https://portal.stf.jus.br/processos/detalhe.asp?incidente=7512034); os dois RHC são de um homônimo (Marcus Vinicius). PUBLICADA como Nada encontrado, 1 pedido arquivado."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido não informado na fonte. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido não informado na fonte. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar.",
+   "tentativa": "2026-12-27"
   },
   {
    "id": "ministros-rui-costa",
@@ -1677,9 +1708,11 @@
    "partido": "PT",
    "estado": "falta conferir",
    "fontes_consultadas": [
-    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)"
+    "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros (lida em 24/12/2026)",
+    "STF por parte, pelo navegador do Lucas (27/12, 13h): em 'RUI COSTA DOS SANTOS' só o RE 604433, sem relação com ele (INSS x instituto de ensino). Nenhum em trâmite. Falta o STJ (foi governador de 2015 a 2022)."
    ],
-   "obs": "Anunciado pelo Planalto em 23/12/2026 (Agência Brasil, aberta). Partido PT conforme a Agência Brasil; confirmar em fonte oficial. Também está na lista do Senado (ver id senado-*); se tomar posse como ministro, o suplente assume a cadeira: rever a lista do Senado. Falta: consulta por parte no STF (bloqueada na rede da tarefa), notícias da PGR/MPF e do STJ; nome civil a confirmar em fonte oficial. Sem isso, não publica. Retentado em 27/12: consulta por parte do STF, MPF e STJ segue bloqueada (HTTP 403 na rede da tarefa); segue sem publicar."
+   "obs": "Em 27/12 a consulta por nome do STF foi feita (ver a última linha das fontes). Pendência: Falta o STJ (foi governador de 2015 a 2022).",
+   "tentativa": "2026-12-27"
   }
  ]
 }

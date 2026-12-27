@@ -1,9 +1,9 @@
 {
  "_leia": "Dados da Ficha dos Eleitos. Só entra pessoa e processo conferidos em fonte oficial (ver FICHAS.md). Antes de publicar, rodar: python3 tools/fichas_valida.py",
- "conferido": "2026-12-14T08:25",
+ "conferido": "2026-12-27T13:20",
  "cobertura": {
   "STF": "completo (10 de 10; consulta por nome no STF)",
-  "Ministros": "em andamento (0 de 18)"
+  "Ministros": "em andamento (7 de 18; consulta por nome no STF)"
  },
  "mudou": [],
  "agenda": [],
@@ -256,6 +256,117 @@
     "arquivados": 5,
     "em_analise": [],
     "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=FLAVIO%20DINO%20DE%20CASTRO%20E%20COSTA"
+   }
+  },
+  {
+   "id": "ministros-audo-araujo-faleiro",
+   "nome": "Audo Faleiro",
+   "nome_completo": "Audo Araújo Faleiro",
+   "cargo": "Ministro das Relações Exteriores (anunciado para 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": []
+  },
+  {
+   "id": "ministros-esther-dweck",
+   "nome": "Esther Dweck",
+   "nome_completo": "Esther Dweck",
+   "cargo": "Ministra da Gestão e da Inovação em Serviços Públicos (permanece em 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 1,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=ESTHER%20DWECK"
+   }
+  },
+  {
+   "id": "ministros-margareth-menezes",
+   "nome": "Margareth Menezes",
+   "nome_completo": "",
+   "cargo": "Ministra da Cultura (permanece em 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": []
+  },
+  {
+   "id": "ministros-reginaldo-lopes",
+   "nome": "Reginaldo Lopes",
+   "nome_completo": "Reginaldo Lázaro de Oliveira Lopes",
+   "cargo": "Ministro-chefe da Secretaria de Comunicação Social da Presidência (a partir de 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "PT",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 1,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=REGINALDO%20LAZARO%20DE%20OLIVEIRA%20LOPES"
+   }
+  },
+  {
+   "id": "ministros-jack-rocha",
+   "nome": "Jack Rocha",
+   "nome_completo": "Jackeline Oliveira Rocha",
+   "cargo": "Ministra da Igualdade Racial (a partir de 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "PT",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": []
+  },
+  {
+   "id": "ministros-jorge-messias",
+   "nome": "Jorge Messias",
+   "nome_completo": "Jorge Rodrigo Araújo Messias",
+   "cargo": "Advogado-Geral da União (a partir de 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 1,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=JORGE%20MESSIAS"
+   }
+  },
+  {
+   "id": "ministros-vinicius-carvalho",
+   "nome": "Vinicius Carvalho",
+   "nome_completo": "Vinícius Marques de Carvalho",
+   "cargo": "Ministro da Controladoria-Geral da União (a partir de 2027)",
+   "casa": "Ministros",
+   "uf": "",
+   "partido": "",
+   "situacao": "Nada encontrado",
+   "conferido": "2026-12-27T13:20",
+   "aviso": "Consulta por nome feita no STF em 27/12/2026 (processos em trâmite e fora de trâmite). A Justiça de primeira instância não foi consultada.",
+   "processos": [],
+   "pedidos": {
+    "arquivados": 1,
+    "em_analise": [],
+    "fonte": "https://portal.stf.jus.br/processos/listarPartes.asp?processosEmTramitacao=nao&tipoPesquisa=PARTE&termo=VINICIUS%20MARQUES%20DE%20CARVALHO"
    }
   }
  ]
