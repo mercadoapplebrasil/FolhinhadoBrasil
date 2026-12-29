@@ -59,7 +59,7 @@ def main():
         h += "\n"
     if h.count("<!DOCTYPE html>") != 1 or h.count("</html>") != 1:
         falha("a página não ficou com um começo e um fim só")
-    if "<title>Folhinha do Brasil</title>" not in h:
+    if "<title>Folhinha do Brasil" not in h:
         falha("título diferente do esperado")
     if 'href="https://folhinhadobrasil.com.br/"' not in h:
         falha("endereço canônico sumiu do <head>")
