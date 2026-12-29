@@ -101,3 +101,7 @@ As duas linhas "Situação em ..." (Quem vai estar no governo e Números de agor
 ## Robô dos números (15/12/2026)
 
 `tools/numeros.mjs`, rodado por `.github/workflows/numeros.yml` de segunda a sexta (9h10, 13h40 e 18h40 de Brasília), acrescenta às listas `USD`, `SELIC`, `IPCA12` e `IBOV` do `index.html` o que falta, direto da API do Banco Central (SGS 1, 432, 13522 e 7). Não usa IA, não abre conversa no Claude e nunca apaga nem reescreve valores. O Ibovespa só entra se a série 7 do BC bater com os dias que já estão no site; se não bater, fica para a tarefa "Atualizar Folhinha do Brasil", que desde essa data roda uma vez por dia.
+
+## Lua cheia (29/12/2026, pedido do Vila)
+
+`/lua-cheia/` tem o calendário para assinar (`lua-cheia/lua-cheia.ics`), ligado só no menu. No dia de lua cheia, o bloco `<!--lua-hoje-->` do `index.html` aparece sozinho com o que acontece no Brasil. Tudo sai de `tools/lua.py`; a rotina diária não mexe nisso. Fontes oficiais: USNO (fases) e NASA (eclipses), porque o Observatório Nacional e o INMET ainda não publicavam 2027. No fim de 2027, acrescentar 2028.

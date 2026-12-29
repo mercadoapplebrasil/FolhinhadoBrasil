@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Folhinha do Brasil//Lua cheia//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+NAME:Lua cheia
+X-WR-CALNAME:Lua cheia
+X-WR-TIMEZONE:America/Sao_Paulo
+X-WR-CALDESC:Dias de lua cheia no Brasil\, por Folhinha do Brasil.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:lua-cheia-2027-01-22@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 9h17\, horário de Brasília. À noite\, 
+ ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\nF
+ ontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com.
+ br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-02-20@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Lua cheia, com eclipse penumbral
+DESCRIPTION:A Lua fica cheia às 20h23\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer. T
+ em também um eclipse penumbral\, das 18h12 às 22h13\, com o ponto máxi
+ mo às 20h13. A Lua só escurece de leve. No começo ela ainda não nasce
+ u em boa parte do país.\nFontes: Observatório Naval dos EUA (USNO) e NA
+ SA.\nhttps://folhinhadobrasil.com.br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-03-22@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 7h44\, horário de Brasília. À noite\, 
+ ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\nF
+ ontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com.
+ br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-04-20@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 19h27\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-05-20@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 7h59\, horário de Brasília. À noite\, 
+ ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\nF
+ ontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com.
+ br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-06-18@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 21h44\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-07-18@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 12h45\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-08-17@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Lua cheia, com eclipse penumbral
+DESCRIPTION:A Lua fica cheia às 4h29\, horário de Brasília. À noite\, 
+ ela nasce perto do pôr do sol e fica no céu até perto do amanhecer. Te
+ m também um eclipse penumbral de madrugada\, das 2h24 às 6h03\, com o p
+ onto máximo às 4h14. A Lua só escurece de leve.\nFontes: Observatório
+  Naval dos EUA (USNO) e NASA.\nhttps://folhinhadobrasil.com.br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-09-15@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 20h03\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-10-15@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 10h47\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-11-14@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 0h26\, horário de Brasília. À noite\, 
+ ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\nF
+ ontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com.
+ br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lua-cheia-2027-12-13@folhinhadobrasil.com.br
+DTSTAMP:20261229T051500Z
+LAST-MODIFIED:20261229T051500Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Lua cheia
+DESCRIPTION:A Lua fica cheia às 13h09\, horário de Brasília. À noite\,
+  ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.\n
+ Fontes: Observatório Naval dos EUA (USNO).\nhttps://folhinhadobrasil.com
+ .br/lua-cheia/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

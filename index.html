@@ -142,6 +142,11 @@ nav#gaveta>a:hover::before,nav#gaveta>a:focus-visible::before{width:12px}
 </style>
 <main id="conteudo">
 <section class="wrap"><div class="hero" id="hero" aria-live="polite"></div><div class="semana" id="semana"></div></section>
+<!--lua-hoje--><!-- gerado por tools/lua.py: não editar aqui -->
+<style>.lua-h{display:flex;gap:14px;align-items:flex-start;background:var(--tint);border-radius:22px;padding:14px 16px;margin:14px 0}.lua-h svg{width:44px;height:44px;flex:none}.lua-h h3{margin:0 0 4px;font-size:20px;color:var(--green)}.lua-h p{margin:0}.lua-h a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;color:var(--green)}</style>
+<section class="wrap" id="lua-hoje" hidden><div class="lua-h"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#FFE9A8" stroke="#D9B64A" stroke-width="2"/><g fill="#EBCB77"><circle cx="15" cy="16" r="4"/><circle cx="28" cy="13" r="2.5"/><circle cx="27" cy="27" r="5"/><circle cx="14" cy="29" r="2.5"/></g></svg><div><h3 class="disp">Hoje é lua cheia no Brasil</h3><p id="lua-tx"></p><a href="/lua-cheia/">Próximas luas cheias</a></div></div></section>
+<script>(function(){var L={"2027-01-22":"A Lua fica cheia às 9h17, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-02-20":"A Lua fica cheia às 20h23, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer. Tem também um eclipse penumbral, das 18h12 às 22h13, com o ponto máximo às 20h13. A Lua só escurece de leve. No começo ela ainda não nasceu em boa parte do país.","2027-03-22":"A Lua fica cheia às 7h44, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-04-20":"A Lua fica cheia às 19h27, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-05-20":"A Lua fica cheia às 7h59, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-06-18":"A Lua fica cheia às 21h44, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-07-18":"A Lua fica cheia às 12h45, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-08-17":"A Lua fica cheia às 4h29, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer. Tem também um eclipse penumbral de madrugada, das 2h24 às 6h03, com o ponto máximo às 4h14. A Lua só escurece de leve.","2027-09-15":"A Lua fica cheia às 20h03, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-10-15":"A Lua fica cheia às 10h47, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-11-14":"A Lua fica cheia às 0h26, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer.","2027-12-13":"A Lua fica cheia às 13h09, horário de Brasília. À noite, ela nasce perto do pôr do sol e fica no céu até perto do amanhecer."},d;try{d=new Date().toLocaleDateString("en-CA",{timeZone:"America/Sao_Paulo"})}catch(e){return}if(L[d]){document.getElementById("lua-tx").textContent=L[d];document.getElementById("lua-hoje").hidden=false}})();</script>
+<!--/lua-hoje-->
 <style>
 .semana h3{margin:18px 0 6px;font-size:clamp(20px,3vw,24px);color:var(--green)}
 .semana ul{list-style:none;margin:0;padding:0}
@@ -1108,6 +1113,7 @@ html.mn-trava,html.mn-trava body{overflow:hidden}
   <a href="#promessas">Promessas</a>
   <a href="#caminho">Linha do tempo</a>
   <a href="#todas">Todas as datas</a>
+  <a href="/lua-cheia/">Lua cheia</a>
   <a href="#outros">Outros sites</a>
   <div class="ginfo">As próximas datas do Brasil, contadas dia a dia.</div>
 </nav>
