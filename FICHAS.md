@@ -2,12 +2,12 @@
 
 Monitor da situação na Justiça de senadores, deputados federais, ministros do governo e ministros do STF a partir de 2027.
 Projeto do Lucas de 12/12/2026 (PDF "Projeto Ficha dos Eleitos", no Drive em Claude › Sites). O nome é provisório.
-**Abre ao público em 02/01/2027, 0h de Brasília.**
+**Abre ao público em 01/02/2027, 0h de Brasília.** Adiada em 28/12/2026 por decisão do Lucas (antes era 02/01/2027), porque o levantamento não estava pronto.
 
 ## O que já existe (12/12/2026)
 
 - `fichas/index.html`: a página inteira (início com contadores, "o que mudou", agenda, busca, filtros por casa, situação, partido e estado, ficha individual em `#/ficha/<id>`, Metodologia e Como corrigir). Tema claro e escuro, botão de atualizar, feita primeiro para celular.
-- Trava de data: antes de 02/01/2027 0h (Brasília) a página mostra só "Abre em 2 de janeiro" com a contagem. Na virada ela abre sozinha, sem ninguém mexer.
+- Trava de data: antes de 01/02/2027 0h (Brasília) a página mostra só "Abre em 1º de fevereiro" com a contagem. Na virada ela abre sozinha, sem ninguém mexer.
 - Prévia para revisão: `folhinhadobrasil.com.br/fichas/?previa=1` abre a versão completa naquele aparelho (fica guardado; `?previa=0` desfaz).
 - `fichas/dados.json`: os dados. Hoje está vazio de propósito: nenhuma pessoa entra antes de conferida.
 - `tools/fichas_valida.py`: conferência obrigatória antes de publicar dados. Recusa degrau fora da lista, processo sem link de fonte oficial (`.jus.br`, `.mp.br`, `.leg.br`, `.gov.br`), situação que não bate com o processo mais grave, id repetido e data inválida.
@@ -34,13 +34,15 @@ Projeto do Lucas de 12/12/2026 (PDF "Projeto Ficha dos Eleitos", no Drive em Cla
 
 ## Calendário até a abertura
 
+As datas abaixo são do plano antigo. Com a abertura em 01/02/2027, a lista de abertura passa para 31/01 à noite: não tirar o `noindex` nem pôr no menu antes disso.
+
 - [x] 12/12: página, trava de data, prévia, validador e este plano.
 - [ ] até 15/12, fase 1 (piloto): os ministros do STF e os ministros do governo já anunciados, na prévia, para o Lucas revisar o formato.
 - [ ] 16 a 20/12, fase 2: os 81 senadores.
 - [ ] 21 a 29/12, fase 3: os 513 deputados, estado por estado; estado que faltar fica com "em andamento" na cobertura.
 - [ ] 30/12, fase 4: rotina de atualização (semanal completa, leve nos dias úteis) e notificação quando alguém mudar de degrau (aviso.json da Folhinha, tipo novo).
 - [ ] 31/12 e 01/01, fase 5: revisão final.
-- [ ] 01/01 à noite, lista de abertura: tirar o `noindex`, pôr `/fichas/` no `sitemap.xml`, pôr "Fichas" no menu da Folhinha e o link na seção do STF, conferir contadores.
+- [ ] 31/01 à noite, lista de abertura: tirar o `noindex`, pôr `/fichas/` no `sitemap.xml`, pôr "Fichas" no menu da Folhinha e o link na seção do STF, conferir contadores.
 
 ## Decisões do Lucas que faltam
 

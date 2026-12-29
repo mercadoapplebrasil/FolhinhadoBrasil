@@ -84,7 +84,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 <main id="conteudo"><div class="wrap">
 
 <section id="v-espera" hidden>
-  <div class="card"><h2>Abre em 2 de janeiro de 2027</h2>
+  <div class="card"><h2>Abre em 1º de fevereiro de 2027</h2>
   <p>Estamos conferindo, um por um, os processos de quem vai estar no cargo a partir de 2027. Só entra aqui o que tem número de processo e documento oficial.</p>
   <div class="conta" id="conta" aria-live="off"><div><b id="c-d">–</b><span>dias</span></div><div><b id="c-h">–</b><span>horas</span></div><div><b id="c-m">–</b><span>minutos</span></div><div><b id="c-s">–</b><span>segundos</span></div></div></div>
   <div class="card"><h2>O que você vai encontrar</h2><ul class="txt"><li>Os 81 senadores e os 513 deputados federais de 2027, os ministros do novo governo e os ministros do STF.</li><li>Quem é investigado, quem foi denunciado, quem é réu e quem foi condenado, sempre com o número do processo e o link da fonte oficial.</li><li>O mesmo critério para todos os partidos, sem opinião.</li></ul>
@@ -128,7 +128,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 
 <section id="corrigir" class="card"><h2>Como corrigir</h2>
   <p>Achou um erro, ou é a pessoa citada e quer apontar algo? Mande o nome, o número do processo e o documento oficial que mostra a situação certa.</p>
-  <p id="canal" class="mute">O canal de correção abre junto com o site, em 2 de janeiro de 2027.</p>
+  <p id="canal" class="mute">O canal de correção abre junto com o site, em 1º de fevereiro de 2027.</p>
   <p>Toda correção é conferida em até 48 horas, e o que mudou fica registrado na ficha.</p>
 </section>
 </div></main>
@@ -139,8 +139,8 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 <script>
 (function(){"use strict";
 var D=document,$=function(i){return D.getElementById(i)},R=D.documentElement;
-/* 02/01/2027, 0h de Brasília: até lá a página mostra só a espera. ?previa=1 abre a prévia de revisão (fica guardada neste aparelho). */
-var ABRE=Date.parse("2027-01-02T00:00:00-03:00"),CONTATO="";
+/* 01/02/2027, 0h de Brasília: até lá a página mostra só a espera. ?previa=1 abre a prévia de revisão (fica guardada neste aparelho). */
+var ABRE=Date.parse("2027-02-01T00:00:00-03:00"),CONTATO="";
 var qs=new URLSearchParams(location.search);
 try{if(qs.get("previa")==="1")localStorage.setItem("fichas-previa","1");if(qs.get("previa")==="0")localStorage.removeItem("fichas-previa")}catch(e){}
 var previa=false;try{previa=localStorage.getItem("fichas-previa")==="1"}catch(e){}
