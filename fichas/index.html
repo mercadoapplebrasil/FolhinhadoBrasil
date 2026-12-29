@@ -84,10 +84,9 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 <main id="conteudo"><div class="wrap">
 
 <section id="v-espera" hidden>
-  <div class="card"><h2>Abre em 1º de fevereiro de 2027</h2>
-  <p>Estamos conferindo, um por um, os processos de quem vai estar no cargo a partir de 2027. Só entra aqui o que tem número de processo e documento oficial.</p>
-  <div class="conta" id="conta" aria-live="off"><div><b id="c-d">–</b><span>dias</span></div><div><b id="c-h">–</b><span>horas</span></div><div><b id="c-m">–</b><span>minutos</span></div><div><b id="c-s">–</b><span>segundos</span></div></div></div>
-  <div class="card"><h2>O que você vai encontrar</h2><ul class="txt"><li>Os 81 senadores e os 513 deputados federais de 2027, os ministros do novo governo e os ministros do STF.</li><li>Quem é investigado, quem foi denunciado, quem é réu e quem foi condenado, sempre com o número do processo e o link da fonte oficial.</li><li>O mesmo critério para todos os partidos, sem opinião.</li></ul>
+  <div class="card"><h2>Projeto em pausa</h2>
+  <p>O levantamento está parado e a página ainda não tem data para abrir. Quando abrir, só entra aqui o que tem número de processo e documento oficial.</p></div>
+  <div class="card"><h2>O que a página vai ter</h2><ul class="txt"><li>Os 81 senadores e os 513 deputados federais de 2027, os ministros do novo governo e os ministros do STF.</li><li>Quem é investigado, quem foi denunciado, quem é réu e quem foi condenado, sempre com o número do processo e o link da fonte oficial.</li><li>O mesmo critério para todos os partidos, sem opinião.</li></ul>
   <div class="acoes"><a class="btn" href="/">Ver a Folhinha do Brasil</a><a class="btn sec" href="#metodologia">Como o levantamento é feito</a></div></div>
 </section>
 
@@ -128,7 +127,7 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 
 <section id="corrigir" class="card"><h2>Como corrigir</h2>
   <p>Achou um erro, ou é a pessoa citada e quer apontar algo? Mande o nome, o número do processo e o documento oficial que mostra a situação certa.</p>
-  <p id="canal" class="mute">O canal de correção abre junto com o site, em 1º de fevereiro de 2027.</p>
+  <p id="canal" class="mute">O canal de correção abre junto com a página.</p>
   <p>Toda correção é conferida em até 48 horas, e o que mudou fica registrado na ficha.</p>
 </section>
 </div></main>
@@ -139,8 +138,9 @@ footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--mute);fo
 <script>
 (function(){"use strict";
 var D=document,$=function(i){return D.getElementById(i)},R=D.documentElement;
-/* 01/02/2027, 0h de Brasília: até lá a página mostra só a espera. ?previa=1 abre a prévia de revisão (fica guardada neste aparelho). */
-var ABRE=Date.parse("2027-02-01T00:00:00-03:00"),CONTATO="";
+/* Projeto em pausa desde 28/12/2026, sem data: a página mostra só a espera. Para abrir, pôr em ABRE uma data (Date.parse). */
+/* ?previa=1 abre a prévia de revisão (fica guardada neste aparelho). */
+var ABRE=Infinity,CONTATO="";
 var qs=new URLSearchParams(location.search);
 try{if(qs.get("previa")==="1")localStorage.setItem("fichas-previa","1");if(qs.get("previa")==="0")localStorage.removeItem("fichas-previa")}catch(e){}
 var previa=false;try{previa=localStorage.getItem("fichas-previa")==="1"}catch(e){}
@@ -200,14 +200,13 @@ function rota(){var h=location.hash||"#/";if(!aberto()){$("v-espera").hidden=fal
  $("v-espera").hidden=true;var m=h.match(/^#\/ficha\/(.+)$/);
  if(m){$("v-inicio").hidden=true;$("v-ficha").hidden=false;ficha(decodeURIComponent(m[1]));scrollTo(0,0)}
  else{$("v-ficha").hidden=true;$("v-inicio").hidden=false;if(h==="#/"||h==="#")scrollTo(0,0)}}
-function relogio(){var f=Math.max(0,ABRE-Date.now()),s=Math.floor(f/1e3);$("c-d").textContent=Math.floor(s/86400);$("c-h").textContent=Math.floor(s%86400/3600);$("c-m").textContent=Math.floor(s%3600/60);$("c-s").textContent=s%60;
- if(f<=0&&!$("v-espera").hidden)carrega()}
+
 function carrega(){if(!aberto()){rota();return}
  fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){DADOS=j&&Array.isArray(j.pessoas)?j:{pessoas:[]};inicio();rota()}).catch(function(){inicio();rota()})}
 ["input","change"].forEach(function(e){["q","f-sit","f-par","f-uf"].forEach(function(i){$(i).addEventListener(e,function(){lim=40;lista()})})});
 $("casas").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;casa=b.getAttribute("data-c");lim=40;[].forEach.call($("casas").children,function(x){x.setAttribute("aria-pressed",String(x===b))});lista()});
 $("mais").addEventListener("click",function(){lim+=60;lista()});
-addEventListener("hashchange",rota);setInterval(relogio,1000);relogio();carrega();
+addEventListener("hashchange",rota);carrega();
 })();
 </script>
 </body>
