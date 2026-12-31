@@ -11,6 +11,9 @@ from paginas import RAIZ, SITE, pagina
 
 USNO = 'https://aa.usno.navy.mil/calculated/moon/phases?year=2027'
 NASA = 'https://eclipse.gsfc.nasa.gov/OH/OH2027.html'
+VISITAS = r'''<script>/* Contagem de visitas: Cloudflare Web Analytics, sem cookie; só no domínio */
+(function(){try{if(location.hostname.replace(/^www\./,"")!=="folhinhadobrasil.com.br")return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",JSON.stringify({token:"c0a64f8b88d644c69c2b3dd3c0cb7ef9"}));document.head.appendChild(s)}catch(e){}})();</script>
+'''
 CONFERIDO = '20261229T051500Z'
 CHEIAS = '''2027-01-22 12:17
 2027-02-20 23:23
@@ -122,6 +125,6 @@ if __name__ == '__main__':
     os.makedirs(os.path.join(RAIZ, 'lua-cheia'), exist_ok=True)
     open(os.path.join(RAIZ, 'lua-cheia', 'lua-cheia.ics'), 'wb').write(ics(L).encode())
     open(os.path.join(RAIZ, 'lua-cheia', 'index.html'), 'w', encoding='utf-8').write(
-        pagina('Lua cheia em 2027: datas e horários no Brasil', 'As luas cheias de 2027 no horário de Brasília, com calendário para assinar no celular.', SITE + 'lua-cheia/', corpo(L)))
+        pagina('Lua cheia em 2027: datas e horários no Brasil', 'As luas cheias de 2027 no horário de Brasília, com calendário para assinar no celular.', SITE + 'lua-cheia/', corpo(L)).replace('</body>', VISITAS + '</body>'))
     open(arq, 'w', encoding='utf-8').write(novo)
     print(f'OK: {len(L)} luas cheias')
